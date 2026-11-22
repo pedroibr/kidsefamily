@@ -16,3 +16,41 @@
 /workspace/5 - operation/video-editing/**/*.AVI
 /workspace/5 - operation/video-editing/**/*.MXF
 /workspace/5 - operation/video-editing/**/*.WEBM
+
+# Knowledge Protocol media exclusions: begin
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM]4[vV]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[mM][pP][eE][gG]
+*.[mM][pP][gG]
+*.[wW][mM][vV]
+*.[fF][lL][vV]
+*.3[gG][pP]
+*.3[gG]2
+*.[mM]2[tT][sS]
+*.[oO][gG][vV]
+*.[vV][oO][bB]
+*.[mM][xX][fF]
+*.[mM][pP]3
+*.[wW][aA][vV]
+*.[mM]4[aA]
+*.[aA][aA][cC]
+*.[fF][lL][aA][cC]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[aA][iI][fF]
+*.[aA][iI][fF][fF]
+*.[aA][iI][fF][cC]
+*.[wW][mM][aA]
+*.[aA][lL][aA][cC]
+*.[aA][pP][eE]
+*.[aA][mM][rR]
+*.[mM]4[bB]
+*.[mM][pP]2
+*.[cC][aA][fF]
+*.[oO][gG][aA]
+*.3[gG][aA]
+# Knowledge Protocol media exclusions: end

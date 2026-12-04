@@ -1,0 +1,144 @@
+{
+  "data": "2026-11-20",
+  "tipo": "multicamera-revisao-audio",
+  "servico": "AI Studio / R2",
+  "observacao": "Assets confirmados; arquivo Goretti colaboradora recuperado e verificado por SHA-256; obter links temporários pelo get_asset.",
+  "arquivos": [
+    {
+      "pessoa": "Cristiane",
+      "grupo": "Cristiane",
+      "tamanho_bytes": 98270205,
+      "sha256": "d28a3b9f17ef8cee72ec8624ed206d42d9d8bef0072c1d9562246b3f71ae65eb",
+      "asset_id": "27d6a1a6-d683-4ddf-b8a3-d81bb4f7852e",
+      "caminho_projeto": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Jaina",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 19349433,
+      "sha256": "7976f273fbee5339fef934d16ee4d8156a1df85dc0c460f2e1e433037038d0d0",
+      "asset_id": "a71faef2-4150-4cb7-a5ce-5d2303589d12",
+      "caminho_projeto": "Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/Multicâmera - revisão áudio/jaina-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Goretti — colaboradora",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 3970923,
+      "sha256": "7580812bb0e75bb0eadb4a880cf699f451428e65698b28555aa313c7b9f9aaa7",
+      "asset_id": "417d3c91-a276-4c48-80ac-feee7d229a3d",
+      "caminho_projeto": "Clean Cuts/Colaboradora - Dra Goretti/Render teste/Multicâmera - revisão áudio/goretti-—-colaboradora-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Kathleen",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 12188171,
+      "sha256": "be34b512895bcac25f9f5a5d8aa2a6c91511e3697a0d2b6c55121112f2ce717c",
+      "asset_id": "cb98bf50-d9e2-4c6b-b062-55561f43c0e0",
+      "caminho_projeto": "Clean Cuts/Colaboradora - Kathleen/Render 02 - revisão CapCut/Multicâmera - revisão áudio/kathleen-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Isabel",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 11201545,
+      "sha256": "d0ae3b4b183fd05c241eab2758ef31c833aee4d4229a559e07a95fd4fff2a65c",
+      "asset_id": "4fcfe86b-a5b4-423c-8d99-acdff934eb64",
+      "caminho_projeto": "Clean Cuts/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera - revisão áudio/isabel-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Médica dentista",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 18868865,
+      "sha256": "2e18102afb4d242cad45adf4d9487ca78c9c7d0b6bc11a09a2f3610deee7b246",
+      "asset_id": "8c36b1ec-0266-4672-94bc-ba145023c16c",
+      "caminho_projeto": "Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera - revisão áudio/medica-dentista-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Amabili",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 7025960,
+      "sha256": "e3160fd8ee8ca600bc65a087eef55aaaca6e81063b951224be7214814d0898db",
+      "asset_id": "20fc0270-357a-463b-a219-993dd212df00",
+      "caminho_projeto": "Clean Cuts/Colaboradora - Recepção - Amabili/Render 02 - revisão CapCut/Multicâmera - revisão áudio/amabili-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Dr. Paulo",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 4243506,
+      "sha256": "cf1cbad58af5ee3eeefd9bf315bff74c344fe36c6a07d5be0e0488ece267cb59",
+      "asset_id": "c98eedbc-0028-4d2d-8b7d-6c50abcd767f",
+      "caminho_projeto": "Clean Cuts/Colaborador - Dr Paulo/Render 02 - revisão CapCut/Multicâmera - revisão áudio/dr.-paulo-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Paulina",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 9906972,
+      "sha256": "e6f6cb72b543b36508c6bdb4cb56e70959be982440c803a2c79bd3ae02dcbcb3",
+      "asset_id": "e812812a-1d01-42ea-8d93-5e85668f832b",
+      "caminho_projeto": "Clean Cuts/Colaboradora - Paulina/Render 02 - revisão CapCut/Multicâmera - revisão áudio/paulina-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Ana Nunes",
+      "grupo": "Colaboradores",
+      "tamanho_bytes": 13360693,
+      "sha256": "9636d2e578335e93c41f3f56126b25b3653a14066b53a0b6ffded450423213d5",
+      "asset_id": "67784bf3-6290-4a80-aa3a-bd031215ddd7",
+      "caminho_projeto": "Clean Cuts/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/Multicâmera - revisão áudio/ana-nunes-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "João",
+      "grupo": "Clientes",
+      "tamanho_bytes": 4415518,
+      "sha256": "b494f8c50fa3c5fb10e21b7686d22d1283195796d6c45727f5ced86e92dcca7c",
+      "asset_id": "4ed486cb-048a-4ba5-bd1d-6e3c471e247f",
+      "caminho_projeto": "Clean Cuts/Cliente - Joao/Render 02 - revisão CapCut/Multicâmera - revisão áudio/joão-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Cliente 6",
+      "grupo": "Clientes",
+      "tamanho_bytes": 35668481,
+      "sha256": "3d1654a7b5c2cb60a308a38568e7879be0516c9d2602d3119192fdebb0bfa276",
+      "asset_id": "a2632dfa-9bc0-4be8-ba46-74be2cc0aafb",
+      "caminho_projeto": "Clean Cuts/Cliente 6/Render 02 - revisão CapCut/Multicâmera - revisão áudio/cliente-6-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Cliente 7",
+      "grupo": "Clientes",
+      "tamanho_bytes": 19221825,
+      "sha256": "e57b77ede350fd225ca3a74518ed5760bddbd56ee433a841a65e337e3c5a1cde",
+      "asset_id": "7f9013e5-6228-4848-8161-ec0a50d318b0",
+      "caminho_projeto": "Clean Cuts/Cliente 7/Render 02 - revisão CapCut/Multicâmera - revisão áudio/cliente-7-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Cliente 8",
+      "grupo": "Clientes",
+      "tamanho_bytes": 7484550,
+      "sha256": "74fa9028047b5b40a007b53c5395bb822dff2c7496ab84f71d21288350a64c02",
+      "asset_id": "4605788b-17d4-4723-9c90-29d1b283cf97",
+      "caminho_projeto": "Clean Cuts/Cliente 8/Render 02 - revisão CapCut/Multicâmera - revisão áudio/cliente-8-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Rui",
+      "grupo": "Clientes",
+      "tamanho_bytes": 24897383,
+      "sha256": "e8f866403b2b6e8b7f14dfb2b8970391feec1e32573af33bd2b56887048b8f2f",
+      "asset_id": "84923ecd-2c01-43b3-95e5-8e7d57371d29",
+      "caminho_projeto": "Clean Cuts/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera - revisão áudio/rui-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Marta",
+      "grupo": "Clientes",
+      "tamanho_bytes": 15302320,
+      "sha256": "2940fa100b0ec14ccf70d37e1a90424833d87f22a37c5ed551cb065854476704",
+      "asset_id": "f6b7e99b-a2ee-45a2-ad80-42b3c674f5f5",
+      "caminho_projeto": "Clean Cuts/Cliente - Marta/Render 02 - revisão CapCut/Multicâmera - revisão áudio/marta-multicamera-revisao-audio.mp4"
+    },
+    {
+      "pessoa": "Goretti — cliente",
+      "grupo": "Clientes",
+      "tamanho_bytes": 13314449,
+      "sha256": "9fad5c5737345d1e46bd213295f3ecf1669fc6cee5d94330750a564912bb257c",
+      "asset_id": "592693d0-2218-48f0-a14a-6b1d05c06c1b",
+      "caminho_projeto": "Clean Cuts/Cliente - Goretti - cliente/Render 02 - revisão CapCut/Multicâmera - revisão áudio/goretti-—-cliente-multicamera-revisao-audio.mp4"
+    }
+  ]
+}

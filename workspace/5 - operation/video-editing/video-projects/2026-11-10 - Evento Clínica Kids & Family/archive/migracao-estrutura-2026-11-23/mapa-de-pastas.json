@@ -1,0 +1,341 @@
+{
+  "data": "2026-11-23",
+  "origens_e_destinos": [
+    {
+      "origem": "Clean Cuts/Colaboradora - Paulina",
+      "destino": "Clean Cuts/Clean Cut/Colaboradora - Paulina"
+    },
+    {
+      "origem": "Clean Cuts/planos-multicamera.md",
+      "destino": "Clean Cuts/Multicâmera e Zoom/planos-multicamera.md"
+    },
+    {
+      "origem": "Clean Cuts/planos-multicamera-revisao-audio.md",
+      "destino": "Clean Cuts/Multicâmera e Zoom/planos-multicamera-revisao-audio.md"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Prótese dentária - Ana Nunes",
+      "destino": "Clean Cuts/Clean Cut/Colaboradora - Prótese dentária - Ana Nunes"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Dra Goretti",
+      "destino": "Clean Cuts/Clean Cut/Colaboradora - Dra Goretti"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 7",
+      "destino": "Clean Cuts/Clean Cut/Cliente 7"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 8",
+      "destino": "Clean Cuts/Clean Cut/Cliente 8"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 6",
+      "destino": "Clean Cuts/Clean Cut/Cliente 6"
+    },
+    {
+      "origem": "Clean Cuts/renders-clean-cut.md",
+      "destino": "Clean Cuts/Clean Cut/renders-clean-cut.md"
+    },
+    {
+      "origem": "Clean Cuts/videos-multicamera.md",
+      "destino": "Clean Cuts/Multicâmera e Zoom/videos-multicamera.md"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Recepção - Amabili",
+      "destino": "Clean Cuts/Clean Cut/Colaboradora - Recepção - Amabili"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Joao",
+      "destino": "Clean Cuts/Clean Cut/Cliente - Joao"
+    },
+    {
+      "origem": "Clean Cuts/auditoria-multicamera.json",
+      "destino": "Clean Cuts/Multicâmera e Zoom/auditoria-multicamera.json"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Goretti - cliente",
+      "destino": "Clean Cuts/Clean Cut/Cliente - Goretti - cliente"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Isabel",
+      "destino": "Clean Cuts/Clean Cut/Colaboradora - Isabel"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Médica dentista",
+      "destino": "Clean Cuts/Clean Cut/Colaboradora - Médica dentista"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Kathleen",
+      "destino": "Clean Cuts/Clean Cut/Colaboradora - Kathleen"
+    },
+    {
+      "origem": "Clean Cuts/Cris - corte original",
+      "destino": "Clean Cuts/Clean Cut/Cris - corte original"
+    },
+    {
+      "origem": "Clean Cuts/Colaborador - Dr Paulo",
+      "destino": "Clean Cuts/Clean Cut/Colaborador - Dr Paulo"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Marta",
+      "destino": "Clean Cuts/Clean Cut/Cliente - Marta"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Rui",
+      "destino": "Clean Cuts/Clean Cut/Cliente - Rui"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Paulina/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Paulina/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Paulina/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Paulina/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/Multicâmera 02",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/Multicâmera 02"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Dra Goretti/Render teste/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Dra Goretti/Render teste/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Dra Goretti/Render teste/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Dra Goretti/Render teste/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 7/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente 7/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 7/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente 7/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 7/Render 02 - revisão CapCut/Multicâmera 02",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente 7/Render 02 - revisão CapCut/Multicâmera 02"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 7/Render 02 - revisão CapCut/Multicâmera 03",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente 7/Render 02 - revisão CapCut/Multicâmera 03"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 8/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente 8/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 8/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente 8/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 6/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente 6/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Cliente 6/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente 6/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Recepção - Amabili/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Recepção - Amabili/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Recepção - Amabili/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Recepção - Amabili/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Joao/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente - Joao/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Joao/Render 02 - revisão CapCut/Teste multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente - Joao/Render 02 - revisão CapCut/Teste multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Goretti - cliente/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente - Goretti - cliente/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Goretti - cliente/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente - Goretti - cliente/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 02",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 02"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 04",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 04"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 03",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 03"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Kathleen/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Kathleen/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Colaboradora - Kathleen/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Kathleen/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cris - corte original/Render 06 - revisão CapCut/Multicâmera",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cris - corte original/Render 06 - revisão CapCut/Multicâmera"
+    },
+    {
+      "origem": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cris - corte original/Render 04 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera 02",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cris - corte original/Render 04 - revisão CapCut/Multicâmera 02"
+    },
+    {
+      "origem": "Clean Cuts/Cris - corte original/Render 05 - revisão CapCut/Multicâmera",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cris - corte original/Render 05 - revisão CapCut/Multicâmera"
+    },
+    {
+      "origem": "Clean Cuts/Colaborador - Dr Paulo/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaborador - Dr Paulo/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Colaborador - Dr Paulo/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Colaborador - Dr Paulo/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Marta/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente - Marta/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Marta/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente - Marta/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera - revisão áudio",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera - revisão áudio"
+    },
+    {
+      "origem": "Clean Cuts/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera 01",
+      "destino": "Clean Cuts/Multicâmera e Zoom/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera 01"
+    },
+    {
+      "origem": "Final Cut/Versão 06 - montagem multicâmera revisada",
+      "destino": "Final Cut/Montagem/Versão 06 - montagem multicâmera revisada"
+    },
+    {
+      "origem": "Final Cut/Versão 02 - depoimentos estendidos",
+      "destino": "Final Cut/Montagem/Versão 02 - depoimentos estendidos"
+    },
+    {
+      "origem": "Final Cut/Versão 12 - abertura B-roll teste",
+      "destino": "Final Cut/B-roll/Versão 12 - abertura B-roll teste"
+    },
+    {
+      "origem": "Final Cut/Versão 09 - B-roll ritmo revisado",
+      "destino": "Final Cut/B-roll/Versão 09 - B-roll ritmo revisado"
+    },
+    {
+      "origem": "Final Cut/Versão 11 - música mais presente",
+      "destino": "Final Cut/Música/Versão 11 - música mais presente"
+    },
+    {
+      "origem": "Final Cut/Versão 04 - montagem multicâmera",
+      "destino": "Final Cut/Montagem/Versão 04 - montagem multicâmera"
+    },
+    {
+      "origem": "Final Cut/Versão 03 - encerramento",
+      "destino": "Final Cut/Montagem/Versão 03 - encerramento"
+    },
+    {
+      "origem": "Final Cut/roteiro-montagem-multicamera-v02.srt",
+      "destino": "Final Cut/Montagem/roteiro-montagem-multicamera-v02.srt"
+    },
+    {
+      "origem": "Final Cut/roteiro-montagem-multicamera-v01.md",
+      "destino": "Final Cut/Montagem/roteiro-montagem-multicamera-v01.md"
+    },
+    {
+      "origem": "Final Cut/roteiro-montagem-multicamera-v01.srt",
+      "destino": "Final Cut/Montagem/roteiro-montagem-multicamera-v01.srt"
+    },
+    {
+      "origem": "Final Cut/roteiro-montagem-multicamera-v01.json",
+      "destino": "Final Cut/Montagem/roteiro-montagem-multicamera-v01.json"
+    },
+    {
+      "origem": "Final Cut/Versão 13 - abertura e música",
+      "destino": "Final Cut/Música/Versão 13 - abertura e música"
+    },
+    {
+      "origem": "Final Cut/Versão 05 - montagem multicâmera",
+      "destino": "Final Cut/Montagem/Versão 05 - montagem multicâmera"
+    },
+    {
+      "origem": "Final Cut/roteiro-montagem-multicamera-v02.json",
+      "destino": "Final Cut/Montagem/roteiro-montagem-multicamera-v02.json"
+    },
+    {
+      "origem": "Final Cut/Versão 10 - B-roll com música teste",
+      "destino": "Final Cut/Música/Versão 10 - B-roll com música teste"
+    },
+    {
+      "origem": "Final Cut/roteiro-montagem-multicamera-v02.md",
+      "destino": "Final Cut/Montagem/roteiro-montagem-multicamera-v02.md"
+    },
+    {
+      "origem": "Final Cut/Versão 07 - montagem multicâmera revisada",
+      "destino": "Final Cut/Montagem/Versão 07 - montagem multicâmera revisada"
+    },
+    {
+      "origem": "Final Cut/Versão 08 - montagem B-roll teste",
+      "destino": "Final Cut/B-roll/Versão 08 - montagem B-roll teste"
+    },
+    {
+      "origem": "Final Cut/plano-musical-v01.md",
+      "destino": "Final Cut/Música/plano-musical-v01 2.md"
+    },
+    {
+      "origem": "Final Cut/Trilha sonora - testes",
+      "destino": "Final Cut/Música/Trilha sonora - testes"
+    },
+    {
+      "origem": "Final Cut/Versão 14 - música nivelada",
+      "destino": "Final Cut/Música/Versão 14 - música nivelada"
+    },
+    {
+      "origem": "Final Cut/Versão 01 - narrativa",
+      "destino": "Final Cut/Montagem/Versão 01 - narrativa"
+    }
+  ]
+}

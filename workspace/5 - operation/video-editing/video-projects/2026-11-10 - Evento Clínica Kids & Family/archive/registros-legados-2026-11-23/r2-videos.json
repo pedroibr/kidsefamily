@@ -1,0 +1,466 @@
+{
+  "projeto": "Evento Clínica 15 de fevereiro",
+  "provedor": "AI Studio / R2",
+  "observacao": "IDs identificam assets do AI Studio; não contêm URLs assinadas. Checksum calculado localmente; confirmação indica aceitação do upload, não validação independente do conteúdo remoto.",
+  "videos": [
+    {
+      "path": "Raw/01 - Cris/Corte - Cris/Camera 1 - Cris.mp4",
+      "bytes": 188624238,
+      "sha256": "92526abd52144ca7389e9f59c16c6f046777cea91151caf9b341d039e057620c",
+      "status": "confirmado",
+      "asset_id": "a2019e04-8d32-4c1f-a669-b2f353137e7c",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/01 - Cris/Corte - Cris/Camera 2 - Cris.mp4",
+      "bytes": 268497753,
+      "sha256": "399055a3a95c32a5c65d1a6e5cf46c10b91cfc1abb491d62642acc0a8032d1e6",
+      "status": "confirmado",
+      "asset_id": "921bd7d7-e348-4d86-8542-3eeef6461b1e"
+    },
+    {
+      "path": "Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "bytes": 122837496,
+      "sha256": "aaa8ccc50c12579786ac6467a8dee904a24763bd973154f33e908fb2525604aa",
+      "status": "confirmado",
+      "asset_id": "18c2e6c1-886c-4efd-b96d-919c82091354",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/01 - Cris/Original - Cris e Jaina com cameras/1_CAMERA 1.mp4",
+      "bytes": 162725168,
+      "sha256": "7ec6eb9a28c1ade77ea789ba21562bc929b703a54570b0a38963c042ef790bec",
+      "status": "confirmado",
+      "asset_id": "310883f2-f83a-45af-9f2e-cfb0256b8bb1",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/01 - Cris/Original - Cris e Jaina com cameras/2_CAMERA 2.mp4",
+      "bytes": 201113027,
+      "sha256": "701e5b883298af749292f1efafff73af3b03565b3a2db2ef7fc3b0a271686a1a",
+      "status": "confirmado",
+      "asset_id": "0c54bfbe-d999-44e3-b5a8-66d97ac97e31",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/01 - Cris/Original - Cris e Jaina com cameras/Clinica_2026-10-24_4 - Cris e colaboradora Jaina.mp4",
+      "bytes": 178060119,
+      "sha256": "e93e13b831090b11a360d442148071a037c99a98a8959ce5aea346a93d1df9c8",
+      "status": "confirmado",
+      "asset_id": "81ad6d0b-4b7e-4e4d-abd9-68e06add5f6c",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Corte - Dra Goretti/Camera 1 - Goretti - colaboradora.mp4",
+      "bytes": 7690880,
+      "sha256": "d4836c9aadf703c8a8f1a5275822ea5f7ee845297abcc4240b9baef016a1d22d",
+      "status": "confirmado",
+      "asset_id": "04111f0e-8b7b-4930-a889-e3994d3097a0"
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Corte - Dra Goretti/Camera 2 - Goretti - colaboradora.mp4",
+      "bytes": 10495870,
+      "sha256": "c3063d111019cf2be10cb1217e9f4f289c6d0fa09022316f43966bbe118f0aa3",
+      "status": "confirmado",
+      "asset_id": "3001732b-5f46-4596-a166-da8ef5d992ee",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Corte - Dra Goretti/Corte - Dra Goretti - colaboradora.mp4",
+      "bytes": 4860736,
+      "sha256": "cd85c6fc8718dd958a7820fccf1efc02ad42c15b87d716f8eacf524ef683d4ef",
+      "status": "confirmado",
+      "asset_id": "00b07f7c-c117-41e2-9824-8c60010720c6",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Corte - Jaina/Camera 1 - Jaina.mp4",
+      "bytes": 85390158,
+      "sha256": "0be50fadff6ef3b3bea405630173985cd433faaeb58205a36579274d36408332",
+      "status": "confirmado",
+      "asset_id": "fd82d055-0737-48b2-b8d8-abd52bd7c71a",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Corte - Jaina/Camera 2 - Jaina.mp4",
+      "bytes": 90567526,
+      "sha256": "412061222dd9206bc9a97ea0d6c5d760a4a4bc9cc8b3c81bf6b9b0c02dfea239",
+      "status": "confirmado",
+      "asset_id": "4493c3d0-b2e4-49f3-b7a8-95195a1463be",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Corte - Jaina/Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+      "bytes": 54716224,
+      "sha256": "2bdb5fad2dcc4b7ac8711e38eb5612c8079054d30ee7876155f8f2c64abeac8a",
+      "status": "confirmado",
+      "asset_id": "32ae105a-3d1a-4365-bfb6-0d34f1d7da02",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Corte - Jaina/Clinica_2026-10-24_4 -  Jaina.mp4",
+      "bytes": 50476184,
+      "sha256": "0ecfc6ddc8f0810c753519273d5637e4c5b5593b4aba0c2dfc7355eb69dcf9e5",
+      "status": "confirmado",
+      "asset_id": "5f3f1e3b-57a9-4320-819f-97154dc2d492",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Original - Dra Goretti com cameras/1_CAMERA 1.mp4",
+      "bytes": 22971183,
+      "sha256": "c0655290600f8eceffa60ed0712dd398b99fddbae736b72878a3ef143f73da71",
+      "status": "confirmado",
+      "asset_id": "b7d6f702-782d-4575-ac4a-b8737a58e6a1",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Original - Dra Goretti com cameras/2_CAMERA 2.mp4",
+      "bytes": 30907469,
+      "sha256": "8466c0ce09b73a57749902fc9e8365b3d99f69c3715503d3808c400fe1b9ac55",
+      "status": "confirmado",
+      "asset_id": "f626375a-c11c-45ef-ab6e-a9fc5f9d59b6",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/Original - Dra Goretti com cameras/Clinica_2026-10-24_10 - Colaboradora e cliente Dra Goretti.mp4",
+      "bytes": 22970987,
+      "sha256": "09cf0538dd9cf7c5d96ac637c57c834714c414fe538b7924ceca77cfbda78e1e",
+      "status": "confirmado",
+      "asset_id": "29459691-f0b3-427e-8b0a-6ca8f674b51d",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/1_CAMERA 1.mp4",
+      "bytes": 40185715,
+      "sha256": "35153fe4ab92202dd2ff86fe4fa2fb88aa1b350787048fb6fe7fd7472901eb50",
+      "status": "confirmado",
+      "asset_id": "c463c1d4-f660-47d8-955c-cc77641fa7c2",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/2_CAMERA 2.mp4",
+      "bytes": 46767040,
+      "sha256": "456f7a40b5caf0fdabe1d36acf55c02c77a0b9bc8fe35feb4e21cce101098494",
+      "status": "confirmado",
+      "asset_id": "3be122bb-b349-473e-8ef4-233eb3742cf9",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/Clinica_2026-10-24_11 - Colaboradora medica dentista.mp4",
+      "bytes": 40128710,
+      "sha256": "27046b4b8f749b3034ed2341f3f806a10c16183b2305ea529d395bf9fd5b8ccb",
+      "status": "confirmado",
+      "asset_id": "9ad4385c-8fa9-41e9-9430-7b0fe7a62d21",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v2 - Recepcao/1_CAMERA 1.mp4",
+      "bytes": 22791387,
+      "sha256": "bcc886c97bf0cb726857d20481cc0086aee7cab29d4fae4d316e0462502645a8",
+      "status": "confirmado",
+      "asset_id": "8dfac889-6fff-4924-8f6c-d067d508f095",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v2 - Recepcao/2_CAMERA 2.mp4",
+      "bytes": 29951091,
+      "sha256": "ea5e967731fd11fecd4d7a47407ccf529d91d35d9a9912e498bc2ed31f18a43b",
+      "status": "confirmado",
+      "asset_id": "918b9e78-1d3b-4a34-ab8b-872397642d3b",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v2 - Recepcao/Clinica_2026-10-24_12 - Colaboradora recepcao.mp4",
+      "bytes": 22784227,
+      "sha256": "ff603439fee4ec882e9f2193c411f2ab2753643946360afc222366d851a821ef",
+      "status": "confirmado",
+      "asset_id": "31287293-4195-4187-8567-b9c30e89e46e",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v3 - Kathleen/1_CAMERA 1.mp4",
+      "bytes": 31706917,
+      "sha256": "41c4cf6d257290219e558eecf52ccd52948d99de2335247cbbb07dfca1b41e3d",
+      "status": "confirmado",
+      "asset_id": "b4b97ed4-037a-433a-8798-094b7e1c2591",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v3 - Kathleen/2_CAMERA 2.mp4",
+      "bytes": 35983766,
+      "sha256": "5328536d905aab375d5a04ce7e888015ad3014da22a3aceea457f257f13a8e99",
+      "status": "confirmado",
+      "asset_id": "47a3ec62-895a-4308-9bc8-0293d162cb7b",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v3 - Kathleen/Clinica_2026-10-24_13 - Colaboradora Kathleen.mp4",
+      "bytes": 31704267,
+      "sha256": "5c44bc82e0d10ef1dd81aa8eb80d2f5cdec7518d00a991f5f82a0393d02fa96c",
+      "status": "confirmado",
+      "asset_id": "a10230cd-6895-4e8c-b43d-0726fc92604e",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v4 - Isabel/1_CAMERA 1.mp4",
+      "bytes": 25773534,
+      "sha256": "dfebcf6d9173f3962b5b4e0cec6d3f00c29232a72a13a799f2e295c86ecd39a0",
+      "status": "confirmado",
+      "asset_id": "71a63ded-ab53-49e0-a065-f09410ddbb47",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v4 - Isabel/2_CAMERA 2.mp4",
+      "bytes": 32456985,
+      "sha256": "0f7e46cdc419579a62d834a6a03a18797898d7436bc8c0a460ef15ea6666b75f",
+      "status": "confirmado",
+      "asset_id": "06e03ea2-1ce7-46b6-a3d0-cbec4a0274d9",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v4 - Isabel/Clinica_2026-10-24_14 - Colaboradora Isabel.mp4",
+      "bytes": 25744936,
+      "sha256": "00c81330657725abf6de53dd425adff865f2d81dc27cf12d52ba9612c2fbd1d7",
+      "status": "confirmado",
+      "asset_id": "d97191ca-a8a6-4f90-a2f6-7d7a7dbd7317",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/1_CAMERA 1.mp4",
+      "bytes": 10465263,
+      "sha256": "a5448607b40b6119e63dc32c03f1c0831e9fe8d3e8f4c0af7794512b1ad018eb",
+      "status": "confirmado",
+      "asset_id": "d20f0675-bddc-490c-b71d-29e15e8c8f82",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/2_CAMERA 2.mp4",
+      "bytes": 16073871,
+      "sha256": "c7bfdfd8ffb353638794fe46825f5e2270da5682e06be8a9c3ed7044f33fcc8c",
+      "status": "confirmado",
+      "asset_id": "c8e76b44-9bc2-41d6-a75c-16bbca73ace2",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/Clinica_2026-10-24_15 - Colaborador Dr Paulo.mp4",
+      "bytes": 10455099,
+      "sha256": "43ddd711207aa9b99175773ada7d236a01b2ece6134e049f4c9b32af531087fe",
+      "status": "confirmado",
+      "asset_id": "549f45d4-a268-40c1-9f18-7cceb2cdf6a5",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v7 - Paulina/1_CAMERA 1.mp4",
+      "bytes": 26954041,
+      "sha256": "e9e41e6dc74af1ef25ceb63d48db3a7729afc9f51390381e56120547e4178c38",
+      "status": "confirmado",
+      "asset_id": "a931fafb-6501-439e-8efc-b7d3bac8eef2",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v7 - Paulina/2_CAMERA 2.mp4",
+      "bytes": 34900822,
+      "sha256": "720a6b35eb4084a9bcef2d9a3a97d1b5faab014a3a703c112f247001ed5d90db",
+      "status": "confirmado",
+      "asset_id": "6fdb88a1-0323-490a-9d5b-ac19fead5878",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v7 - Paulina/Clinica_2026-10-24_17 - Colaboradora Paulina.mp4",
+      "bytes": 26927479,
+      "sha256": "49c6516a52f6a0845a2a307037db43877d9dc3e8bdff7252d2536e4d5d353df2",
+      "status": "confirmado",
+      "asset_id": "673d70a8-ce9a-49f5-852f-bf0ae5bada7e",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/1_CAMERA 1.mp4",
+      "bytes": 13086027,
+      "sha256": "7f6d7f1aed88dd2356025188fe1447fdc4b070afff2a709b37bf1e07c55cd441",
+      "status": "confirmado",
+      "asset_id": "096e7f93-56da-413f-893c-6fb05a898350",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/2_CAMERA 2.mp4",
+      "bytes": 17395408,
+      "sha256": "d1bfa342d572b404576f087087d7bd52dc07a20efa6d874f986f11e70ee8704d",
+      "status": "confirmado",
+      "asset_id": "148f70f4-b8c2-47b6-8461-5cb50b7eb4d6",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/Clinica_2026-10-24_18 - Colaboradora protese dentaria.mp4",
+      "bytes": 13072912,
+      "sha256": "5c54fe1a0faa19a0f0bd0712f03bac5b7ed64dafb0e9e60a4be9df34654263d9",
+      "status": "confirmado",
+      "asset_id": "624a70f8-865a-4176-8c18-81adaf5d9e14",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/Corte - Dra Goretti/Camera 1 - Goretti - cliente.mp4",
+      "bytes": 24487932,
+      "sha256": "b2b8e62038877587c91c3248c5ae488aaf234089a2fe76944737a64cdceb69a9",
+      "status": "confirmado",
+      "asset_id": "7136ac8f-c657-4d0c-927d-c37fa0a00e73",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/Corte - Dra Goretti/Camera 2 - Goretti - cliente.mp4",
+      "bytes": 34901226,
+      "sha256": "374c6e135e9bff46d57b819d80593637cbfde8c85c5250f7f0930b92726eb490",
+      "status": "confirmado",
+      "asset_id": "6526741c-4d92-4e88-b782-5d982a6ded80",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/Corte - Dra Goretti/Corte - Dra Goretti - cliente.mp4",
+      "bytes": 13497936,
+      "sha256": "bbe7d7139c674725ed2db91a2e745c0fc8dc735ff9b28cdcc16b1b25331d9545",
+      "status": "confirmado",
+      "asset_id": "fb12e098-6b98-4327-bb3c-10dfd6726c1a",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v1 - Joao/1_CAMERA 1.mp4",
+      "bytes": 11078644,
+      "sha256": "adfdd34c667ef35531c76ae43aafdb440220a714cc15129a8e068a38c7f58fe8",
+      "status": "confirmado",
+      "asset_id": "b525fd0b-fb76-4109-bc71-cb17590c15b1",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v1 - Joao/2_CAMERA 2.mp4",
+      "bytes": 13960201,
+      "sha256": "08004ab6a11a1cfaf765eba7118a3223fbb16c2e661f23303296f43303dc14f9",
+      "status": "confirmado",
+      "asset_id": "7376deef-3efe-45f2-bb9f-399ec3e54632",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v1 - Joao/Clinica_2026-10-24_5 - Cliente Joao.mp4",
+      "bytes": 11260898,
+      "sha256": "9ced6403521ed2e5d8220d8dc0ea1166f2b663f38d8843af3ee2841cb2be31bb",
+      "status": "confirmado",
+      "asset_id": "dd8612a0-fbf8-424d-9480-dcf5c6c5c1a0",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v2 - Cliente/1_CAMERA 1.mp4",
+      "bytes": 32255045,
+      "sha256": "d6dd9c5d5fcc704b5701cae6f42c88f9288804c66d8480040db07d534c0bf72a",
+      "status": "confirmado",
+      "asset_id": "d44b458b-e725-4449-b090-467d61c71ae4",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v2 - Cliente/2_CAMERA 2.mp4",
+      "bytes": 40187602,
+      "sha256": "863c904ca037d1015a9a7883e3d24758bb8da04d2a8bd3ac02d001b25ab4073e",
+      "status": "confirmado",
+      "asset_id": "edfefff7-f777-4eb4-bb36-c5a891d22762",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "bytes": 33678594,
+      "sha256": "d9aa2c69095f258161de635a47323432207b45b1d009cc6fe6354ad6549e2981",
+      "status": "confirmado",
+      "asset_id": "07e23e09-4426-4b42-847f-be0f6de5564a",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v3 - Cliente/1_CAMERA 1.mp4",
+      "bytes": 15339532,
+      "sha256": "6ce0b4a8b87256ce36130e986f884efe8bfa03321694cc4c504bd864ed5d2152",
+      "status": "confirmado",
+      "asset_id": "9b454ecd-7d9e-430b-959c-346291b172b0",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v3 - Cliente/Clinica_2026-10-24_7 - Cliente.mp4",
+      "bytes": 16346377,
+      "sha256": "f544dc45cf8d3a9ca374ba1dfd0c8bfa19fc2f4fe7ef13b595698d6b7f171ca8",
+      "status": "confirmado",
+      "asset_id": "818cfccf-0eee-4c6a-9af6-96b02cb4b108",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v4 - Cliente/1_CAMERA 1.mp4",
+      "bytes": 19478011,
+      "sha256": "e03fc71f5a050bb7d9064637a7dd0d9f622eb54aaa18e0ca859833c367e6e81e",
+      "status": "confirmado",
+      "asset_id": "5a395fd0-918e-4952-8292-cf988108bc0c",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v4 - Cliente/2_CAMERA 2.mp4",
+      "bytes": 24236949,
+      "sha256": "60a89f73e11d4c267e61706891d7823d0f7fb5218c8203f0f45d541f9b2cd855",
+      "status": "confirmado",
+      "asset_id": "58ba4a0a-9b54-4a9f-a285-f43338f83644",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v4 - Cliente/Clinica_2026-10-24_8 - Cliente.mp4",
+      "bytes": 20267916,
+      "sha256": "3bd2156b12dcdb2cf897b6fe310ed3cad7a5908c8f32e690abe82e8e2ac3ba30",
+      "status": "confirmado",
+      "asset_id": "a9c53401-6b2a-4d5e-9290-f243c1474307",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v5 - Rui/1_CAMERA 1.mp4",
+      "bytes": 30416783,
+      "sha256": "afe0e9bf3ded396534e9851eb83e633412261c29473eba26b436c3915ab79805",
+      "status": "confirmado",
+      "asset_id": "a84740db-047d-4a99-b24a-a8022cdde4bf",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v5 - Rui/2_CAMERA 2.mp4",
+      "bytes": 38238207,
+      "sha256": "aa457fd37ec988e22c8c36e25c9d662a7e38341998e77731b95a4b906a14fb7f",
+      "status": "confirmado",
+      "asset_id": "b58e8775-80e1-4641-b13b-b930f8aa0ed3",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq2 - v5 - Rui/Clinica_2026-10-24_9 - Cliente Rui.mp4",
+      "bytes": 31551047,
+      "sha256": "ee2a4d570afd2475225b4bb106e4d57a69f2facadb901c20959b637b6051156a",
+      "status": "confirmado",
+      "asset_id": "d8223ce8-ba71-4e3b-82c2-03f28352589d",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq3 - v6 - Marta/1_CAMERA 1.mp4",
+      "bytes": 16149895,
+      "sha256": "714820278cac1b520b1a71bd6966c9dcdbd411eb1a2e523400e219764f0a55df",
+      "status": "confirmado",
+      "asset_id": "eba06fd3-7403-40ae-bb8b-ceb9224440db",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq3 - v6 - Marta/2_CAMERA 2.mp4",
+      "bytes": 23128493,
+      "sha256": "4ce914b4c31895239f25de0f16cee7c7dd8898c0e703241deb58d9e0739da536",
+      "status": "confirmado",
+      "asset_id": "1610dc3f-5550-4d7b-ae49-173dc3eafd4e",
+      "pendencia": ""
+    },
+    {
+      "path": "Raw/03 - Clientes/arq3 - v6 - Marta/Clinica_2026-10-24_16 - Cliente Marta.mp4",
+      "bytes": 16131051,
+      "sha256": "ab538b576b3c8b9d235f3c693389c0d008c57f220b0ee29da8f4593e6edd39b6",
+      "status": "confirmado",
+      "asset_id": "5ad651e9-6248-4008-aa83-3711b0ae3615",
+      "pendencia": ""
+    }
+  ],
+  "verificacao_recuperacao": {
+    "data": "2026-11-10",
+    "asset_id": "04111f0e-8b7b-4930-a889-e3994d3097a0",
+    "resultado": "download recuperado; tamanho e SHA-256 iguais ao arquivo local"
+  }
+}

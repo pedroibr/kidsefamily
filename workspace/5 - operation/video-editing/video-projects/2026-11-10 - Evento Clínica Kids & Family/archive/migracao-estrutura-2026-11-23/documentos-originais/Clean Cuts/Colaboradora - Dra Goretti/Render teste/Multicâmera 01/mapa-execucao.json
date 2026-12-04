@@ -1,0 +1,159 @@
+{
+  "tipo": "execucao_multicamera",
+  "versao": 1,
+  "criado_utc": "2026-11-16T12:35:04.424950+00:00",
+  "slug": "goretti-colaboradora",
+  "plano": {
+    "arquivo": "Clean Cuts/Colaboradora - Dra Goretti/Render teste/plano-de-enquadramentos.json",
+    "sha256": "11058b2eba2ea607f7ad67f0d21b2a2c434c86bb7604525915d21fffdf284e50"
+  },
+  "mapa_temporal": {
+    "arquivo": "Clean Cuts/Colaboradora - Dra Goretti/Render teste/mapa-temporal.json",
+    "sha256": "cb75d0f6fb3ef9f364eadcf77e215628643d22384983b37b11dcfbd5fbcbdd58"
+  },
+  "mapa_de_cameras": {
+    "arquivo": "Raw/02 - Colaboradores/Corte - Dra Goretti/mapa-temporal-cameras.json",
+    "sha256": "199059c2422e13f85d25c7dd816cfe2d7a39be6206aabc6ab9279395b7a227a6"
+  },
+  "relogio": "fonte_original",
+  "fps": 30,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "audio": {
+    "entrada": "Clean Cuts/Colaboradora - Dra Goretti/Render teste/clean-cut-goretti.mp4",
+    "sha256_arquivo": "9498fc9937dc94709c09e58944f168330f188ba3d9cd608d7a6575c1fcbaedea",
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "metodo": "AAC copiado sem recodificação",
+    "hash_adts_entrada": "9018fcdcb1bdaf126b4edd982acaba5d64e887faf92b7095b08dba346028dc5f",
+    "hash_adts_saida": "9018fcdcb1bdaf126b4edd982acaba5d64e887faf92b7095b08dba346028dc5f",
+    "adts_identico": true,
+    "adiantado_segundos": 0.0
+  },
+  "saida": {
+    "arquivo": "goretti-colaboradora-multicamera-01.mp4",
+    "sha256_arquivo": "4f20b3490958db6bc51e7ecaa987db0e5494251fad69248fc924fb51dfa8ddbb",
+    "duracao_input_segundos": 28.139,
+    "duracao_output_segundos": 28.139,
+    "diferenca_duracao_segundos": 0.0,
+    "quadros_input": 844,
+    "quadros_output": 844,
+    "quadros_mapa": 844,
+    "fps": 30,
+    "video_codec": "h264",
+    "resolucao": [
+      1280,
+      720
+    ]
+  },
+  "fontes_camera": {
+    "camera-1": {
+      "arquivo": "Raw/02 - Colaboradores/Corte - Dra Goretti/Camera 1 - Goretti - colaboradora.mp4",
+      "sha256_arquivo": "d4836c9aadf703c8a8f1a5275822ea5f7ee845297abcc4240b9baef016a1d22d",
+      "offset_segundos": -0.0005,
+      "offset_quadros_arredondado": 0
+    },
+    "camera-2": {
+      "arquivo": "Raw/02 - Colaboradores/Corte - Dra Goretti/Camera 2 - Goretti - colaboradora.mp4",
+      "sha256_arquivo": "c3063d111019cf2be10cb1217e9f4f289c6d0fa09022316f43966bbe118f0aa3",
+      "offset_segundos": -0.0005,
+      "offset_quadros_arredondado": 0
+    }
+  },
+  "ocorrencias": [
+    {
+      "id": 1,
+      "source_start": 1200,
+      "source_end": 2044,
+      "output_start": 0,
+      "output_end": 844,
+      "origin_start": 39.98,
+      "origin_end": 68.119
+    }
+  ],
+  "cobertura_enquadramentos": [
+    {
+      "output_frames": [
+        0,
+        150
+      ],
+      "reference_source_frames": [
+        1200,
+        1350
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        1200,
+        1350
+      ],
+      "camera_offset_seconds": -0.0005,
+      "motivo": "padrão",
+      "occurrence_id": 1
+    },
+    {
+      "output_frames": [
+        150,
+        450
+      ],
+      "reference_source_frames": [
+        1350,
+        1650
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        1350,
+        1650
+      ],
+      "camera_offset_seconds": -0.0005,
+      "motivo": "SRT 1 00:00:44.980–00:00:54.980",
+      "occurrence_id": 1
+    },
+    {
+      "output_frames": [
+        450,
+        844
+      ],
+      "reference_source_frames": [
+        1650,
+        2044
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        1650,
+        2044
+      ],
+      "camera_offset_seconds": -0.0005,
+      "motivo": "padrão",
+      "occurrence_id": 1
+    }
+  ],
+  "codificacao_video": {
+    "codec": "libx264",
+    "preset": "veryfast",
+    "crf": 19,
+    "pix_fmt": "yuv420p",
+    "somente_imagem_alterada": true
+  },
+  "validacao": {
+    "duracao_ate_um_quadro": true,
+    "contagem_quadros_exata": true,
+    "hash_fluxo_aac_adts_identico": true
+  },
+  "inspecao_visual": {
+    "quadros_saida_inspecionados": [
+      0,
+      149,
+      150,
+      449,
+      450,
+      843
+    ],
+    "fontes_comparadas": [
+      "camera-1",
+      "camera-2",
+      "saida renderizada"
+    ],
+    "resultado": "Transições, continuidade e correspondência do enquadramento renderizado com a câmera selecionada conferidas nas bordas de todos os blocos e nos extremos.",
+    "nota_relogio": "Câmeras já cortadas e alinhadas: usados tempos relativos nos arquivos cortados; inícios do bruto não reaplicados."
+  }
+}

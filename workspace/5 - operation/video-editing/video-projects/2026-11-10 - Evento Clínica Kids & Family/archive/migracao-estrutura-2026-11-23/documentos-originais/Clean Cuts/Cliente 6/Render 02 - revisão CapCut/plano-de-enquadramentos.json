@@ -1,0 +1,172 @@
+{
+  "versao_formato": 1,
+  "status": "proposta_pendente_revisao_visual_e_auditiva",
+  "srt": "selecao-ocorrencias-mapa.srt",
+  "srt_sha256": "5a55364a76bca3de70cea140cb72836481abf6e25cdd068091faf4b09b994862",
+  "mapa_temporal": "mapa-temporal.json",
+  "mapa_sha256": "8868f5519d3430b8ba5faeb7d03ba1f805b6055a7542c33c3c99d5c6104342b8",
+  "relogio": "fonte_original",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "sincronizacao": "referência do mapa e dos tempos",
+      "duracao_segundos": 445.633333
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/1_CAMERA 1.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:47.500, 00:02:38.967, 00:06:16.200; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 445.633333
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/2_CAMERA 2.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:47.500, 00:02:38.967, 00:06:16.200; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 445.633333
+    },
+    {
+      "camera": "camera-3",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/3_CAMERA 3.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:47.500, 00:02:38.967, 00:06:16.200; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 445.633333
+    }
+  ],
+  "audio": "Preservar faixa do MP4 do Render 02 correspondente; sem alteração de conteúdo ou duração.",
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "E fiz uma pergunta no Facebook e responderam -me com várias recomendações.",
+      "inicio_srt": "00:01:01.500",
+      "fim_srt": "00:01:07.967",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:01.500",
+          "fim": "00:01:07.967",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Evidenciar a recomendação que motivou a escolha."
+        }
+      ]
+    },
+    {
+      "numero_srt": 4,
+      "texto_literal": "Eu, na verdade, não reparei em nada de diferente ao nível do crescimento, do rosto, da respiração não estava de todo consciente de que era algo que eu tinha que prestar atenção. Portanto, isso foi algo que me foi trazido à consciência quando eu comecei a vir aqui à clínica com ela.",
+      "inicio_srt": "00:01:30.900",
+      "fim_srt": "00:01:56.133",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:40.120",
+          "fim": "00:01:49.880",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Aproximar a tomada de consciência sobre o que deveria observar."
+        }
+      ]
+    },
+    {
+      "numero_srt": 5,
+      "texto_literal": "A primeira consulta aqui na clínica foi já de si muito diferente. daquilo que eu estava à espera. Apesar de eu querer um sítio e de procurar um dentista, que era o que eu procurava, um dentista para a minha filha. que a soubesse acolher, que soubesse lidar com ela com carinho, com paciência.",
+      "inicio_srt": "00:02:14.200",
+      "fim_srt": "00:02:37.967",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:28.280",
+          "fim": "00:02:37.967",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destacar o acolhimento, carinho e paciência procurados para a filha."
+        }
+      ]
+    },
+    {
+      "numero_srt": 6,
+      "texto_literal": "Eu não estava de todo à espera do tipo de tratamento que encontrei. E logo na primeira consulta eu percebi que realmente este era um sítio muito diferente de todos os outros.",
+      "inicio_srt": "00:02:37.967",
+      "fim_srt": "00:02:49.900",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:37.967",
+          "fim": "00:02:49.900",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destacar a surpresa com o atendimento e sua diferença."
+        }
+      ]
+    },
+    {
+      "numero_srt": 8,
+      "texto_literal": "A vinda da íris aqui à clínica é muito normal, tranquila, sem qualquer tipo de receios, ao contrário de mim, que cresci. a ter um bocadinho de medo de vir ao dentista, a íris não tem medo nenhum, vem super tranquila Fica sempre um bocadinho nervosa quando não sabe o que é que vai acontecer, mas isso é rapidamente dissipado com toda a atenção e cuidado que lhe são dedicados, e tudo lhe é explicado, e ela precisa mesmo disso. Isso é uma criança que precisa saber tudo e que tudo lhe seja explicado e isso acontece aqui, portanto ela sente -se muito confortável.",
+      "inicio_srt": "00:03:38.267",
+      "fim_srt": "00:04:18.633",
+      "enquadramentos": [
+        {
+          "inicio": "00:03:51.800",
+          "fim": "00:04:03.000",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Aproximar o contraste entre o medo da mãe e a tranquilidade da filha."
+        },
+        {
+          "inicio": "00:04:09.640",
+          "fim": "00:04:18.633",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Valorizar a explicação e o conforto com que termina a ideia."
+        }
+      ]
+    },
+    {
+      "numero_srt": 9,
+      "texto_literal": "O maior conselho que eu daria aos pais é que realmente estarmos atentos ao nosso filho ou à nossa filha de uma forma Eu sinto que ninguém nos ensina a estar, realmente a olhar para a forma como eles respiram, à forma como eles dormem. E eu sabia que a minha filha não dormia bem. Eu só não sabia que a saúde oral dela estava relacionada com isso.",
+      "inicio_srt": "00:04:49.000",
+      "fim_srt": "00:05:21.033",
+      "enquadramentos": [
+        {
+          "inicio": "00:04:49.000",
+          "fim": "00:05:02.599",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Abrir o conselho com um ângulo próximo; regressar ao frontal quando desenvolve o olhar para os sinais."
+        },
+        {
+          "inicio": "00:05:11.720",
+          "fim": "00:05:21.033",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Enfatizar a descoberta da relação entre sono e saúde oral."
+        }
+      ]
+    },
+    {
+      "numero_srt": 11,
+      "texto_literal": "Como é que anda durante o dia, se está muito cansada ou não? Como é que respira -se de boca aberta, se respira pelo nariz, porque era também um problema na minha filha e que eu não percebia tempadamente. e que trouxe outros problemas que estamos agora a resolver. E isso é muito importante de se fazer e quanto mais cedo,",
+      "inicio_srt": "00:05:59.200",
+      "fim_srt": "00:06:18.200",
+      "enquadramentos": [
+        {
+          "inicio": "00:05:59.200",
+          "fim": "00:06:18.200",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Fechar com o conselho aos pais."
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "SRT derivado das ocorrências exatas do mapa Render 02; texto automático concatenado apenas para referência, pode conter erros e cruzar bordas. Os tempos originais são inclusivos no início e exclusivos no fim.",
+    "Manter integralmente o áudio do MP4 do Render 02; trocar apenas imagens, sem encurtar as ocorrências.",
+    "Câmera 1 frontal e câmera 2 lateral, avaliadas em três quadros; as escolhas e a sincronia labial devem ser verificadas nos pontos de troca por reprodução. Fonte 720p: 110% pode reduzir nitidez.",
+    "O PCM compartilhado apoia o mapeamento amostrado, mas não confirma toda a sincronia audiovisual ou a ausência de deriva.",
+    "Refinamento editorial: trocas internas sugeridas em mudanças de frase ou de ideia; os demais intervalos mantêm o padrão. Conferir pontos por escuta e sincronismo labial antes de executar; não há cortes de áudio."
+  ]
+}

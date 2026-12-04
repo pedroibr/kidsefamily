@@ -1,0 +1,224 @@
+{
+  "tipo": "execucao_multicamera",
+  "versao": 1,
+  "criado_utc": "2026-11-16T12:32:53.499937+00:00",
+  "slug": "paulina",
+  "plano": {
+    "arquivo": "Clean Cuts/Colaboradora - Paulina/Render 02 - revisão CapCut/plano-de-enquadramentos.json",
+    "sha256": "bce788e16759e4538b2f93b7deb4f1420b5858f37cbeb9939871d48ac282c865"
+  },
+  "mapa_temporal": {
+    "arquivo": "Clean Cuts/Colaboradora - Paulina/Render 02 - revisão CapCut/mapa-temporal.json",
+    "sha256": "d5bc72516f7307948b5940bc02db583d13e9c19081c625fc9d16c3594dbf3b2d"
+  },
+  "mapa_de_cameras": null,
+  "relogio": "fonte_original",
+  "fps": 30,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "audio": {
+    "entrada": "Clean Cuts/Colaboradora - Paulina/Render 02 - revisão CapCut/clean-cut-paulina.mp4",
+    "sha256_arquivo": "377d0da5bf3446a9138247aa4e3f3308b2caaffa0ea883a5b203ca9f64cc07e4",
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "metodo": "AAC copiado sem recodificação",
+    "hash_adts_entrada": "4f610c91e4b016c4b446ae12a3093e7c10bbbe711c2f17ddd9dd888d40b16885",
+    "hash_adts_saida": "4f610c91e4b016c4b446ae12a3093e7c10bbbe711c2f17ddd9dd888d40b16885",
+    "adts_identico": true,
+    "adiantado_segundos": 0.0
+  },
+  "saida": {
+    "arquivo": "paulina-multicamera-01.mp4",
+    "sha256_arquivo": "bc144f83fafce601ddfc8b41d1124ded3af11e76143e6358e9c5bc2b032e0a28",
+    "duracao_input_segundos": 58.733333,
+    "duracao_output_segundos": 58.733333,
+    "diferenca_duracao_segundos": 0.0,
+    "quadros_input": 1762,
+    "quadros_output": 1762,
+    "quadros_mapa": 1762,
+    "fps": 30,
+    "video_codec": "h264",
+    "resolucao": [
+      1280,
+      720
+    ]
+  },
+  "fontes_camera": {
+    "camera-1": {
+      "arquivo": "Raw/02 - Colaboradores/arq3 - v7 - Paulina/1_CAMERA 1.mp4",
+      "sha256_arquivo": "e9e41e6dc74af1ef25ceb63d48db3a7729afc9f51390381e56120547e4178c38",
+      "offset_segundos": 0.0,
+      "offset_quadros_arredondado": 0
+    },
+    "camera-2": {
+      "arquivo": "Raw/02 - Colaboradores/arq3 - v7 - Paulina/2_CAMERA 2.mp4",
+      "sha256_arquivo": "720a6b35eb4084a9bcef2d9a3a97d1b5faab014a3a703c112f247001ed5d90db",
+      "offset_segundos": 0.0,
+      "offset_quadros_arredondado": 0
+    }
+  },
+  "ocorrencias": [
+    {
+      "id": 1,
+      "source_start": 1114,
+      "source_end": 1568,
+      "output_start": 0,
+      "output_end": 454,
+      "origin_start": 37.13333333333333,
+      "origin_end": 52.266666666666666
+    },
+    {
+      "id": 2,
+      "source_start": 2840,
+      "source_end": 4148,
+      "output_start": 454,
+      "output_end": 1762,
+      "origin_start": 94.66666666666667,
+      "origin_end": 138.26666666666668
+    }
+  ],
+  "cobertura_enquadramentos": [
+    {
+      "output_frames": [
+        0,
+        114
+      ],
+      "reference_source_frames": [
+        1114,
+        1228
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        1114,
+        1228
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 1
+    },
+    {
+      "output_frames": [
+        114,
+        318
+      ],
+      "reference_source_frames": [
+        1228,
+        1432
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        1228,
+        1432
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "SRT 1 00:00:40.917–00:00:47.727",
+      "occurrence_id": 1
+    },
+    {
+      "output_frames": [
+        318,
+        454
+      ],
+      "reference_source_frames": [
+        1432,
+        1568
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        1432,
+        1568
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 1
+    },
+    {
+      "output_frames": [
+        454,
+        605
+      ],
+      "reference_source_frames": [
+        2840,
+        2991
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        2840,
+        2991
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 2
+    },
+    {
+      "output_frames": [
+        605,
+        905
+      ],
+      "reference_source_frames": [
+        2991,
+        3291
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        2991,
+        3291
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "SRT 2 00:01:39.667–00:01:49.667",
+      "occurrence_id": 2
+    },
+    {
+      "output_frames": [
+        905,
+        1762
+      ],
+      "reference_source_frames": [
+        3291,
+        4148
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        3291,
+        4148
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 2
+    }
+  ],
+  "codificacao_video": {
+    "codec": "libx264",
+    "preset": "veryfast",
+    "crf": 19,
+    "pix_fmt": "yuv420p",
+    "somente_imagem_alterada": true
+  },
+  "validacao": {
+    "duracao_ate_um_quadro": true,
+    "contagem_quadros_exata": true,
+    "hash_fluxo_aac_adts_identico": true
+  },
+  "inspecao_visual": {
+    "quadros_saida_inspecionados": [
+      0,
+      113,
+      114,
+      317,
+      318,
+      453,
+      454,
+      604,
+      605,
+      904,
+      905,
+      1761
+    ],
+    "fontes_comparadas": [
+      "camera-1",
+      "camera-2",
+      "saida renderizada"
+    ],
+    "resultado": "Transições, continuidade e correspondência do enquadramento renderizado com a câmera selecionada conferidas nas bordas de todos os blocos e nos extremos."
+  }
+}

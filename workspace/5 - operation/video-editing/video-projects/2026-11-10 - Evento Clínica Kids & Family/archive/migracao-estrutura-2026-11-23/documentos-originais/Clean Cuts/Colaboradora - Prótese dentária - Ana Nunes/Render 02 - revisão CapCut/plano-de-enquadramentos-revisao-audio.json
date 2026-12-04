@@ -1,0 +1,315 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "63dfa99ed254a7a5e35d18ca9fe6c7dbdaff08ac7a92e620f2c8d2e75fa373ef",
+  "relogio": "fonte_original",
+  "camera_referencia": "referencia",
+  "fontes": [
+    {
+      "camera": "referencia",
+      "arquivo": "../../../Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/Clinica_2026-10-24_18 - Colaboradora protese dentaria.mp4",
+      "sha256": "5c54fe1a0faa19a0f0bd0712f03bac5b7ed64dafb0e9e60a4be9df34654263d9",
+      "sincronizacao": "relógio da seleção"
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/1_CAMERA 1.mp4",
+      "sha256": "7f6d7f1aed88dd2356025188fe1447fdc4b070afff2a709b37bf1e07c55cd441",
+      "enquadramento": "frontal",
+      "mapeamento": "tempo_câmera = tempo_referência + (0) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 1. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/2_CAMERA 2.mp4",
+      "sha256": "d1bfa342d572b404576f087087d7bd52dc07a20efa6d874f986f11e70ee8704d",
+      "enquadramento": "lateral",
+      "mapeamento": "tempo_câmera = tempo_referência + (-0.002) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 0.9998. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 1,
+      "texto_literal": "Olá, meu nome é Ana Nunes e eu sou técnica de protosentária. que trabalho aqui na clínica para a doutora Cristiane e para esta equipa maravilhosa com o Dr. Paulo e com a Dra Mariana e tenho feito os trabalhos de proto sedentária cá para a clínica.",
+      "inicio_srt": "00:00:06.700",
+      "fim_srt": "00:00:23.633",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:12.133",
+          "fim": "00:00:23.633",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 2,
+      "texto_literal": "e depois vim conhecer a doutora Cristiana, que foi um prazer e que me recebeu de braços abertos, e foi pelo desafio em si, pelos casos clínicos. e por me propor a fazer mais e melhor pelos nossos pacientes. E foi um gosto e um prazer enorme aceitar este desafio que me foi colocado por parte.",
+      "inicio_srt": "00:00:40.567",
+      "fim_srt": "00:01:09.833",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:58.133",
+          "fim": "00:01:09.833",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "I think it 's a entrega, the means that the Dutch proportion diariat. Sem dúvida.",
+      "inicio_srt": "00:01:16.667",
+      "fim_srt": "00:01:32.000",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:26.467",
+          "fim": "00:01:32.000",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "arquivo": "clean-cut-ana-nunes.mp4",
+    "sha256": "5f7d224b33508160e6dedcb130b1ca9d7445756bef0e717514f4b34c5770e4b3",
+    "instrucao": "Preservar integralmente o áudio do corte ajustado; trocar somente imagem."
+  },
+  "mapa_temporal": {
+    "arquivo": "mapa-temporal.json",
+    "sha256": "ae3b578c231f11c701fdc78e94dca3cfd8b96f133b7905830c5facf9e38410c4",
+    "instrucao": "Converter tempos originais para a timeline cortada usando ocorrências; as decisões cobrem intervalos contínuos, inclusive pausas entre legendas."
+  },
+  "limitacoes": [
+    "Plano editorial, não executado. Revisar sincronização audiovisual, enquadramento e pontos de troca no vídeo inteiro antes de montar.",
+    "Transcrição automática e limites carecem de revisão auditiva.",
+    "A correlação de áudio não comprova sincronia labial quando os arquivos compartilham a mesma trilha.",
+    "Os tempos sugeridos são pontos de partida; revisar fala, movimentos e sincronia labial antes de editar. Ocorrências curtas mantêm câmera frontal."
+  ],
+  "fonte_srt_transcricao": {
+    "arquivo": "selecao-tempo-original.srt",
+    "sha256": "57e4a3404bd99a5aaa5246e6afb66c4236c89f17cd7f84cb2f3a27e4599c3e03",
+    "observacao": "Texto automático agrupado por ocorrência sem correção; pode ter lacunas, sobreposições ou erros."
+  },
+  "mapa_sha256": "ae3b578c231f11c701fdc78e94dca3cfd8b96f133b7905830c5facf9e38410c4",
+  "status": "proposta_pendente_escuta_e_aprovacao",
+  "referencia_audio": {
+    "arquivo": "clean-cut-ana-nunes.mp4",
+    "sha256_arquivo": "5f7d224b33508160e6dedcb130b1ca9d7445756bef0e717514f4b34c5770e4b3",
+    "observacao": "Manter integralmente o áudio deste corte ajustado; não substituir pelas câmeras."
+  },
+  "revisao_acustica": {
+    "metodo": "RMS mono 8 kHz em janelas de 10 ms; candidato de baixo nível abaixo de -38 dBFS durante pelo menos 80 ms, cruzado com transcrição automática por palavra.",
+    "limites": "Não houve escuta; baixo nível não comprova ausência de voz e tempos/transcrição automática podem errar. Pontos internos são candidatos pendentes de revisão auditiva e de continuidade visual.",
+    "analise_audio_completo_s": 85.5,
+    "transcricao": "../../../Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/words.json",
+    "trechos": [
+      {
+        "inicio_saida_s": 5.433,
+        "fim_saida_s": 16.933,
+        "duracao_s": 11.5,
+        "ocorrencia": 1,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 5.433,
+            "origem_s": 12.133,
+            "rms_medio_dbfs_40ms": -53.1,
+            "pausa_detectada_saida_s": [
+              5.35,
+              5.53
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "Nunes",
+              "e",
+              "eu",
+              "sou",
+              "técnica",
+              "de",
+              "protosentária.",
+              "que"
+            ],
+            "palavras_depois": [
+              "trabalho",
+              "aqui",
+              "na",
+              "clínica",
+              "para",
+              "a",
+              "doutora",
+              "Cristiane"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 16.933,
+            "origem_s": 23.633,
+            "rms_medio_dbfs_40ms": -54.8,
+            "pausa_detectada_saida_s": [
+              16.21,
+              17.3
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "os",
+              "trabalhos",
+              "de",
+              "proto",
+              "sedentária",
+              "cá",
+              "para",
+              "a"
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 34.5,
+        "fim_saida_s": 46.2,
+        "duracao_s": 11.7,
+        "ocorrencia": 2,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 34.5,
+            "origem_s": 58.133,
+            "rms_medio_dbfs_40ms": -61.5,
+            "pausa_detectada_saida_s": [
+              34.26,
+              34.74
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "si",
+              ",",
+              "pelos",
+              "casos",
+              "clínicos.",
+              "e",
+              "por",
+              "me"
+            ],
+            "palavras_depois": [
+              "propor",
+              "a",
+              "fazer",
+              "mais",
+              "e",
+              "melhor",
+              "pelos",
+              "nossos"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 46.2,
+            "origem_s": 69.833,
+            "rms_medio_dbfs_40ms": -55.8,
+            "pausa_detectada_saida_s": [
+              45.97,
+              46.4
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "este",
+              "desafio",
+              "que",
+              "me",
+              "foi",
+              "colocado",
+              "por",
+              "parte."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 56.0,
+        "fim_saida_s": 61.533,
+        "duracao_s": 5.533,
+        "ocorrencia": 3,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 56.0,
+            "origem_s": 86.467,
+            "rms_medio_dbfs_40ms": -46.8,
+            "pausa_detectada_saida_s": [
+              55.88,
+              56.09
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              ",",
+              "the",
+              "means",
+              "that",
+              "the",
+              "Dutch",
+              "proportion",
+              "diariat."
+            ],
+            "palavras_depois": [
+              "Sem"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 61.533,
+            "origem_s": 92.0,
+            "rms_medio_dbfs_40ms": -46.0,
+            "pausa_detectada_saida_s": null,
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "the",
+              "means",
+              "that",
+              "the",
+              "Dutch",
+              "proportion",
+              "diariat.",
+              "Sem"
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      }
+    ]
+  },
+  "notas_revisao": [
+    "Novo plano de imagens; não altera seleção ou áudio. Valores orientativos de ritmo, não regras rígidas.",
+    "Planos e ângulos foram herdados das fontes e evidências anteriores; sincronismo labial ainda deve ser conferido em movimento.",
+    "Aprovados previamente: preservar o padrão de João e Médica dentista quando aplicável.",
+    "Densidade revista a pedido: procurar aproximadamente um destaque a cada 30–40 s, com flexibilidade e sem trocar no meio de fala por obrigação de ritmo."
+  ]
+}

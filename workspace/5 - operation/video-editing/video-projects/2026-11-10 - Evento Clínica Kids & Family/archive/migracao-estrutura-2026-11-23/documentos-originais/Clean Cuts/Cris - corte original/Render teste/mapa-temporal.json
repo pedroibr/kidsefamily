@@ -1,0 +1,172 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-cris.mp4",
+  "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+  "srt_fonte_tempo": "../clean-cut.srt",
+  "video": {
+    "codec": "h264",
+    "preset": "veryfast",
+    "crf": 19,
+    "resolucao": "1280x720",
+    "fps_modo": "passthrough",
+    "fps_nominal_fonte": "30/1",
+    "pixel_format": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709"
+  },
+  "audio": {
+    "codec": "aac",
+    "bitrate": "192k",
+    "sample_rate_hz": 48000,
+    "channels": 2
+  },
+  "legendas": "nao_incluidas",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 113.32,
+      "origem_fim": 132.82,
+      "saida_inicio": 0.0,
+      "saida_fim": 19.5,
+      "velocidade": 1.0
+    },
+    {
+      "id": 2,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 136.84,
+      "origem_fim": 141.96,
+      "saida_inicio": 19.5,
+      "saida_fim": 24.62,
+      "velocidade": 1.0
+    },
+    {
+      "id": 3,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 216.0,
+      "origem_fim": 228.48,
+      "saida_inicio": 24.62,
+      "saida_fim": 37.1,
+      "velocidade": 1.0
+    },
+    {
+      "id": 4,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 246.98,
+      "origem_fim": 260.72,
+      "saida_inicio": 37.1,
+      "saida_fim": 50.84,
+      "velocidade": 1.0
+    },
+    {
+      "id": 5,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 360.039,
+      "origem_fim": 379.78,
+      "saida_inicio": 50.84,
+      "saida_fim": 70.581,
+      "velocidade": 1.0
+    },
+    {
+      "id": 6,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 423.6,
+      "origem_fim": 427.68,
+      "saida_inicio": 70.581,
+      "saida_fim": 74.661,
+      "velocidade": 1.0
+    },
+    {
+      "id": 7,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 635.02,
+      "origem_fim": 679.76,
+      "saida_inicio": 74.661,
+      "saida_fim": 119.401,
+      "velocidade": 1.0
+    },
+    {
+      "id": 8,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 692.16,
+      "origem_fim": 702.62,
+      "saida_inicio": 119.401,
+      "saida_fim": 129.861,
+      "velocidade": 1.0
+    },
+    {
+      "id": 9,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 711.18,
+      "origem_fim": 713.956,
+      "saida_inicio": 129.861,
+      "saida_fim": 132.637,
+      "velocidade": 1.0
+    },
+    {
+      "id": 10,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 722.04,
+      "origem_fim": 729.841,
+      "saida_inicio": 132.637,
+      "saida_fim": 140.438,
+      "velocidade": 1.0
+    },
+    {
+      "id": 11,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 771.78,
+      "origem_fim": 779.512,
+      "saida_inicio": 140.438,
+      "saida_fim": 148.17,
+      "velocidade": 1.0
+    },
+    {
+      "id": 12,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 875.2,
+      "origem_fim": 889.519,
+      "saida_inicio": 148.17,
+      "saida_fim": 162.489,
+      "velocidade": 1.0
+    },
+    {
+      "id": 13,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 976.98,
+      "origem_fim": 992.839,
+      "saida_inicio": 162.489,
+      "saida_fim": 178.348,
+      "velocidade": 1.0
+    },
+    {
+      "id": 14,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 1102.32,
+      "origem_fim": 1113.76,
+      "saida_inicio": 178.348,
+      "saida_fim": 189.788,
+      "velocidade": 1.0
+    }
+  ],
+  "duracao_planejada_s": 189.788,
+  "duracao_render_s": 189.867,
+  "tolerancia_validacao_s": 0.517,
+  "validacoes": {
+    "h264": true,
+    "dimensions": true,
+    "pix_fmt": true,
+    "fps_nominal": true,
+    "audio_aac_192k": true,
+    "no_subtitles": true,
+    "color_color_range": true,
+    "color_color_space": true,
+    "color_color_primaries": true,
+    "color_color_transfer": true,
+    "duration_close": true
+  }
+}

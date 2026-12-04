@@ -1,0 +1,68 @@
+{
+  "versao_formato": 1,
+  "status": "proposta_pendente_aprovacao_e_confirmacao_final_de_sincronia",
+  "srt": "selecao-marcacoes-capcut.srt",
+  "srt_sha256": "b6193f632719b1bb3b5b0badb23c5c9c330856a91614e62cb274a522200038a7",
+  "relogio": "fonte_original",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v1 - Joao/Clinica_2026-10-24_5 - Cliente Joao.mp4",
+      "sincronizacao": "referencia audio e tempos de selecao"
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v1 - Joao/1_CAMERA 1.mp4",
+      "sincronizacao": "audio PCM 8kHz identico ao combinado em 10–13s, 63–66s e 155–158s; cobertura e sincronia completa ainda a verificar",
+      "offset_segundos": "provisorio 0; confirmar"
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v1 - Joao/2_CAMERA 2.mp4",
+      "sincronizacao": "audio PCM 8kHz identico ao combinado em 10–13s, 63–66s e 155–158s; cobertura e sincronia completa ainda a verificar",
+      "offset_segundos": "provisorio 0; confirmar"
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "Foi muito boa, fomos bem atendidos, uma equipa espetacular.",
+      "inicio_srt": "00:01:02.000",
+      "fim_srt": "00:01:06.700",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:02.000",
+          "fim": "00:01:06.700",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Valorizar a avaliação positiva da equipa e cobrir a junção."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "diria para vir aqui à Clínica Dentária Cristiana, porque são pessoas espetaculares, atendem bem e faz quando é que estamos em casa, é uma família.",
+      "inicio_srt": "00:02:34.167",
+      "fim_srt": "00:02:47.533",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:40.940",
+          "fim": "00:02:47.533",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Ênfase proposta para o trecho final sobre atendimento e ambiente familiar; posição sujeita a escuta."
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "Câmera 1 frontal; câmera 2 lateral em quadro mais fechado, conferido visualmente aos 16s.",
+    "Trocas em cortes de conteúdo e uma troca interna sugerida, sujeita a escuta e verificação visual.",
+    "A fonte do áudio será o combinado, preservando a continuidade das falas; não alterar durações do clean cut."
+  ]
+}

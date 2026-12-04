@@ -1,0 +1,28 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-marta.mp4",
+  "selecao_srt": "../clean-cut.srt",
+  "observacao": "Os tempos de saída são nominais; limites de quadros e concatenação podem causar pequenas diferenças. Render sem legendas, com resolução, taxa de quadros e tags de cor da fonte.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../Raw/03 - Clientes/arq3 - v6 - Marta/Clinica_2026-10-24_16 - Cliente Marta.mp4",
+      "origem_inicio": 30.56,
+      "origem_fim": 73.9,
+      "saida_inicio_aproximado": 0.0,
+      "saida_fim_aproximado": 43.34,
+      "velocidade": 1
+    },
+    {
+      "id": 2,
+      "fonte": "../../../Raw/03 - Clientes/arq3 - v6 - Marta/Clinica_2026-10-24_16 - Cliente Marta.mp4",
+      "origem_inicio": 77.62,
+      "origem_fim": 104.28,
+      "saida_inicio_aproximado": 43.34,
+      "saida_fim_aproximado": 70.0,
+      "velocidade": 1
+    }
+  ]
+}

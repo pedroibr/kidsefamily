@@ -1,0 +1,223 @@
+{
+  "versao_formato": 1,
+  "status": "proposta_pendente_escuta_e_aprovacao",
+  "srt": "selecao-ocorrencias-mapa.srt",
+  "srt_sha256": "d7e60683ef1d4c433c8598a3ce40effbe864be75ef2f30f3a2a76fa4d2b9c524",
+  "mapa_temporal": "mapa-temporal.json",
+  "mapa_sha256": "ce31938695d1f103d4ec8409dccf8c86204c1bce314729f2a03bd6af00779374",
+  "relogio": "fonte_original",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v4 - Cliente/Clinica_2026-10-24_8 - Cliente.mp4",
+      "sincronizacao": "referência do mapa e dos tempos",
+      "duracao_segundos": 363.967
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v4 - Cliente/1_CAMERA 1.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:07.900, 00:03:25.600, 00:04:00.467; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 363.966667
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v4 - Cliente/2_CAMERA 2.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:07.900, 00:03:25.600, 00:04:00.467; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 363.966667
+    },
+    {
+      "camera": "camera-3",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v4 - Cliente/3_CAMERA 3.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:07.900, 00:03:25.600, 00:04:00.467; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 363.966667
+    }
+  ],
+  "audio": "Preservar faixa do MP4 do Render 02 correspondente; sem alteração de conteúdo ou duração.",
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 1,
+      "texto_literal": "Nós ainda estávamos no Rio de Janeiro fazendo tratamento. dos dentinhos da Letícia e a dentista lá conhecia a doutora Cris e nos indicou a doutora Cris para que aqui quando Estivéssemos, continuássemos o tratamento da Letícia.",
+      "inicio_srt": "00:00:06.900",
+      "fim_srt": "00:00:26.233",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:12.100",
+          "fim": "00:00:26.233",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 4,
+      "texto_literal": "não chupava mais o dedinho, perdeu o hábito com o uso do aparelho também. Noite",
+      "inicio_srt": "00:03:24.600",
+      "fim_srt": "00:03:29.767",
+      "enquadramentos": [
+        {
+          "inicio": "00:03:24.600",
+          "fim": "00:03:29.767",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "SRT derivado das ocorrências exatas do mapa Render 02; texto automático concatenado apenas para referência, pode conter erros e cruzar bordas. Os tempos originais são inclusivos no início e exclusivos no fim.",
+    "Manter integralmente o áudio do MP4 do Render 02; trocar apenas imagens, sem encurtar as ocorrências.",
+    "Câmera 1 frontal e câmera 2 lateral, avaliadas em três quadros; as escolhas e a sincronia labial devem ser verificadas nos pontos de troca por reprodução. Fonte 720p: 110% pode reduzir nitidez.",
+    "O PCM compartilhado apoia o mapeamento amostrado, mas não confirma toda a sincronia audiovisual ou a ausência de deriva."
+  ],
+  "referencia_audio": {
+    "arquivo": "clean-cut-cliente-8.mp4",
+    "sha256_arquivo": "b5a01a232d16a5e3b9ea46a13b8e179eb30567887909c0a0ed4b946804f53f99",
+    "observacao": "Manter integralmente o áudio deste corte ajustado; não substituir pelas câmeras."
+  },
+  "revisao_acustica": {
+    "metodo": "RMS mono 8 kHz em janelas de 10 ms; candidato de baixo nível abaixo de -38 dBFS durante pelo menos 80 ms, cruzado com transcrição automática por palavra.",
+    "limites": "Não houve escuta; baixo nível não comprova ausência de voz e tempos/transcrição automática podem errar. Pontos internos são candidatos pendentes de revisão auditiva e de continuidade visual.",
+    "analise_audio_completo_s": 61.13,
+    "transcricao": "../../../Raw/03 - Clientes/arq2 - v4 - Cliente/words.json",
+    "trechos": [
+      {
+        "inicio_saida_s": 5.2,
+        "fim_saida_s": 19.333,
+        "duracao_s": 14.133,
+        "ocorrencia": 1,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 5.2,
+            "origem_s": 12.1,
+            "rms_medio_dbfs_40ms": -58.3,
+            "pausa_detectada_saida_s": [
+              5.12,
+              5.3
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "ainda",
+              "estávamos",
+              "no",
+              "Rio",
+              "de",
+              "Janeiro",
+              "fazendo",
+              "tratamento."
+            ],
+            "palavras_depois": [
+              "dos",
+              "dentinhos",
+              "da",
+              "Letícia",
+              "e",
+              "a",
+              "dentista",
+              "lá"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 19.333,
+            "origem_s": 26.233,
+            "rms_medio_dbfs_40ms": -45.9,
+            "pausa_detectada_saida_s": null,
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "aqui",
+              "quando",
+              "Estivéssemos,",
+              "continuássemos",
+              "o",
+              "tratamento",
+              "da",
+              "Letícia."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 39.033,
+        "fim_saida_s": 44.2,
+        "duracao_s": 5.167,
+        "ocorrencia": 4,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 39.033,
+            "origem_s": 204.6,
+            "rms_medio_dbfs_40ms": -58.7,
+            "pausa_detectada_saida_s": [
+              38.77,
+              39.09
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [],
+            "palavras_depois": [
+              "chupava",
+              "mais",
+              "o",
+              "dedinho,",
+              "perdeu",
+              "o",
+              "hábito",
+              "com"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 44.2,
+            "origem_s": 209.767,
+            "rms_medio_dbfs_40ms": -54.3,
+            "pausa_detectada_saida_s": [
+              43.82,
+              44.27
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "o",
+              "hábito",
+              "com",
+              "o",
+              "uso",
+              "do",
+              "aparelho",
+              "também."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      }
+    ]
+  },
+  "notas_revisao": [
+    "Novo plano de imagens; não altera seleção ou áudio. Valores orientativos de ritmo, não regras rígidas.",
+    "Planos e ângulos foram herdados das fontes e evidências anteriores; sincronismo labial ainda deve ser conferido em movimento.",
+    "Aprovados previamente: preservar o padrão de João e Médica dentista quando aplicável.",
+    "Densidade revista a pedido: procurar aproximadamente um destaque a cada 30–40 s, com flexibilidade e sem trocar no meio de fala por obrigação de ritmo."
+  ]
+}

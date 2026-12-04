@@ -1,0 +1,136 @@
+{
+  "versao_formato": 1,
+  "status": "proposta_pendente_revisao_visual_e_auditiva",
+  "srt": "selecao-ocorrencias-mapa.srt",
+  "srt_sha256": "d8774ac618d1be0a3318812e3179cbdb678d30e357ae7c7941ce8c52d031ad0c",
+  "mapa_temporal": "mapa-temporal.json",
+  "mapa_sha256": "2921d57ed0f5cca3e903ca03a1f8d6450e6cf688d91079077d9c4076d3da2ce0",
+  "relogio": "fonte_original",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../../Raw/03 - Clientes/arq3 - v6 - Marta/Clinica_2026-10-24_16 - Cliente Marta.mp4",
+      "sincronizacao": "referência do mapa e dos tempos",
+      "duracao_segundos": 206.133333
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/03 - Clientes/arq3 - v6 - Marta/1_CAMERA 1.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:31.567, 00:01:00.833, 00:02:06.800; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 206.133333
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../Raw/03 - Clientes/arq3 - v6 - Marta/2_CAMERA 2.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:31.567, 00:01:00.833, 00:02:06.800; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 206.133333
+    }
+  ],
+  "audio": "Preservar faixa do MP4 do Render 02 correspondente; sem alteração de conteúdo ou duração.",
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "e há uma coisa que eu tenho de destacar",
+      "inicio_srt": "00:00:50.533",
+      "fim_srt": "00:00:52.800",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:50.533",
+          "fim": "00:00:52.800",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o cuidado destacado."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "atenção com que cuidam do paciente",
+      "inicio_srt": "00:00:56.367",
+      "fim_srt": "00:00:59.167",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:56.367",
+          "fim": "00:00:59.167",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Continuar a ideia do cuidado com o paciente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 4,
+      "texto_literal": "e também",
+      "inicio_srt": "00:00:59.833",
+      "fim_srt": "00:01:01.133",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:59.833",
+          "fim": "00:01:01.133",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Manter continuidade da ideia."
+        }
+      ]
+    },
+    {
+      "numero_srt": 5,
+      "texto_literal": "a paciência que têm para explicar Todos os processos durante a consulta de uma forma clara e acessível, mesmo para quem não está familiarizado com a",
+      "inicio_srt": "00:01:01.767",
+      "fim_srt": "00:01:13.567",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:01.767",
+          "fim": "00:01:13.567",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destacar a explicação paciente e acessível."
+        }
+      ]
+    },
+    {
+      "numero_srt": 6,
+      "texto_literal": "Tem muitos momentos, há muitos momentos que eu levo com carinho, mas o primeiro que me vem à cabeça foi quando eu era criança. Estava sempre muito entusiasmada em vir ao dentista, não só pela consulta em si, mas pela gaveta mágica dos brinquedos, em que eu tinha sempre a oportunidade de escolher um brinquedo, and a clínica ainda faz isso. Portanto, adoro",
+      "inicio_srt": "00:01:17.633",
+      "fim_srt": "00:01:42.400",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:31.560",
+          "fim": "00:01:41.719",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Aproximar a lembrança da gaveta mágica e o carinho da conclusão."
+        }
+      ]
+    },
+    {
+      "numero_srt": 7,
+      "texto_literal": "é preciso ter medo. Não é preciso ter medo, não é preciso ter receio. A coisa mais importante é escolher uma equipa profissional. que consiga tratar o paciente de acordo com as necessidades, com o vosso tempo e com as vossas necessidades",
+      "inicio_srt": "00:01:51.067",
+      "fim_srt": "00:02:08.800",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:51.067",
+          "fim": "00:02:08.800",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Aproximar a mensagem final de tranquilidade."
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "SRT derivado das ocorrências exatas do mapa Render 02; texto automático concatenado apenas para referência, pode conter erros e cruzar bordas. Os tempos originais são inclusivos no início e exclusivos no fim.",
+    "Manter integralmente o áudio do MP4 do Render 02; trocar apenas imagens, sem encurtar as ocorrências.",
+    "Câmera 1 frontal e câmera 2 lateral, avaliadas em três quadros; as escolhas e a sincronia labial devem ser verificadas nos pontos de troca por reprodução. Fonte 720p: 110% pode reduzir nitidez.",
+    "O PCM compartilhado apoia o mapeamento amostrado, mas não confirma toda a sincronia audiovisual ou a ausência de deriva.",
+    "Refinamento editorial: trocas internas sugeridas em mudanças de frase ou de ideia; os demais intervalos mantêm o padrão. Conferir pontos por escuta e sincronismo labial antes de executar; não há cortes de áudio."
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "8a38378a31a5e2b11627f799dbf6a250f72f895c0fe6d3746b0571089da0990b",
+  "relogio": "fonte_original",
+  "camera_referencia": "camera-1",
+  "fonte_selecao": {
+    "mapa": "mapa-temporal.json",
+    "sha256": "e1db0d602a9f965668c0f4d79a461f904ce410af8407669b94369618499df1d2",
+    "arquivo_referencia": "../../../Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/Clinica_2026-10-24_15 - Colaborador Dr Paulo.mp4",
+    "sha256_arquivo_referencia": "43ddd711207aa9b99175773ada7d236a01b2ece6134e049f4c9b32af531087fe",
+    "fps": 30
+  },
+  "audio": {
+    "arquivo": "clean-cut-dr-paulo.mp4",
+    "sha256": "c50c078b9821c85b114b201e593d96aadf92c0a1ddf426d2bec007e6caeb0b4c",
+    "instrucao": "Preservar integralmente o áudio do vídeo ajustado, sem substituição pelas câmeras; copiar fluxo sem recodificação quando tecnicamente possível.",
+    "observacao": "Manter o áudio contínuo da versão ajustada."
+  },
+  "fontes": [
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/1_CAMERA 1.mp4",
+      "sha256": "a5448607b40b6119e63dc32c03f1c0831e9fe8d3e8f4c0af7794512b1ad018eb",
+      "sincronizacao": "referencia visual; áudio coincide com a fonte combinada",
+      "evidencia": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/2_CAMERA 2.mp4",
+      "sha256": "c7bfdfd8ffb353638794fe46825f5e2270da5682e06be8a9c3ed7044f33fcc8c",
+      "sincronizacao": "offset 0 segundos no relógio da fonte; PCM coincide em cada ocorrência completa",
+      "evidencia": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "Olha, na nova sede gosto muito. É outra coisa, tem mais espaço, mais valias, a gente consegue fazer melhor o trabalho. O ambiente é melhor, os pacientes têm mais espaço para serem acolhidos. É um salto muito grande. Realmente a doutora está de parabéns e evoluiu muito bem. Eu estou adorando trabalhar aqui.",
+      "inicio_srt": "00:00:53.600",
+      "fim_srt": "00:01:19.000",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:53.600",
+          "fim": "00:01:00.100",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque proposto; bordas em junção ou pausa detectada e contexto aproximado da transcrição; pendente de escuta."
+        }
+      ]
+    }
+  ],
+  "convencoes": "Início inclusivo e fim exclusivo. SRT consolidado por ocorrência, incluindo pausas: textos agrupados da seleção de origem sem correção. Segmentos anotam intervalos contínuos em câmera 2; o restante usa câmera 1 padrão. cortes_timeline cobre toda a seleção, é consistente com segmentos e inclui quadros exatos a 30 fps; tempos em milissegundos arredondados. Não alterar seleção nem áudio.",
+  "limitacoes": [
+    "Pranchas verificadas em ponto médio de cada ocorrência; sem revisão visual contínua dos limites, gestos ou sincronia labial.",
+    "PCM idêntico pode ser uma faixa comum, não prova por si só sincronismo dos lábios; conferir antes da montagem.",
+    "Detecção de preto (0,3 s ou mais) sem ocorrência nas câmeras 1 e 2 nas seleções; não elimina falhas visuais breves ou outros problemas.",
+    "Transcrição automática e junções carecem de revisão auditiva; razões editoriais são provisórias.",
+    "Plano apenas; nenhum render ou edição foi executado."
+  ],
+  "srt_original": {
+    "arquivo": "selecao-tempo-original.srt",
+    "sha256": "739f99d3a997afdd45fde7e1376517ddd78e2864d0f0f71ec7d321cb7a6d6eb6"
+  },
+  "mapa_sha256": "e1db0d602a9f965668c0f4d79a461f904ce410af8407669b94369618499df1d2",
+  "status": "proposta_pendente_escuta_e_aprovacao",
+  "referencia_audio": {
+    "arquivo": "clean-cut-dr-paulo.mp4",
+    "sha256_arquivo": "c50c078b9821c85b114b201e593d96aadf92c0a1ddf426d2bec007e6caeb0b4c",
+    "observacao": "Manter integralmente o áudio deste corte ajustado; não substituir pelas câmeras."
+  },
+  "revisao_acustica": {
+    "metodo": "RMS mono 8 kHz em janelas de 10 ms; candidato de baixo nível abaixo de -38 dBFS durante pelo menos 80 ms, cruzado com transcrição automática por palavra.",
+    "limites": "Não houve escuta; baixo nível não comprova ausência de voz e tempos/transcrição automática podem errar. Pontos internos são candidatos pendentes de revisão auditiva e de continuidade visual.",
+    "analise_audio_completo_s": 34.03,
+    "transcricao": "../../../Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/words.json",
+    "trechos": [
+      {
+        "inicio_saida_s": 8.633,
+        "fim_saida_s": 15.133,
+        "duracao_s": 6.5,
+        "ocorrencia": 2,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 8.633,
+            "origem_s": 53.6,
+            "rms_medio_dbfs_40ms": -52.5,
+            "pausa_detectada_saida_s": [
+              8.07,
+              8.68
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [],
+            "palavras_depois": [
+              "Olha,",
+              "na",
+              "nova",
+              "sede",
+              "gosto",
+              "muito.",
+              "É",
+              "outra"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 15.133,
+            "origem_s": 60.1,
+            "rms_medio_dbfs_40ms": -49.1,
+            "pausa_detectada_saida_s": [
+              14.75,
+              15.5
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "muito.",
+              "É",
+              "outra",
+              "coisa,",
+              "tem",
+              "mais",
+              "espaço",
+              ","
+            ],
+            "palavras_depois": [
+              "mais",
+              "valias",
+              ",",
+              "a",
+              "gente",
+              "consegue",
+              "fazer",
+              "melhor"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      }
+    ]
+  },
+  "notas_revisao": [
+    "Novo plano de imagens; não altera seleção ou áudio. Valores orientativos de ritmo, não regras rígidas.",
+    "Planos e ângulos foram herdados das fontes e evidências anteriores; sincronismo labial ainda deve ser conferido em movimento.",
+    "Aprovados previamente: preservar o padrão de João e Médica dentista quando aplicável."
+  ]
+}

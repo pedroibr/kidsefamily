@@ -1,0 +1,2143 @@
+{
+  "text": " O que a mordida tem a ver com sono? A peça que pode estar a faltar nessa conversa é a respiração. Mas por que olhar para a respiração quando a preocupação são os dentes? Porque a mordida mostra uma parte e como a criança respira e come, acrescenta outras informações importantes. Imagine que os pais falam da mordida numa conversa e noutra comentam que o filho dorme de boca aberta. Separando as conversas, mas parece que não estamos a falar da mesma criança. Isso não quer dizer que a mordida e a respiração explicam a qualidade do sono ou que um sinal seja a causa do outro. É necessário unir as informações. Então, basta acrescentar uma pergunta sobre respiração. Ainda há outras peças como a criança mastiga ou engole, como posiciona a língua e como a face e os maxilares estão a crescer. É por isso que no método respira e cresce, observo quatro áreas em conjunto. A cavidade oral, a respiração, o crescimento e a função da boca. O sono, as rotinas e o que os pais observam ajuda a dar contexto a esse olhar. E o que muda para a família? Em vez de trazer apenas uma dúvida sobre a mordida, também aquilo que observam durante o sono, nas refeições e no dia a dia da criança. Essa história mais completa ajuda a orientar o que merece atenção. Porque observar a mordida pode ser o início da conversa. A história da criança vai além dela.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 1.98,
+      "text": " O que a mordida tem a ver com sono?",
+      "tokens": [
+        50365,
+        422,
+        631,
+        257,
+        275,
+        765,
+        2887,
+        1383,
+        257,
+        1306,
+        395,
+        9259,
+        30,
+        50465
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08359625509807042,
+      "compression_ratio": 1.676595744680851,
+      "no_speech_prob": 3.3660264246032634e-12,
+      "words": [
+        {
+          "word": " O",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.9857785701751709
+        },
+        {
+          "word": " que",
+          "start": 0.14,
+          "end": 0.28,
+          "probability": 0.9996414184570312
+        },
+        {
+          "word": " a",
+          "start": 0.28,
+          "end": 0.42,
+          "probability": 0.9688720703125
+        },
+        {
+          "word": " mordida",
+          "start": 0.42,
+          "end": 0.78,
+          "probability": 0.9986715316772461
+        },
+        {
+          "word": " tem",
+          "start": 0.78,
+          "end": 1.0,
+          "probability": 0.9992654919624329
+        },
+        {
+          "word": " a",
+          "start": 1.0,
+          "end": 1.14,
+          "probability": 0.9982855916023254
+        },
+        {
+          "word": " ver",
+          "start": 1.14,
+          "end": 1.28,
+          "probability": 0.9998512268066406
+        },
+        {
+          "word": " com",
+          "start": 1.28,
+          "end": 1.54,
+          "probability": 0.9997503161430359
+        },
+        {
+          "word": " sono?",
+          "start": 1.54,
+          "end": 1.98,
+          "probability": 0.8615483045578003
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 2.22,
+      "end": 7.04,
+      "text": " A peça que pode estar a faltar nessa conversa é a respiração.",
+      "tokens": [
+        50496,
+        316,
+        520,
+        5297,
+        631,
+        7468,
+        8755,
+        257,
+        37108,
+        289,
+        23246,
+        2615,
+        64,
+        1136,
+        257,
+        1597,
+        4271,
+        2917,
+        13,
+        50718
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08359625509807042,
+      "compression_ratio": 1.676595744680851,
+      "no_speech_prob": 3.3660264246032634e-12,
+      "words": [
+        {
+          "word": " A",
+          "start": 2.22,
+          "end": 2.82,
+          "probability": 0.9982567429542542
+        },
+        {
+          "word": " peça",
+          "start": 2.82,
+          "end": 3.16,
+          "probability": 0.9998012483119965
+        },
+        {
+          "word": " que",
+          "start": 3.16,
+          "end": 3.32,
+          "probability": 0.999966025352478
+        },
+        {
+          "word": " pode",
+          "start": 3.32,
+          "end": 3.6,
+          "probability": 0.9997444748878479
+        },
+        {
+          "word": " estar",
+          "start": 3.6,
+          "end": 3.9,
+          "probability": 0.9991344809532166
+        },
+        {
+          "word": " a",
+          "start": 3.9,
+          "end": 4.06,
+          "probability": 0.9996034502983093
+        },
+        {
+          "word": " faltar",
+          "start": 4.06,
+          "end": 4.5,
+          "probability": 0.99871426820755
+        },
+        {
+          "word": " nessa",
+          "start": 4.5,
+          "end": 4.72,
+          "probability": 0.9847224354743958
+        },
+        {
+          "word": " conversa",
+          "start": 4.72,
+          "end": 5.44,
+          "probability": 0.9999516010284424
+        },
+        {
+          "word": " é",
+          "start": 5.44,
+          "end": 5.76,
+          "probability": 0.9966917037963867
+        },
+        {
+          "word": " a",
+          "start": 5.76,
+          "end": 5.94,
+          "probability": 0.9999449253082275
+        },
+        {
+          "word": " respiração.",
+          "start": 5.94,
+          "end": 7.04,
+          "probability": 0.9996117154757181
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 7.28,
+      "end": 12.74,
+      "text": " Mas por que olhar para a respiração quando a preocupação são os dentes?",
+      "tokens": [
+        50742,
+        5224,
+        1515,
+        631,
+        37446,
+        1690,
+        257,
+        1597,
+        4271,
+        2917,
+        7770,
+        257,
+        23080,
+        6670,
+        8364,
+        3003,
+        7059,
+        279,
+        30,
+        51003
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08359625509807042,
+      "compression_ratio": 1.676595744680851,
+      "no_speech_prob": 3.3660264246032634e-12,
+      "words": [
+        {
+          "word": " Mas",
+          "start": 7.28,
+          "end": 7.8,
+          "probability": 0.9998443126678467
+        },
+        {
+          "word": " por",
+          "start": 7.8,
+          "end": 8.02,
+          "probability": 0.9922669529914856
+        },
+        {
+          "word": " que",
+          "start": 8.02,
+          "end": 8.12,
+          "probability": 0.9999001026153564
+        },
+        {
+          "word": " olhar",
+          "start": 8.12,
+          "end": 8.44,
+          "probability": 0.9998663663864136
+        },
+        {
+          "word": " para",
+          "start": 8.44,
+          "end": 8.78,
+          "probability": 0.9998370409011841
+        },
+        {
+          "word": " a",
+          "start": 8.78,
+          "end": 9.02,
+          "probability": 0.985191822052002
+        },
+        {
+          "word": " respiração",
+          "start": 9.02,
+          "end": 9.92,
+          "probability": 0.9999398787816366
+        },
+        {
+          "word": " quando",
+          "start": 9.92,
+          "end": 10.36,
+          "probability": 0.9782715439796448
+        },
+        {
+          "word": " a",
+          "start": 10.36,
+          "end": 10.5,
+          "probability": 0.9942014813423157
+        },
+        {
+          "word": " preocupação",
+          "start": 10.5,
+          "end": 11.4,
+          "probability": 0.9999403953552246
+        },
+        {
+          "word": " são",
+          "start": 11.4,
+          "end": 11.94,
+          "probability": 0.9996280670166016
+        },
+        {
+          "word": " os",
+          "start": 11.94,
+          "end": 12.16,
+          "probability": 0.9998840093612671
+        },
+        {
+          "word": " dentes?",
+          "start": 12.16,
+          "end": 12.74,
+          "probability": 0.9997347891330719
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 12.86,
+      "end": 22.12,
+      "text": " Porque a mordida mostra uma parte e como a criança respira e come, acrescenta outras informações importantes.",
+      "tokens": [
+        51003,
+        11287,
+        257,
+        275,
+        765,
+        2887,
+        43101,
+        2772,
+        6975,
+        308,
+        2617,
+        257,
+        43300,
+        1597,
+        4271,
+        308,
+        808,
+        11,
+        19852,
+        2207,
+        64,
+        22221,
+        42542,
+        27963,
+        13,
+        51473
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08359625509807042,
+      "compression_ratio": 1.676595744680851,
+      "no_speech_prob": 3.3660264246032634e-12,
+      "words": [
+        {
+          "word": " Porque",
+          "start": 12.86,
+          "end": 13.16,
+          "probability": 0.9984238147735596
+        },
+        {
+          "word": " a",
+          "start": 13.16,
+          "end": 13.3,
+          "probability": 0.9999879598617554
+        },
+        {
+          "word": " mordida",
+          "start": 13.3,
+          "end": 13.96,
+          "probability": 0.9999688069025675
+        },
+        {
+          "word": " mostra",
+          "start": 13.96,
+          "end": 14.42,
+          "probability": 0.9994428753852844
+        },
+        {
+          "word": " uma",
+          "start": 14.42,
+          "end": 14.62,
+          "probability": 0.9999719858169556
+        },
+        {
+          "word": " parte",
+          "start": 14.62,
+          "end": 15.16,
+          "probability": 0.999961256980896
+        },
+        {
+          "word": " e",
+          "start": 15.16,
+          "end": 15.82,
+          "probability": 0.9032937288284302
+        },
+        {
+          "word": " como",
+          "start": 15.82,
+          "end": 16.26,
+          "probability": 0.960418701171875
+        },
+        {
+          "word": " a",
+          "start": 16.26,
+          "end": 16.56,
+          "probability": 0.9999712705612183
+        },
+        {
+          "word": " criança",
+          "start": 16.56,
+          "end": 17.1,
+          "probability": 0.9999583959579468
+        },
+        {
+          "word": " respira",
+          "start": 17.1,
+          "end": 17.96,
+          "probability": 0.9998361468315125
+        },
+        {
+          "word": " e",
+          "start": 17.96,
+          "end": 18.34,
+          "probability": 0.9995949864387512
+        },
+        {
+          "word": " come,",
+          "start": 18.34,
+          "end": 18.84,
+          "probability": 0.9994179010391235
+        },
+        {
+          "word": " acrescenta",
+          "start": 19.04,
+          "end": 19.98,
+          "probability": 0.9998312989870707
+        },
+        {
+          "word": " outras",
+          "start": 19.98,
+          "end": 20.58,
+          "probability": 0.9998563528060913
+        },
+        {
+          "word": " informações",
+          "start": 20.58,
+          "end": 21.28,
+          "probability": 0.9999510049819946
+        },
+        {
+          "word": " importantes.",
+          "start": 21.28,
+          "end": 22.12,
+          "probability": 0.9998241066932678
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 22.44,
+      "end": 29.74,
+      "text": " Imagine que os pais falam da mordida numa conversa e noutra comentam que o filho dorme de boca aberta.",
+      "tokens": [
+        51490,
+        11739,
+        631,
+        3003,
+        34955,
+        3704,
+        335,
+        1120,
+        275,
+        765,
+        2887,
+        29080,
+        2615,
+        64,
+        308,
+        297,
+        346,
+        424,
+        14541,
+        335,
+        631,
+        277,
+        36919,
+        12521,
+        68,
+        368,
+        34624,
+        410,
+        22765,
+        13,
+        51854
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08359625509807042,
+      "compression_ratio": 1.676595744680851,
+      "no_speech_prob": 3.3660264246032634e-12,
+      "words": [
+        {
+          "word": " Imagine",
+          "start": 22.44,
+          "end": 22.94,
+          "probability": 0.9988604784011841
+        },
+        {
+          "word": " que",
+          "start": 22.94,
+          "end": 23.14,
+          "probability": 0.999987006187439
+        },
+        {
+          "word": " os",
+          "start": 23.14,
+          "end": 23.28,
+          "probability": 0.9999730587005615
+        },
+        {
+          "word": " pais",
+          "start": 23.28,
+          "end": 23.58,
+          "probability": 0.999910831451416
+        },
+        {
+          "word": " falam",
+          "start": 23.58,
+          "end": 24.02,
+          "probability": 0.999731034040451
+        },
+        {
+          "word": " da",
+          "start": 24.02,
+          "end": 24.18,
+          "probability": 0.9998540878295898
+        },
+        {
+          "word": " mordida",
+          "start": 24.18,
+          "end": 24.78,
+          "probability": 0.9999707539876302
+        },
+        {
+          "word": " numa",
+          "start": 24.78,
+          "end": 25.02,
+          "probability": 0.9573232531547546
+        },
+        {
+          "word": " conversa",
+          "start": 25.02,
+          "end": 25.88,
+          "probability": 0.9999845027923584
+        },
+        {
+          "word": " e",
+          "start": 25.88,
+          "end": 26.18,
+          "probability": 0.9835371375083923
+        },
+        {
+          "word": " noutra",
+          "start": 26.18,
+          "end": 26.96,
+          "probability": 0.983859101931254
+        },
+        {
+          "word": " comentam",
+          "start": 26.96,
+          "end": 27.78,
+          "probability": 0.9978400766849518
+        },
+        {
+          "word": " que",
+          "start": 27.78,
+          "end": 27.94,
+          "probability": 0.9999678134918213
+        },
+        {
+          "word": " o",
+          "start": 27.94,
+          "end": 28.08,
+          "probability": 0.9999724626541138
+        },
+        {
+          "word": " filho",
+          "start": 28.08,
+          "end": 28.38,
+          "probability": 0.9997740387916565
+        },
+        {
+          "word": " dorme",
+          "start": 28.38,
+          "end": 28.76,
+          "probability": 0.9999172687530518
+        },
+        {
+          "word": " de",
+          "start": 28.76,
+          "end": 28.9,
+          "probability": 0.99991774559021
+        },
+        {
+          "word": " boca",
+          "start": 28.9,
+          "end": 29.22,
+          "probability": 0.9998319149017334
+        },
+        {
+          "word": " aberta.",
+          "start": 29.22,
+          "end": 29.74,
+          "probability": 0.9996873736381531
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 3000,
+      "start": 30.0,
+      "end": 34.86,
+      "text": " Separando as conversas, mas parece que não estamos a falar da mesma criança.",
+      "tokens": [
+        50365,
+        43480,
+        1806,
+        382,
+        2615,
+        296,
+        11,
+        2300,
+        14120,
+        631,
+        2431,
+        10382,
+        257,
+        13536,
+        1120,
+        21921,
+        43300,
+        13,
+        50610
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11135898058927512,
+      "compression_ratio": 1.4320388349514563,
+      "no_speech_prob": 4.31699511208028e-12,
+      "words": [
+        {
+          "word": " Separando",
+          "start": 30.0,
+          "end": 30.7,
+          "probability": 0.9825337529182434
+        },
+        {
+          "word": " as",
+          "start": 30.7,
+          "end": 31.02,
+          "probability": 0.9998254179954529
+        },
+        {
+          "word": " conversas,",
+          "start": 31.02,
+          "end": 31.96,
+          "probability": 0.9999532699584961
+        },
+        {
+          "word": " mas",
+          "start": 32.12,
+          "end": 32.38,
+          "probability": 0.8134014010429382
+        },
+        {
+          "word": " parece",
+          "start": 32.38,
+          "end": 32.98,
+          "probability": 0.999715268611908
+        },
+        {
+          "word": " que",
+          "start": 32.98,
+          "end": 33.12,
+          "probability": 0.9999338388442993
+        },
+        {
+          "word": " não",
+          "start": 33.12,
+          "end": 33.24,
+          "probability": 0.9906501173973083
+        },
+        {
+          "word": " estamos",
+          "start": 33.24,
+          "end": 33.54,
+          "probability": 0.9999409914016724
+        },
+        {
+          "word": " a",
+          "start": 33.54,
+          "end": 33.66,
+          "probability": 0.9998513460159302
+        },
+        {
+          "word": " falar",
+          "start": 33.66,
+          "end": 33.88,
+          "probability": 0.9999591112136841
+        },
+        {
+          "word": " da",
+          "start": 33.88,
+          "end": 34.02,
+          "probability": 0.9999035596847534
+        },
+        {
+          "word": " mesma",
+          "start": 34.02,
+          "end": 34.28,
+          "probability": 0.9998564720153809
+        },
+        {
+          "word": " criança.",
+          "start": 34.28,
+          "end": 34.86,
+          "probability": 0.9999227523803711
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 3000,
+      "start": 35.1,
+      "end": 43.44,
+      "text": " Isso não quer dizer que a mordida e a respiração explicam a qualidade do sono ou que um sinal seja a causa do outro.",
+      "tokens": [
+        50610,
+        14887,
+        2431,
+        7083,
+        17159,
+        631,
+        257,
+        275,
+        765,
+        2887,
+        308,
+        257,
+        1597,
+        4271,
+        2917,
+        28021,
+        335,
+        257,
+        41501,
+        360,
+        9259,
+        2820,
+        631,
+        1105,
+        262,
+        2071,
+        13459,
+        257,
+        23667,
+        360,
+        13170,
+        13,
+        51040
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11135898058927512,
+      "compression_ratio": 1.4320388349514563,
+      "no_speech_prob": 4.31699511208028e-12,
+      "words": [
+        {
+          "word": " Isso",
+          "start": 35.1,
+          "end": 35.42,
+          "probability": 0.9990580677986145
+        },
+        {
+          "word": " não",
+          "start": 35.42,
+          "end": 35.58,
+          "probability": 0.9999762773513794
+        },
+        {
+          "word": " quer",
+          "start": 35.58,
+          "end": 35.74,
+          "probability": 0.9999579191207886
+        },
+        {
+          "word": " dizer",
+          "start": 35.74,
+          "end": 36.1,
+          "probability": 0.9999916553497314
+        },
+        {
+          "word": " que",
+          "start": 36.1,
+          "end": 36.34,
+          "probability": 0.9999947547912598
+        },
+        {
+          "word": " a",
+          "start": 36.34,
+          "end": 36.46,
+          "probability": 0.9999681711196899
+        },
+        {
+          "word": " mordida",
+          "start": 36.46,
+          "end": 37.12,
+          "probability": 0.9998561342557272
+        },
+        {
+          "word": " e",
+          "start": 37.12,
+          "end": 37.38,
+          "probability": 0.9999574422836304
+        },
+        {
+          "word": " a",
+          "start": 37.38,
+          "end": 37.46,
+          "probability": 0.9999710321426392
+        },
+        {
+          "word": " respiração",
+          "start": 37.46,
+          "end": 38.12,
+          "probability": 0.9998665849367777
+        },
+        {
+          "word": " explicam",
+          "start": 38.12,
+          "end": 38.78,
+          "probability": 0.999347448348999
+        },
+        {
+          "word": " a",
+          "start": 38.78,
+          "end": 39.22,
+          "probability": 0.9998916387557983
+        },
+        {
+          "word": " qualidade",
+          "start": 39.22,
+          "end": 39.66,
+          "probability": 0.9999375343322754
+        },
+        {
+          "word": " do",
+          "start": 39.66,
+          "end": 40.0,
+          "probability": 0.9999837875366211
+        },
+        {
+          "word": " sono",
+          "start": 40.0,
+          "end": 40.38,
+          "probability": 0.9994803071022034
+        },
+        {
+          "word": " ou",
+          "start": 40.38,
+          "end": 40.62,
+          "probability": 0.930762529373169
+        },
+        {
+          "word": " que",
+          "start": 40.62,
+          "end": 40.82,
+          "probability": 0.9999847412109375
+        },
+        {
+          "word": " um",
+          "start": 40.82,
+          "end": 41.0,
+          "probability": 0.9999517202377319
+        },
+        {
+          "word": " sinal",
+          "start": 41.0,
+          "end": 41.52,
+          "probability": 0.9999500513076782
+        },
+        {
+          "word": " seja",
+          "start": 41.52,
+          "end": 42.42,
+          "probability": 0.9999165534973145
+        },
+        {
+          "word": " a",
+          "start": 42.42,
+          "end": 42.66,
+          "probability": 0.9907974004745483
+        },
+        {
+          "word": " causa",
+          "start": 42.66,
+          "end": 42.88,
+          "probability": 0.9999685287475586
+        },
+        {
+          "word": " do",
+          "start": 42.88,
+          "end": 43.08,
+          "probability": 0.9999890327453613
+        },
+        {
+          "word": " outro.",
+          "start": 43.08,
+          "end": 43.44,
+          "probability": 0.9999780654907227
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 3000,
+      "start": 43.72,
+      "end": 46.4,
+      "text": " É necessário unir as informações.",
+      "tokens": [
+        51073,
+        4922,
+        2688,
+        12657,
+        517,
+        347,
+        382,
+        42542,
+        13,
+        51189
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11135898058927512,
+      "compression_ratio": 1.4320388349514563,
+      "no_speech_prob": 4.31699511208028e-12,
+      "words": [
+        {
+          "word": " É",
+          "start": 43.72,
+          "end": 44.28,
+          "probability": 0.9996016621589661
+        },
+        {
+          "word": " necessário",
+          "start": 44.28,
+          "end": 45.04,
+          "probability": 0.9999445080757141
+        },
+        {
+          "word": " unir",
+          "start": 45.04,
+          "end": 45.64,
+          "probability": 0.999959409236908
+        },
+        {
+          "word": " as",
+          "start": 45.64,
+          "end": 45.82,
+          "probability": 0.9999772310256958
+        },
+        {
+          "word": " informações.",
+          "start": 45.82,
+          "end": 46.4,
+          "probability": 0.9929511547088623
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 3000,
+      "start": 46.92,
+      "end": 51.04,
+      "text": " Então, basta acrescentar uma pergunta sobre respiração.",
+      "tokens": [
+        51213,
+        6469,
+        11,
+        45282,
+        19852,
+        2207,
+        289,
+        2772,
+        34908,
+        5473,
+        1597,
+        4271,
+        2917,
+        13,
+        51418
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11135898058927512,
+      "compression_ratio": 1.4320388349514563,
+      "no_speech_prob": 4.31699511208028e-12,
+      "words": [
+        {
+          "word": " Então,",
+          "start": 46.92,
+          "end": 47.3,
+          "probability": 0.9997220635414124
+        },
+        {
+          "word": " basta",
+          "start": 47.46,
+          "end": 47.88,
+          "probability": 0.9999455213546753
+        },
+        {
+          "word": " acrescentar",
+          "start": 47.88,
+          "end": 48.56,
+          "probability": 0.9999758005142212
+        },
+        {
+          "word": " uma",
+          "start": 48.56,
+          "end": 48.72,
+          "probability": 0.9999703168869019
+        },
+        {
+          "word": " pergunta",
+          "start": 48.72,
+          "end": 49.3,
+          "probability": 0.9999110698699951
+        },
+        {
+          "word": " sobre",
+          "start": 49.3,
+          "end": 49.82,
+          "probability": 0.9999773502349854
+        },
+        {
+          "word": " respiração.",
+          "start": 49.82,
+          "end": 51.04,
+          "probability": 0.9990225235621134
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 5104,
+      "start": 51.04,
+      "end": 60.84,
+      "text": " Ainda há outras peças como a criança mastiga ou engole, como posiciona a língua e como a face e os maxilares estão a crescer.",
+      "tokens": [
+        50365,
+        316,
+        6837,
+        16448,
+        22221,
+        520,
+        20016,
+        2617,
+        257,
+        43300,
+        27055,
+        9900,
+        2820,
+        465,
+        1571,
+        306,
+        11,
+        2617,
+        1366,
+        18899,
+        64,
+        257,
+        16118,
+        872,
+        4398,
+        308,
+        2617,
+        257,
+        1851,
+        308,
+        3003,
+        11469,
+        7371,
+        495,
+        14775,
+        257,
+        20964,
+        1776,
+        13,
+        50856
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.049401995714973,
+      "compression_ratio": 1.4455958549222798,
+      "no_speech_prob": 6.49663526100519e-12,
+      "words": [
+        {
+          "word": " Ainda",
+          "start": 51.04,
+          "end": 51.58,
+          "probability": 0.8132550120353699
+        },
+        {
+          "word": " há",
+          "start": 51.58,
+          "end": 51.84,
+          "probability": 0.9997875094413757
+        },
+        {
+          "word": " outras",
+          "start": 51.84,
+          "end": 52.34,
+          "probability": 0.9997332692146301
+        },
+        {
+          "word": " peças",
+          "start": 52.34,
+          "end": 52.94,
+          "probability": 0.9997351169586182
+        },
+        {
+          "word": " como",
+          "start": 52.94,
+          "end": 53.3,
+          "probability": 0.7809109091758728
+        },
+        {
+          "word": " a",
+          "start": 53.3,
+          "end": 53.42,
+          "probability": 0.9985998272895813
+        },
+        {
+          "word": " criança",
+          "start": 53.42,
+          "end": 53.76,
+          "probability": 0.9994692206382751
+        },
+        {
+          "word": " mastiga",
+          "start": 53.76,
+          "end": 54.52,
+          "probability": 0.9977530241012573
+        },
+        {
+          "word": " ou",
+          "start": 54.52,
+          "end": 54.82,
+          "probability": 0.9704000949859619
+        },
+        {
+          "word": " engole,",
+          "start": 54.82,
+          "end": 55.5,
+          "probability": 0.9984561204910278
+        },
+        {
+          "word": " como",
+          "start": 55.58,
+          "end": 55.98,
+          "probability": 0.9994078874588013
+        },
+        {
+          "word": " posiciona",
+          "start": 55.98,
+          "end": 56.86,
+          "probability": 0.9995917479197184
+        },
+        {
+          "word": " a",
+          "start": 56.86,
+          "end": 57.04,
+          "probability": 0.999883770942688
+        },
+        {
+          "word": " língua",
+          "start": 57.04,
+          "end": 57.46,
+          "probability": 0.999924103418986
+        },
+        {
+          "word": " e",
+          "start": 57.46,
+          "end": 57.9,
+          "probability": 0.9749673008918762
+        },
+        {
+          "word": " como",
+          "start": 57.9,
+          "end": 58.22,
+          "probability": 0.9999535083770752
+        },
+        {
+          "word": " a",
+          "start": 58.22,
+          "end": 58.34,
+          "probability": 0.9999403953552246
+        },
+        {
+          "word": " face",
+          "start": 58.34,
+          "end": 58.84,
+          "probability": 0.9997730851173401
+        },
+        {
+          "word": " e",
+          "start": 58.84,
+          "end": 59.04,
+          "probability": 0.9990323781967163
+        },
+        {
+          "word": " os",
+          "start": 59.04,
+          "end": 59.22,
+          "probability": 0.999833345413208
+        },
+        {
+          "word": " maxilares",
+          "start": 59.22,
+          "end": 59.84,
+          "probability": 0.9923863212267557
+        },
+        {
+          "word": " estão",
+          "start": 59.84,
+          "end": 60.26,
+          "probability": 0.9998601675033569
+        },
+        {
+          "word": " a",
+          "start": 60.26,
+          "end": 60.46,
+          "probability": 0.9999240636825562
+        },
+        {
+          "word": " crescer.",
+          "start": 60.46,
+          "end": 60.84,
+          "probability": 0.9999470710754395
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 5104,
+      "start": 60.96,
+      "end": 67.62,
+      "text": " É por isso que no método respira e cresce, observo quatro áreas em conjunto.",
+      "tokens": [
+        50863,
+        4922,
+        1515,
+        4616,
+        631,
+        572,
+        20275,
+        17423,
+        1597,
+        4271,
+        308,
+        20964,
+        384,
+        11,
+        9951,
+        78,
+        30583,
+        48088,
+        846,
+        37776,
+        13,
+        51196
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.049401995714973,
+      "compression_ratio": 1.4455958549222798,
+      "no_speech_prob": 6.49663526100519e-12,
+      "words": [
+        {
+          "word": " É",
+          "start": 60.96,
+          "end": 61.08,
+          "probability": 0.9996353387832642
+        },
+        {
+          "word": " por",
+          "start": 61.08,
+          "end": 61.26,
+          "probability": 0.9999752044677734
+        },
+        {
+          "word": " isso",
+          "start": 61.26,
+          "end": 61.58,
+          "probability": 0.9999767541885376
+        },
+        {
+          "word": " que",
+          "start": 61.58,
+          "end": 61.92,
+          "probability": 0.9999573230743408
+        },
+        {
+          "word": " no",
+          "start": 61.92,
+          "end": 62.08,
+          "probability": 0.9954453706741333
+        },
+        {
+          "word": " método",
+          "start": 62.08,
+          "end": 62.48,
+          "probability": 0.999035507440567
+        },
+        {
+          "word": " respira",
+          "start": 62.48,
+          "end": 63.06,
+          "probability": 0.7398350387811661
+        },
+        {
+          "word": " e",
+          "start": 63.06,
+          "end": 63.16,
+          "probability": 0.9957097768783569
+        },
+        {
+          "word": " cresce,",
+          "start": 63.16,
+          "end": 63.7,
+          "probability": 0.9996357858181
+        },
+        {
+          "word": " observo",
+          "start": 63.84,
+          "end": 64.98,
+          "probability": 0.9974202215671539
+        },
+        {
+          "word": " quatro",
+          "start": 64.98,
+          "end": 65.76,
+          "probability": 0.8895165324211121
+        },
+        {
+          "word": " áreas",
+          "start": 65.76,
+          "end": 66.38,
+          "probability": 0.9999485015869141
+        },
+        {
+          "word": " em",
+          "start": 66.38,
+          "end": 67.08,
+          "probability": 0.9984569549560547
+        },
+        {
+          "word": " conjunto.",
+          "start": 67.08,
+          "end": 67.62,
+          "probability": 0.9999814033508301
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 5104,
+      "start": 67.86,
+      "end": 73.58,
+      "text": " A cavidade oral, a respiração, o crescimento e a função da boca.",
+      "tokens": [
+        51213,
+        316,
+        13971,
+        6014,
+        19338,
+        11,
+        257,
+        1597,
+        4271,
+        2917,
+        11,
+        277,
+        20964,
+        28317,
+        308,
+        257,
+        37588,
+        1120,
+        34624,
+        13,
+        51493
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.049401995714973,
+      "compression_ratio": 1.4455958549222798,
+      "no_speech_prob": 6.49663526100519e-12,
+      "words": [
+        {
+          "word": " A",
+          "start": 67.86,
+          "end": 68.08,
+          "probability": 0.9998642206192017
+        },
+        {
+          "word": " cavidade",
+          "start": 68.08,
+          "end": 68.46,
+          "probability": 0.9976404011249542
+        },
+        {
+          "word": " oral,",
+          "start": 68.46,
+          "end": 68.74,
+          "probability": 0.9993960857391357
+        },
+        {
+          "word": " a",
+          "start": 69.02,
+          "end": 69.16,
+          "probability": 0.99998939037323
+        },
+        {
+          "word": " respiração,",
+          "start": 69.16,
+          "end": 69.92,
+          "probability": 0.9999432961146036
+        },
+        {
+          "word": " o",
+          "start": 70.08,
+          "end": 70.3,
+          "probability": 0.9999924898147583
+        },
+        {
+          "word": " crescimento",
+          "start": 70.3,
+          "end": 71.14,
+          "probability": 0.999965488910675
+        },
+        {
+          "word": " e",
+          "start": 71.14,
+          "end": 71.72,
+          "probability": 0.9999690055847168
+        },
+        {
+          "word": " a",
+          "start": 71.72,
+          "end": 71.9,
+          "probability": 0.9999825954437256
+        },
+        {
+          "word": " função",
+          "start": 71.9,
+          "end": 72.44,
+          "probability": 0.9998703002929688
+        },
+        {
+          "word": " da",
+          "start": 72.44,
+          "end": 73.22,
+          "probability": 0.9999617338180542
+        },
+        {
+          "word": " boca.",
+          "start": 73.22,
+          "end": 73.58,
+          "probability": 0.9998660087585449
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 7358,
+      "start": 73.58,
+      "end": 79.24,
+      "text": " O sono, as rotinas e o que os pais observam ajuda a dar contexto a esse olhar.",
+      "tokens": [
+        50365,
+        422,
+        9259,
+        11,
+        382,
+        4297,
+        17094,
+        308,
+        277,
+        631,
+        3003,
+        34955,
+        9951,
+        335,
+        32842,
+        257,
+        4072,
+        47685,
+        257,
+        6755,
+        37446,
+        13,
+        50650
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08424254749598128,
+      "compression_ratio": 1.463302752293578,
+      "no_speech_prob": 8.069917997732823e-12,
+      "words": [
+        {
+          "word": " O",
+          "start": 73.58,
+          "end": 73.94,
+          "probability": 0.9498534798622131
+        },
+        {
+          "word": " sono,",
+          "start": 73.94,
+          "end": 74.3,
+          "probability": 0.9869159460067749
+        },
+        {
+          "word": " as",
+          "start": 74.46,
+          "end": 74.48,
+          "probability": 0.9998977184295654
+        },
+        {
+          "word": " rotinas",
+          "start": 74.48,
+          "end": 75.14,
+          "probability": 0.9996451437473297
+        },
+        {
+          "word": " e",
+          "start": 75.14,
+          "end": 75.32,
+          "probability": 0.9925848841667175
+        },
+        {
+          "word": " o",
+          "start": 75.32,
+          "end": 75.44,
+          "probability": 0.9999706745147705
+        },
+        {
+          "word": " que",
+          "start": 75.44,
+          "end": 75.54,
+          "probability": 0.999984860420227
+        },
+        {
+          "word": " os",
+          "start": 75.54,
+          "end": 75.7,
+          "probability": 0.9999270439147949
+        },
+        {
+          "word": " pais",
+          "start": 75.7,
+          "end": 75.96,
+          "probability": 0.99982088804245
+        },
+        {
+          "word": " observam",
+          "start": 75.96,
+          "end": 76.68,
+          "probability": 0.9998964667320251
+        },
+        {
+          "word": " ajuda",
+          "start": 76.68,
+          "end": 77.0,
+          "probability": 0.8671126365661621
+        },
+        {
+          "word": " a",
+          "start": 77.0,
+          "end": 77.14,
+          "probability": 0.9999257326126099
+        },
+        {
+          "word": " dar",
+          "start": 77.14,
+          "end": 77.32,
+          "probability": 0.9999879598617554
+        },
+        {
+          "word": " contexto",
+          "start": 77.32,
+          "end": 78.16,
+          "probability": 0.9996761083602905
+        },
+        {
+          "word": " a",
+          "start": 78.16,
+          "end": 78.78,
+          "probability": 0.9928109049797058
+        },
+        {
+          "word": " esse",
+          "start": 78.78,
+          "end": 78.94,
+          "probability": 0.9983627200126648
+        },
+        {
+          "word": " olhar.",
+          "start": 78.94,
+          "end": 79.24,
+          "probability": 0.9999144077301025
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 7358,
+      "start": 79.4,
+      "end": 81.42,
+      "text": " E o que muda para a família?",
+      "tokens": [
+        50658,
+        462,
+        277,
+        631,
+        8933,
+        64,
+        1690,
+        257,
+        26716,
+        30,
+        50758
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08424254749598128,
+      "compression_ratio": 1.463302752293578,
+      "no_speech_prob": 8.069917997732823e-12,
+      "words": [
+        {
+          "word": " E",
+          "start": 79.4,
+          "end": 79.5,
+          "probability": 0.9994633793830872
+        },
+        {
+          "word": " o",
+          "start": 79.5,
+          "end": 79.64,
+          "probability": 0.9999511241912842
+        },
+        {
+          "word": " que",
+          "start": 79.64,
+          "end": 79.78,
+          "probability": 0.9999873638153076
+        },
+        {
+          "word": " muda",
+          "start": 79.78,
+          "end": 80.3,
+          "probability": 0.999975323677063
+        },
+        {
+          "word": " para",
+          "start": 80.3,
+          "end": 80.9,
+          "probability": 0.9998418092727661
+        },
+        {
+          "word": " a",
+          "start": 80.9,
+          "end": 81.02,
+          "probability": 0.999950647354126
+        },
+        {
+          "word": " família?",
+          "start": 81.02,
+          "end": 81.42,
+          "probability": 0.999935507774353
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 7358,
+      "start": 81.58,
+      "end": 91.92,
+      "text": " Em vez de trazer apenas uma dúvida sobre a mordida, também aquilo que observam durante o sono, nas refeições e no dia a dia da criança.",
+      "tokens": [
+        50771,
+        3968,
+        5715,
+        368,
+        44776,
+        18561,
+        2772,
+        39299,
+        32500,
+        5473,
+        257,
+        275,
+        765,
+        2887,
+        11,
+        6274,
+        32304,
+        631,
+        9951,
+        335,
+        14427,
+        277,
+        9259,
+        11,
+        5382,
+        1895,
+        17067,
+        8001,
+        308,
+        572,
+        6801,
+        257,
+        6801,
+        1120,
+        43300,
+        13,
+        51283
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08424254749598128,
+      "compression_ratio": 1.463302752293578,
+      "no_speech_prob": 8.069917997732823e-12,
+      "words": [
+        {
+          "word": " Em",
+          "start": 81.58,
+          "end": 81.84,
+          "probability": 0.9979460835456848
+        },
+        {
+          "word": " vez",
+          "start": 81.84,
+          "end": 82.08,
+          "probability": 0.9998894929885864
+        },
+        {
+          "word": " de",
+          "start": 82.08,
+          "end": 82.26,
+          "probability": 0.9999903440475464
+        },
+        {
+          "word": " trazer",
+          "start": 82.26,
+          "end": 82.74,
+          "probability": 0.9999334812164307
+        },
+        {
+          "word": " apenas",
+          "start": 82.74,
+          "end": 83.36,
+          "probability": 0.9999895095825195
+        },
+        {
+          "word": " uma",
+          "start": 83.36,
+          "end": 83.64,
+          "probability": 0.9999352693557739
+        },
+        {
+          "word": " dúvida",
+          "start": 83.64,
+          "end": 84.14,
+          "probability": 0.9999873042106628
+        },
+        {
+          "word": " sobre",
+          "start": 84.14,
+          "end": 84.78,
+          "probability": 0.9983453750610352
+        },
+        {
+          "word": " a",
+          "start": 84.78,
+          "end": 84.92,
+          "probability": 0.9999227523803711
+        },
+        {
+          "word": " mordida,",
+          "start": 84.92,
+          "end": 85.48,
+          "probability": 0.9995927015940348
+        },
+        {
+          "word": " também",
+          "start": 85.66,
+          "end": 85.96,
+          "probability": 0.998867392539978
+        },
+        {
+          "word": " aquilo",
+          "start": 85.96,
+          "end": 86.8,
+          "probability": 0.9985330104827881
+        },
+        {
+          "word": " que",
+          "start": 86.8,
+          "end": 87.14,
+          "probability": 0.999985933303833
+        },
+        {
+          "word": " observam",
+          "start": 87.14,
+          "end": 87.82,
+          "probability": 0.9999541640281677
+        },
+        {
+          "word": " durante",
+          "start": 87.82,
+          "end": 88.32,
+          "probability": 0.9998880624771118
+        },
+        {
+          "word": " o",
+          "start": 88.32,
+          "end": 88.72,
+          "probability": 0.9963213205337524
+        },
+        {
+          "word": " sono,",
+          "start": 88.72,
+          "end": 89.18,
+          "probability": 0.9994183778762817
+        },
+        {
+          "word": " nas",
+          "start": 89.48,
+          "end": 89.76,
+          "probability": 0.9998236298561096
+        },
+        {
+          "word": " refeições",
+          "start": 89.76,
+          "end": 90.46,
+          "probability": 0.9995058178901672
+        },
+        {
+          "word": " e",
+          "start": 90.46,
+          "end": 90.76,
+          "probability": 0.9996373653411865
+        },
+        {
+          "word": " no",
+          "start": 90.76,
+          "end": 90.9,
+          "probability": 0.9999610185623169
+        },
+        {
+          "word": " dia",
+          "start": 90.9,
+          "end": 91.08,
+          "probability": 0.9998815059661865
+        },
+        {
+          "word": " a",
+          "start": 91.08,
+          "end": 91.2,
+          "probability": 0.8357660174369812
+        },
+        {
+          "word": " dia",
+          "start": 91.2,
+          "end": 91.32,
+          "probability": 0.999736487865448
+        },
+        {
+          "word": " da",
+          "start": 91.32,
+          "end": 91.46,
+          "probability": 0.9998315572738647
+        },
+        {
+          "word": " criança.",
+          "start": 91.46,
+          "end": 91.92,
+          "probability": 0.99996018409729
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 7358,
+      "start": 92.22,
+      "end": 97.4,
+      "text": " Essa história mais completa ajuda a orientar o que merece atenção.",
+      "tokens": [
+        51309,
+        22818,
+        20670,
+        2420,
+        46822,
+        32842,
+        257,
+        8579,
+        289,
+        277,
+        631,
+        8401,
+        384,
+        39044,
+        13,
+        51558
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08424254749598128,
+      "compression_ratio": 1.463302752293578,
+      "no_speech_prob": 8.069917997732823e-12,
+      "words": [
+        {
+          "word": " Essa",
+          "start": 92.22,
+          "end": 92.68,
+          "probability": 0.9995681643486023
+        },
+        {
+          "word": " história",
+          "start": 92.68,
+          "end": 93.18,
+          "probability": 0.9998748302459717
+        },
+        {
+          "word": " mais",
+          "start": 93.18,
+          "end": 93.76,
+          "probability": 0.9811630845069885
+        },
+        {
+          "word": " completa",
+          "start": 93.76,
+          "end": 94.24,
+          "probability": 0.9999432563781738
+        },
+        {
+          "word": " ajuda",
+          "start": 94.24,
+          "end": 95.0,
+          "probability": 0.9992061257362366
+        },
+        {
+          "word": " a",
+          "start": 95.0,
+          "end": 95.42,
+          "probability": 0.9999963045120239
+        },
+        {
+          "word": " orientar",
+          "start": 95.42,
+          "end": 96.2,
+          "probability": 0.9999579787254333
+        },
+        {
+          "word": " o",
+          "start": 96.2,
+          "end": 96.58,
+          "probability": 0.9999752044677734
+        },
+        {
+          "word": " que",
+          "start": 96.58,
+          "end": 96.68,
+          "probability": 0.9999951124191284
+        },
+        {
+          "word": " merece",
+          "start": 96.68,
+          "end": 97.02,
+          "probability": 0.9999383687973022
+        },
+        {
+          "word": " atenção.",
+          "start": 97.02,
+          "end": 97.4,
+          "probability": 0.9982377290725708
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 9740,
+      "start": 97.4,
+      "end": 101.46,
+      "text": " Porque observar a mordida pode ser o início da conversa.",
+      "tokens": [
+        50365,
+        11287,
+        9951,
+        289,
+        257,
+        275,
+        765,
+        2887,
+        7468,
+        816,
+        277,
+        45979,
+        1120,
+        2615,
+        64,
+        13,
+        50568
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20094716548919678,
+      "compression_ratio": 1.043010752688172,
+      "no_speech_prob": 6.548646607623665e-12,
+      "words": [
+        {
+          "word": " Porque",
+          "start": 97.4,
+          "end": 98.3,
+          "probability": 0.15546143054962158
+        },
+        {
+          "word": " observar",
+          "start": 98.3,
+          "end": 98.94,
+          "probability": 0.9971169829368591
+        },
+        {
+          "word": " a",
+          "start": 98.94,
+          "end": 99.04,
+          "probability": 0.9953649044036865
+        },
+        {
+          "word": " mordida",
+          "start": 99.04,
+          "end": 99.48,
+          "probability": 0.9985129634539286
+        },
+        {
+          "word": " pode",
+          "start": 99.48,
+          "end": 99.76,
+          "probability": 0.9825751781463623
+        },
+        {
+          "word": " ser",
+          "start": 99.76,
+          "end": 100.06,
+          "probability": 0.9997337460517883
+        },
+        {
+          "word": " o",
+          "start": 100.06,
+          "end": 100.28,
+          "probability": 0.9961025714874268
+        },
+        {
+          "word": " início",
+          "start": 100.28,
+          "end": 100.58,
+          "probability": 0.9895830154418945
+        },
+        {
+          "word": " da",
+          "start": 100.58,
+          "end": 100.74,
+          "probability": 0.9993032217025757
+        },
+        {
+          "word": " conversa.",
+          "start": 100.74,
+          "end": 101.46,
+          "probability": 0.9997248351573944
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "seek": 9740,
+      "start": 101.7,
+      "end": 104.4,
+      "text": " A história da criança vai além dela.",
+      "tokens": [
+        50602,
+        316,
+        20670,
+        1120,
+        43300,
+        4405,
+        30388,
+        21820,
+        13,
+        50716
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20094716548919678,
+      "compression_ratio": 1.043010752688172,
+      "no_speech_prob": 6.548646607623665e-12,
+      "words": [
+        {
+          "word": " A",
+          "start": 101.7,
+          "end": 102.3,
+          "probability": 0.9987633228302002
+        },
+        {
+          "word": " história",
+          "start": 102.3,
+          "end": 102.7,
+          "probability": 0.9989035129547119
+        },
+        {
+          "word": " da",
+          "start": 102.7,
+          "end": 102.84,
+          "probability": 0.9995664954185486
+        },
+        {
+          "word": " criança",
+          "start": 102.84,
+          "end": 103.2,
+          "probability": 0.9993871450424194
+        },
+        {
+          "word": " vai",
+          "start": 103.2,
+          "end": 103.58,
+          "probability": 0.998212456703186
+        },
+        {
+          "word": " além",
+          "start": 103.58,
+          "end": 104.02,
+          "probability": 0.9994009733200073
+        },
+        {
+          "word": " dela.",
+          "start": 104.02,
+          "end": 104.4,
+          "probability": 0.9988170862197876
+        }
+      ]
+    }
+  ],
+  "language": "pt"
+}

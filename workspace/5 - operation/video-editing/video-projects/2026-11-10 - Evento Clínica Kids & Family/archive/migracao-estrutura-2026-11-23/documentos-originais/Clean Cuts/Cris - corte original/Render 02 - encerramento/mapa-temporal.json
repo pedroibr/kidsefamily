@@ -1,0 +1,153 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-cris-v02.mp4",
+  "observacao": "Tempos de saída nominais; sujeitos a quantização de quadros e amostras.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 113.32,
+      "origem_fim": 132.82,
+      "saida_inicio_nominal": 0,
+      "saida_fim_nominal": 19.5,
+      "velocidade": 1
+    },
+    {
+      "id": 2,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 136.84,
+      "origem_fim": 141.96,
+      "saida_inicio_nominal": 19.5,
+      "saida_fim_nominal": 24.62,
+      "velocidade": 1
+    },
+    {
+      "id": 3,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 216.0,
+      "origem_fim": 228.48,
+      "saida_inicio_nominal": 24.62,
+      "saida_fim_nominal": 37.1,
+      "velocidade": 1
+    },
+    {
+      "id": 4,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 246.98,
+      "origem_fim": 260.72,
+      "saida_inicio_nominal": 37.1,
+      "saida_fim_nominal": 50.84,
+      "velocidade": 1
+    },
+    {
+      "id": 5,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 360.039,
+      "origem_fim": 379.78,
+      "saida_inicio_nominal": 50.84,
+      "saida_fim_nominal": 70.581,
+      "velocidade": 1
+    },
+    {
+      "id": 6,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 423.6,
+      "origem_fim": 427.68,
+      "saida_inicio_nominal": 70.581,
+      "saida_fim_nominal": 74.661,
+      "velocidade": 1
+    },
+    {
+      "id": 7,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 635.02,
+      "origem_fim": 679.76,
+      "saida_inicio_nominal": 74.661,
+      "saida_fim_nominal": 119.401,
+      "velocidade": 1
+    },
+    {
+      "id": 8,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 692.16,
+      "origem_fim": 702.62,
+      "saida_inicio_nominal": 119.401,
+      "saida_fim_nominal": 129.861,
+      "velocidade": 1
+    },
+    {
+      "id": 9,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 711.18,
+      "origem_fim": 713.956,
+      "saida_inicio_nominal": 129.861,
+      "saida_fim_nominal": 132.637,
+      "velocidade": 1
+    },
+    {
+      "id": 10,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 722.04,
+      "origem_fim": 729.841,
+      "saida_inicio_nominal": 132.637,
+      "saida_fim_nominal": 140.438,
+      "velocidade": 1
+    },
+    {
+      "id": 11,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 771.78,
+      "origem_fim": 779.512,
+      "saida_inicio_nominal": 140.438,
+      "saida_fim_nominal": 148.17,
+      "velocidade": 1
+    },
+    {
+      "id": 12,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 875.2,
+      "origem_fim": 889.519,
+      "saida_inicio_nominal": 148.17,
+      "saida_fim_nominal": 162.489,
+      "velocidade": 1
+    },
+    {
+      "id": 13,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 976.98,
+      "origem_fim": 992.839,
+      "saida_inicio_nominal": 162.489,
+      "saida_fim_nominal": 178.348,
+      "velocidade": 1
+    },
+    {
+      "id": 14,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 1102.32,
+      "origem_fim": 1113.76,
+      "saida_inicio_nominal": 178.348,
+      "saida_fim_nominal": 189.788,
+      "velocidade": 1
+    },
+    {
+      "id": 15,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 1183.46,
+      "origem_fim": 1198.04,
+      "saida_inicio_nominal": 189.788,
+      "saida_fim_nominal": 204.368,
+      "velocidade": 1
+    },
+    {
+      "id": 16,
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 1234.74,
+      "origem_fim": 1237.86,
+      "saida_inicio_nominal": 204.368,
+      "saida_fim_nominal": 207.488,
+      "velocidade": 1
+    }
+  ]
+}

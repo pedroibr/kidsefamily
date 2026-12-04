@@ -1,0 +1,260 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "0c7a07312a5fb42be3be07dc054511fa3fd812b5642d20a680286eb772d65406",
+  "relogio": "fonte_original",
+  "camera_referencia": "camera-1",
+  "fonte_selecao": {
+    "mapa": "mapa-temporal.json",
+    "sha256": "ea30990336e038dd43e9326d34300fe53da5c3c97843fa6acacbeeafb11b3fad",
+    "arquivo_referencia": "../../../Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/Clinica_2026-10-24_11 - Colaboradora medica dentista.mp4",
+    "sha256_arquivo_referencia": "27046b4b8f749b3034ed2341f3f806a10c16183b2305ea529d395bf9fd5b8ccb",
+    "fps": 30
+  },
+  "audio": {
+    "arquivo": "clean-cut-medica-dentista.mp4",
+    "sha256": "feb5b4bee38782ebd9e4ec33ff720b4a0e609fbe9e4c1867ae4f04c4da3eb6f5",
+    "instrucao": "Preservar integralmente o áudio do vídeo ajustado, sem substituição pelas câmeras; copiar fluxo sem recodificação quando tecnicamente possível.",
+    "observacao": "Manter o áudio contínuo da versão ajustada."
+  },
+  "fontes": [
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/1_CAMERA 1.mp4",
+      "sha256": "35153fe4ab92202dd2ff86fe4fa2fb88aa1b350787048fb6fe7fd7472901eb50",
+      "sincronizacao": "referencia visual; áudio coincide com a fonte combinada",
+      "evidencia": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/2_CAMERA 2.mp4",
+      "sha256": "456f7a40b5caf0fdabe1d36acf55c02c77a0b9bc8fe35feb4e21cce101098494",
+      "sincronizacao": "offset 0 segundos no relógio da fonte; PCM coincide em cada ocorrência completa",
+      "evidencia": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "houve um caso que em que nós conseguimos dar ao paciente um resultado, até alguém com algumas perdas de dentes, com um estado degradado da.. Daquela cavidade oral. Notava -se que aquilo reprimia o paciente. Era alguém que falava pouco, colocava a boca para sorrir e também não sorria muito. E nós naquele dia em que entregamos aquele trabalho final e percebemos o quão gratificante aquele paciente ficou, foi sem sombra de dúvidas inesquecível.",
+      "inicio_srt": "00:01:57.267",
+      "fim_srt": "00:02:32.433",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:57.267",
+          "fim": "00:02:32.433",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    }
+  ],
+  "cortes_timeline": [
+    {
+      "ocorrencia": 1,
+      "inicio": "00:00:38.267",
+      "fim": "00:00:50.700",
+      "quadros": [
+        1148,
+        1521
+      ],
+      "saida_inicio": "00:00:00.000",
+      "saida_fim": "00:00:12.433",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 1,
+      "inicio": "00:00:50.700",
+      "fim": "00:01:03.333",
+      "quadros": [
+        1521,
+        1900
+      ],
+      "saida_inicio": "00:00:12.433",
+      "saida_fim": "00:00:25.067",
+      "camera": "camera-2",
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 1,
+      "inicio": "00:01:03.333",
+      "fim": "00:01:19.200",
+      "quadros": [
+        1900,
+        2376
+      ],
+      "saida_inicio": "00:00:25.067",
+      "saida_fim": "00:00:40.933",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 1,
+      "inicio": "00:01:19.200",
+      "fim": "00:01:28.600",
+      "quadros": [
+        2376,
+        2658
+      ],
+      "saida_inicio": "00:00:40.933",
+      "saida_fim": "00:00:50.333",
+      "camera": "camera-2",
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 1,
+      "inicio": "00:01:28.600",
+      "fim": "00:01:32.100",
+      "quadros": [
+        2658,
+        2763
+      ],
+      "saida_inicio": "00:00:50.333",
+      "saida_fim": "00:00:53.833",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 2,
+      "inicio": "00:01:57.267",
+      "fim": "00:02:12.800",
+      "quadros": [
+        3518,
+        3984
+      ],
+      "saida_inicio": "00:00:53.833",
+      "saida_fim": "00:01:09.367",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 2,
+      "inicio": "00:02:12.800",
+      "fim": "00:02:27.267",
+      "quadros": [
+        3984,
+        4418
+      ],
+      "saida_inicio": "00:01:09.367",
+      "saida_fim": "00:01:23.833",
+      "camera": "camera-2",
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 2,
+      "inicio": "00:02:27.267",
+      "fim": "00:02:32.433",
+      "quadros": [
+        4418,
+        4573
+      ],
+      "saida_inicio": "00:01:23.833",
+      "saida_fim": "00:01:29.000",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 3,
+      "inicio": "00:03:32.267",
+      "fim": "00:03:41.400",
+      "quadros": [
+        6368,
+        6642
+      ],
+      "saida_inicio": "00:01:29.000",
+      "saida_fim": "00:01:38.133",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 3,
+      "inicio": "00:03:41.400",
+      "fim": "00:03:53.000",
+      "quadros": [
+        6642,
+        6990
+      ],
+      "saida_inicio": "00:01:38.133",
+      "saida_fim": "00:01:49.733",
+      "camera": "camera-2",
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 3,
+      "inicio": "00:03:53.000",
+      "fim": "00:04:02.867",
+      "quadros": [
+        6990,
+        7286
+      ],
+      "saida_inicio": "00:01:49.733",
+      "saida_fim": "00:01:59.600",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 3,
+      "inicio": "00:04:02.867",
+      "fim": "00:04:12.367",
+      "quadros": [
+        7286,
+        7571
+      ],
+      "saida_inicio": "00:01:59.600",
+      "saida_fim": "00:02:09.100",
+      "camera": "camera-2",
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 3,
+      "inicio": "00:04:12.367",
+      "fim": "00:04:16.067",
+      "quadros": [
+        7571,
+        7682
+      ],
+      "saida_inicio": "00:02:09.100",
+      "saida_fim": "00:02:12.800",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    }
+  ],
+  "convencoes": "Início inclusivo e fim exclusivo. SRT consolidado por ocorrência, incluindo pausas: textos agrupados da seleção de origem sem correção. Segmentos anotam intervalos contínuos em câmera 2; o restante usa câmera 1 padrão. cortes_timeline cobre toda a seleção, é consistente com segmentos e inclui quadros exatos a 30 fps; tempos em milissegundos arredondados. Não alterar seleção nem áudio.",
+  "limitacoes": [
+    "Pranchas verificadas em ponto médio de cada ocorrência; sem revisão visual contínua dos limites, gestos ou sincronia labial.",
+    "PCM idêntico pode ser uma faixa comum, não prova por si só sincronismo dos lábios; conferir antes da montagem.",
+    "Detecção de preto (0,3 s ou mais) sem ocorrência nas câmeras 1 e 2 nas seleções; não elimina falhas visuais breves ou outros problemas.",
+    "Transcrição automática e junções carecem de revisão auditiva; razões editoriais são provisórias.",
+    "Plano apenas; nenhum render ou edição foi executado."
+  ],
+  "srt_original": {
+    "arquivo": "selecao-tempo-original.srt",
+    "sha256": "81e46ca0885c5d8b0557b4b241e27fd63747ac2bb998223a46e6f23f619ef099"
+  },
+  "mapa_sha256": "ea30990336e038dd43e9326d34300fe53da5c3c97843fa6acacbeeafb11b3fad",
+  "status": "teste_02_trocas_somente_nas_juncoes",
+  "notas": [
+    "Revisão solicitada pelo usuário: trocas de câmera somente nas junções das ocorrências do corte ajustado; sem trocas internas.",
+    "Preservar áudio integral do corte ajustado, sem recodificação.",
+    "Conferir sincronismo visual e ritmo em movimento."
+  ]
+}

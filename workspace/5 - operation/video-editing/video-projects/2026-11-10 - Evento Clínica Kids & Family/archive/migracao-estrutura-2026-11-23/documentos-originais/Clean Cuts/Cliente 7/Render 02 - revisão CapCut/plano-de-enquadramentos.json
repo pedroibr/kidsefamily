@@ -1,0 +1,85 @@
+{
+  "versao_formato": 1,
+  "status": "proposta_pendente_revisao_visual_e_auditiva",
+  "srt": "selecao-ocorrencias-mapa.srt",
+  "srt_sha256": "a1498a4b016087215934c6f5fc8728622f3511b37fb78ee475148abfeed3f33b",
+  "mapa_temporal": "mapa-temporal.json",
+  "mapa_sha256": "39146bbe4d366b31e9625cec671adef62c7c3dffb5d95484286b82812cc26840",
+  "relogio": "fonte_original",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v3 - Cliente/Clinica_2026-10-24_7 - Cliente.mp4",
+      "sincronizacao": "referência do mapa e dos tempos",
+      "duracao_segundos": 258.033333
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/03 - Clientes/arq2 - v3 - Cliente/1_CAMERA 1.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:10.167, 00:02:14.167, 00:03:11.067; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 258.033333
+    }
+  ],
+  "audio": "Preservar faixa do MP4 do Render 02 correspondente; sem alteração de conteúdo ou duração.",
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "Eu, quando viemos fazer o diagnóstico com a doutora Cris, eu enquanto profissional até de saúde fiquei completamente. de boca aberta, posso assim dizer, desde a minha lacuna, e percebi que a boca mexe Cudo, com a coluna, ou seja, com o diagnóstico que ela fez, tão premonizado, tão técnico, que eu fiquei de boca aberta no sentido de. Realmente, a gente às vezes não dá tanta importância, ou dá importância só simplesmente aos dentes, se não tem cáries, não tem. Não, tem um conjunto que é primordial. olharmos, vermos no seu todo para o desenvolvimento da criança e todas as suas etapas.",
+      "inicio_srt": "00:01:02.167",
+      "fim_srt": "00:01:52.867",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:26.300",
+          "fim": "00:01:39.500",
+          "camera": "camera-1",
+          "escala_percentual": 110,
+          "motivo": "Aproximar o impacto do diagnóstico e da visão integral; voltar ao plano aberto para a conclusão."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "Para virem. a esta consulta o mais precocemente possível. Converso com as minhas amigas, enquanto profissional de saúde também. nas minhas consultas desde bem pequenininhos, que chamo para a importância dos dentes, da cavidade oral. e encaminho sempre o mais precocemente possível para as consultas de rotina, para começar -se desde cedo a perceber -se onde é que podemos melhorar, o que é que.. Como é que a gente evolui nesta questão de saúde?",
+      "inicio_srt": "00:02:13.167",
+      "fim_srt": "00:02:52.367",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:29.920",
+          "fim": "00:02:44.120",
+          "camera": "camera-1",
+          "escala_percentual": 110,
+          "motivo": "Destacar o encaminhamento precoce e as consultas de rotina."
+        }
+      ]
+    },
+    {
+      "numero_srt": 4,
+      "texto_literal": "É uma alegria. É uma alegria. Quando uma não consegue visir, mas eu também queria ir e disse, filha, mas não dá naquele horário. É estarem em casa, é estarem com amigos, é abraço. It 's muito, muito bom.",
+      "inicio_srt": "00:02:57.367",
+      "fim_srt": "00:03:13.067",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:57.367",
+          "fim": "00:03:05.033",
+          "camera": "camera-1",
+          "escala_percentual": 110,
+          "motivo": "Enfatizar a alegria no início do encerramento; regressar ao aberto para a conclusão."
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "SRT derivado das ocorrências exatas do mapa Render 02; texto automático concatenado apenas para referência, pode conter erros e cruzar bordas. Os tempos originais são inclusivos no início e exclusivos no fim.",
+    "Manter integralmente o áudio do MP4 do Render 02; trocar apenas imagens, sem encurtar as ocorrências.",
+    "Câmera 1 frontal avaliada em três quadros. Não há câmera 2 individual nesta pasta; a ampliação é uma proposta sujeita à verificação visual. Fonte 720p: 110% pode reduzir nitidez.",
+    "O PCM compartilhado apoia o mapeamento amostrado, mas não confirma toda a sincronia audiovisual ou a ausência de deriva.",
+    "Não foi encontrada câmera 2 na pasta individual; proposta de 110% usa apenas a câmera 1 e não é multicâmera.",
+    "Refinamento editorial: trocas internas sugeridas em mudanças de frase ou de ideia; os demais intervalos mantêm o padrão. Conferir pontos por escuta e sincronismo labial antes de executar; não há cortes de áudio."
+  ]
+}

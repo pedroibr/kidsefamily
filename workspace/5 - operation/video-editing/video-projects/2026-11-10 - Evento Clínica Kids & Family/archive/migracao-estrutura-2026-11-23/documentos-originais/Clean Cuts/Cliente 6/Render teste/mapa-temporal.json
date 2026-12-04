@@ -1,0 +1,99 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-cliente-6.mp4",
+  "observacao": "Os tempos de saída são nominais; limites de quadros e concatenação podem causar pequenas diferenças.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 46.5,
+      "origem_fim": 60.98,
+      "saida_inicio_aproximado": 0,
+      "saida_fim_aproximado": 14.48,
+      "velocidade": 1
+    },
+    {
+      "id": 2,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 61.5,
+      "origem_fim": 67.98,
+      "saida_inicio_aproximado": 14.48,
+      "saida_fim_aproximado": 20.96,
+      "velocidade": 1
+    },
+    {
+      "id": 3,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 71.3,
+      "origem_fim": 77.78,
+      "saida_inicio_aproximado": 20.96,
+      "saida_fim_aproximado": 27.44,
+      "velocidade": 1
+    },
+    {
+      "id": 4,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 90.88,
+      "origem_fim": 116.12,
+      "saida_inicio_aproximado": 27.44,
+      "saida_fim_aproximado": 52.68,
+      "velocidade": 1
+    },
+    {
+      "id": 5,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 134.18,
+      "origem_fim": 157.96,
+      "saida_inicio_aproximado": 52.68,
+      "saida_fim_aproximado": 76.46,
+      "velocidade": 1
+    },
+    {
+      "id": 6,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 157.96,
+      "origem_fim": 169.9,
+      "saida_inicio_aproximado": 76.46,
+      "saida_fim_aproximado": 88.4,
+      "velocidade": 1
+    },
+    {
+      "id": 7,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 170.7,
+      "origem_fim": 186.62,
+      "saida_inicio_aproximado": 88.4,
+      "saida_fim_aproximado": 104.32,
+      "velocidade": 1
+    },
+    {
+      "id": 8,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 218.239,
+      "origem_fim": 259.1,
+      "saida_inicio_aproximado": 104.32,
+      "saida_fim_aproximado": 145.181,
+      "velocidade": 1
+    },
+    {
+      "id": 9,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 289.0,
+      "origem_fim": 321.02,
+      "saida_inicio_aproximado": 145.181,
+      "saida_fim_aproximado": 177.201,
+      "velocidade": 1
+    },
+    {
+      "id": 10,
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 340.66,
+      "origem_fim": 348.9,
+      "saida_inicio_aproximado": 177.201,
+      "saida_fim_aproximado": 185.441,
+      "velocidade": 1
+    }
+  ]
+}

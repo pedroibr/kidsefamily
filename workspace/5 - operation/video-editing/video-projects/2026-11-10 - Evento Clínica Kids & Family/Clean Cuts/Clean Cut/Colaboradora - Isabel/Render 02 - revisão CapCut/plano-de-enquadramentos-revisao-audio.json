@@ -1,0 +1,339 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "5012d46903c6a1b49aea2404a0a2c6bc9bedc18f99d2d77cfcd9271ed4bac5c9",
+  "relogio": "fonte_original",
+  "camera_referencia": "camera-1",
+  "fonte_selecao": {
+    "mapa": "mapa-temporal.json",
+    "sha256": "1aed774f873a2463267fb71ebad86fcb7b66682efd30945a0bd799eeac82234b",
+    "arquivo_referencia": "../../../../Raw/02 - Colaboradores/arq3 - v4 - Isabel/Clinica_2026-10-24_14 - Colaboradora Isabel.mp4",
+    "sha256_arquivo_referencia": "00c81330657725abf6de53dd425adff865f2d81dc27cf12d52ba9612c2fbd1d7",
+    "fps": 30
+  },
+  "audio": {
+    "arquivo": "clean-cut-isabel-audio-ajustado.mp4",
+    "sha256": "bb2e8a53862260c13fe22459e685fb9d3c2ba2e5777ce2821f7f17849e24e8f6",
+    "instrucao": "Preservar integralmente o áudio do vídeo ajustado, sem substituição pelas câmeras; copiar fluxo sem recodificação quando tecnicamente possível.",
+    "observacao": "Primeiro trecho possui ganho de 7,6 dB; não reaplicar nem perder o ajuste."
+  },
+  "fontes": [
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../../Raw/02 - Colaboradores/arq3 - v4 - Isabel/1_CAMERA 1.mp4",
+      "sha256": "dfebcf6d9173f3962b5b4e0cec6d3f00c29232a72a13a799f2e295c86ecd39a0",
+      "sincronizacao": "referencia visual; áudio coincide com a fonte combinada",
+      "evidencia": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../../Raw/02 - Colaboradores/arq3 - v4 - Isabel/2_CAMERA 2.mp4",
+      "sha256": "0f7e46cdc419579a62d834a6a03a18797898d7436bc8c0a460ef15ea6666b75f",
+      "sincronizacao": "offset 0 segundos no relógio da fonte; PCM coincide em cada ocorrência completa",
+      "evidencia": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 1,
+      "texto_literal": "Meu nome é Isabel. Isabel, estou responsável pela parte financeira e administrativa da clínica, estou sou contabilista. Estou com a doutora Cristiane e com a clínica desde 2019, não tão presente como estou neste momento, agora integro a equipa sempre. a tempo inteiro. Antes era externo, agora faço parte da equipa naturalmente.",
+      "inicio_srt": "00:00:12.000",
+      "fim_srt": "00:00:42.200",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:23.600",
+          "fim": "00:00:30.100",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 2,
+      "texto_literal": "Eu estive com a doutora desde o primeiro momento que este sonho se tornou realidade, quando a doutora adquiriu este espaço. Tive o privilégio de a poder acompanhar desde o primeiro momento até o dia em que finalmente ele ficou pronto. Sei que era um sonho que ela tinha.",
+      "inicio_srt": "00:03:16.433",
+      "fim_srt": "00:03:34.967",
+      "enquadramentos": [
+        {
+          "inicio": "00:03:24.700",
+          "fim": "00:03:34.967",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "E eu, de eu poder acompanhar, foi mesmo muito bom. E hoje, poder estar aqui e vivenciá -lo diariamente, ainda melhor, a clínica é um espaço Fantástico, acolhedor, toda a gente tem prazer de estar aqui desde o mais pequeno ao mais crescido todos têm.. é o mesmo sentimento de estar em casa e de missão cumprida, se assim se posso",
+      "inicio_srt": "00:03:36.667",
+      "fim_srt": "00:04:03.133",
+      "enquadramentos": [
+        {
+          "inicio": "00:03:43.300",
+          "fim": "00:03:57.033",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    }
+  ],
+  "convencoes": "Início inclusivo e fim exclusivo. SRT consolidado por ocorrência, incluindo pausas: textos agrupados da seleção de origem sem correção. Segmentos anotam intervalos contínuos em câmera 2; o restante usa câmera 1 padrão. cortes_timeline cobre toda a seleção, é consistente com segmentos e inclui quadros exatos a 30 fps; tempos em milissegundos arredondados. Não alterar seleção nem áudio.",
+  "limitacoes": [
+    "Pranchas verificadas em ponto médio de cada ocorrência; sem revisão visual contínua dos limites, gestos ou sincronia labial.",
+    "PCM idêntico pode ser uma faixa comum, não prova por si só sincronismo dos lábios; conferir antes da montagem.",
+    "Detecção de preto (0,3 s ou mais) sem ocorrência nas câmeras 1 e 2 nas seleções; não elimina falhas visuais breves ou outros problemas.",
+    "Transcrição automática e junções carecem de revisão auditiva; razões editoriais são provisórias.",
+    "Plano apenas; nenhum render ou edição foi executado."
+  ],
+  "srt_original": {
+    "arquivo": "selecao-tempo-original.srt",
+    "sha256": "9def10c060eb25c4bc9212cb81682d7bf3d90765de5bfe859b621b895b18640d"
+  },
+  "mapa_sha256": "1aed774f873a2463267fb71ebad86fcb7b66682efd30945a0bd799eeac82234b",
+  "status": "proposta_pendente_escuta_e_aprovacao",
+  "referencia_audio": {
+    "arquivo": "clean-cut-isabel-audio-ajustado.mp4",
+    "sha256_arquivo": "bb2e8a53862260c13fe22459e685fb9d3c2ba2e5777ce2821f7f17849e24e8f6",
+    "observacao": "Manter integralmente o áudio deste corte ajustado; não substituir pelas câmeras. Para Isabel, preserva a amplificação do primeiro trecho."
+  },
+  "revisao_acustica": {
+    "metodo": "RMS mono 8 kHz em janelas de 10 ms; candidato de baixo nível abaixo de -38 dBFS durante pelo menos 80 ms, cruzado com transcrição automática por palavra.",
+    "limites": "Não houve escuta; baixo nível não comprova ausência de voz e tempos/transcrição automática podem errar. Pontos internos são candidatos pendentes de revisão auditiva e de continuidade visual.",
+    "analise_audio_completo_s": 75.2,
+    "transcricao": "../../../../Raw/02 - Colaboradores/arq3 - v4 - Isabel/words.json",
+    "trechos": [
+      {
+        "inicio_saida_s": 11.6,
+        "fim_saida_s": 18.1,
+        "duracao_s": 6.5,
+        "ocorrencia": 1,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 11.6,
+            "origem_s": 23.6,
+            "rms_medio_dbfs_40ms": -44.3,
+            "pausa_detectada_saida_s": [
+              11.52,
+              11.7
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "financeira",
+              "e",
+              "administrativa",
+              "da",
+              "clínica,",
+              "estou",
+              "sou",
+              "contabilista."
+            ],
+            "palavras_depois": [
+              "Estou",
+              "com",
+              "a",
+              "doutora",
+              "Cristiane",
+              "e",
+              "com",
+              "a"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 18.1,
+            "origem_s": 30.1,
+            "rms_medio_dbfs_40ms": -59.6,
+            "pausa_detectada_saida_s": [
+              17.91,
+              18.29
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "Cristiane",
+              "e",
+              "com",
+              "a",
+              "clínica",
+              "desde",
+              "2019",
+              ","
+            ],
+            "palavras_depois": [
+              "não",
+              "tão",
+              "presente",
+              "como",
+              "estou",
+              "neste",
+              "momento,",
+              "agora"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 38.467,
+        "fim_saida_s": 48.733,
+        "duracao_s": 10.267,
+        "ocorrencia": 2,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 38.467,
+            "origem_s": 204.7,
+            "rms_medio_dbfs_40ms": -68.5,
+            "pausa_detectada_saida_s": [
+              38.05,
+              38.9
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "tornou",
+              "realidade,",
+              "quando",
+              "a",
+              "doutora",
+              "adquiriu",
+              "este",
+              "espaço."
+            ],
+            "palavras_depois": [
+              "Tive",
+              "o",
+              "privilégio",
+              "de",
+              "a",
+              "poder",
+              "acompanhar",
+              "desde"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 48.733,
+            "origem_s": 214.967,
+            "rms_medio_dbfs_40ms": -67.7,
+            "pausa_detectada_saida_s": [
+              47.84,
+              48.84
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "Sei",
+              "que",
+              "era",
+              "um",
+              "sonho",
+              "que",
+              "ela",
+              "tinha."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 55.367,
+        "fim_saida_s": 69.1,
+        "duracao_s": 13.733,
+        "ocorrencia": 3,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 55.367,
+            "origem_s": 223.3,
+            "rms_medio_dbfs_40ms": -63.2,
+            "pausa_detectada_saida_s": [
+              55.26,
+              55.47
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "E",
+              "hoje,",
+              "poder",
+              "estar",
+              "aqui",
+              "e",
+              "vivenciá",
+              "-lo"
+            ],
+            "palavras_depois": [
+              "diariamente,",
+              "ainda",
+              "melhor,",
+              "a",
+              "clínica",
+              "é",
+              "um",
+              "espaço"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 69.1,
+            "origem_s": 237.033,
+            "rms_medio_dbfs_40ms": -68.5,
+            "pausa_detectada_saida_s": [
+              68.99,
+              69.22
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "mais",
+              "pequeno",
+              "ao",
+              "mais",
+              "crescido",
+              "todos",
+              "têm.",
+              "."
+            ],
+            "palavras_depois": [
+              "é",
+              "o",
+              "mesmo",
+              "sentimento",
+              "de",
+              "estar",
+              "em",
+              "casa"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      }
+    ]
+  },
+  "notas_revisao": [
+    "Novo plano de imagens; não altera seleção ou áudio. Valores orientativos de ritmo, não regras rígidas.",
+    "Planos e ângulos foram herdados das fontes e evidências anteriores; sincronismo labial ainda deve ser conferido em movimento.",
+    "Aprovados previamente: preservar o padrão de João e Médica dentista quando aplicável.",
+    "Densidade revista a pedido: procurar aproximadamente um destaque a cada 30–40 s, com flexibilidade e sem trocar no meio de fala por obrigação de ritmo."
+  ]
+}

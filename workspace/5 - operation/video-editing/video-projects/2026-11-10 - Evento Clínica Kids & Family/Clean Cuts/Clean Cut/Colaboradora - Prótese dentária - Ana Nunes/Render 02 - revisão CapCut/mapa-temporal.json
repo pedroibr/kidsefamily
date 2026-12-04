@@ -1,0 +1,65 @@
+{
+  "fonte": "Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/Clinica_2026-10-24_18 - Colaboradora protese dentaria.mp4",
+  "projeto_capcut": "/Users/pedroivoborgesraimundo/Movies/CapCut/User Data/Projects/com.lveditor.draft/Colaboradora - Prótese dentária Ana Nunes - clean cut/draft_info.json",
+  "draft_sha256": "6ea65886c34ba2c81c2520a096665a2d2fb692da86aa658ee710eed84acd827e",
+  "fps": 30,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "observacao": "Faixas de texto do CapCut interpretadas como seleção; transcrição automática pode conter erros e palavras nas bordas podem estar cortadas.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 6.7,
+      "origem_fim": 23.633333333333333,
+      "saida_inicio": 0,
+      "saida_fim": 16.933333333333334,
+      "quadros": [
+        201,
+        709
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 40.56666666666667,
+      "origem_fim": 69.83333333333333,
+      "saida_inicio": 16.933333333333334,
+      "saida_fim": 46.199999999999996,
+      "quadros": [
+        1217,
+        2095
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 76.66666666666667,
+      "origem_fim": 92.0,
+      "saida_inicio": 46.2,
+      "saida_fim": 61.53333333333332,
+      "quadros": [
+        2300,
+        2760
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 132.26666666666668,
+      "origem_fim": 152.03333333333333,
+      "saida_inicio": 61.53333333333334,
+      "saida_fim": 81.29999999999998,
+      "quadros": [
+        3968,
+        4561
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 196.76666666666668,
+      "origem_fim": 200.96666666666667,
+      "saida_inicio": 81.30000000000001,
+      "saida_fim": 85.49999999999997,
+      "quadros": [
+        5903,
+        6029
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "fonte": "Raw/03 - Clientes/Corte - Dra Goretti/Corte - Dra Goretti - cliente.mp4",
+  "projeto_capcut": "/Users/pedroivoborgesraimundo/Movies/CapCut/User Data/Projects/com.lveditor.draft/Cliente - Dra Goretti - clean cut/draft_info.json",
+  "draft_sha256": "3df79b1ef991a482277f1a5b1b845e3b84cd33a6855bd6e0637a09e3956ca120",
+  "fps": 30,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "observacao": "Faixas de texto do CapCut interpretadas como seleção; transcrição automática pode conter erros e palavras nas bordas podem estar cortadas.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 57.233333333333334,
+      "origem_fim": 81.56666666666666,
+      "saida_inicio": 0,
+      "saida_fim": 24.33333333333333,
+      "quadros": [
+        1717,
+        2447
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 81.56666666666666,
+      "origem_fim": 100.86666666666666,
+      "saida_inicio": 24.333333333333332,
+      "saida_fim": 43.633333333333326,
+      "quadros": [
+        2447,
+        3026
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 100.86666666666666,
+      "origem_fim": 141.93333333333334,
+      "saida_inicio": 43.63333333333333,
+      "saida_fim": 84.7,
+      "quadros": [
+        3026,
+        4258
+      ]
+    }
+  ]
+}

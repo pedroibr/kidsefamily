@@ -1,0 +1,31 @@
+{
+  "fonte": "Raw/02 - Colaboradores/arq3 - v7 - Paulina/Clinica_2026-10-24_17 - Colaboradora Paulina.mp4",
+  "projeto_capcut": "Colaboradora - Paulina - clean cut",
+  "draft_sha256": "66e8135fe50e714252fe18827834c92857cebb31c053710f6937d9be436e1389",
+  "source_sha256": "49c6516a52f6a0845a2a307037db43877d9dc3e8bdff7252d2536e4d5d353df2",
+  "fps": 30,
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 37.13333333333333,
+      "origem_fim": 52.266666666666666,
+      "saida_inicio": 0,
+      "saida_fim": 15.133333333333333,
+      "quadros": [
+        1114,
+        1568
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 94.66666666666667,
+      "origem_fim": 138.26666666666668,
+      "saida_inicio": 15.133333333333333,
+      "saida_fim": 58.733333333333334,
+      "quadros": [
+        2840,
+        4148
+      ]
+    }
+  ]
+}

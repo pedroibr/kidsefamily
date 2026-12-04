@@ -1,0 +1,28 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-goretti-cliente.mp4",
+  "selecao_srt": "../clean-cut.srt",
+  "observacao": "Os tempos de saída são nominais; limites de quadros e concatenação podem causar pequenas diferenças. Render sem legendas, com resolução, taxa de quadros e tags de cor da fonte.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../../Raw/03 - Clientes/Corte - Dra Goretti/Corte - Dra Goretti - cliente.mp4",
+      "origem_inicio": 57.22,
+      "origem_fim": 81.579,
+      "saida_inicio_aproximado": 0.0,
+      "saida_fim_aproximado": 24.359,
+      "velocidade": 1
+    },
+    {
+      "id": 2,
+      "fonte": "../../../../Raw/03 - Clientes/Corte - Dra Goretti/Corte - Dra Goretti - cliente.mp4",
+      "origem_inicio": 100.86,
+      "origem_fim": 141.939,
+      "saida_inicio_aproximado": 24.359,
+      "saida_fim_aproximado": 65.438,
+      "velocidade": 1
+    }
+  ]
+}

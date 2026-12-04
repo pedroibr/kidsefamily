@@ -1,0 +1,54 @@
+{
+  "fonte": "Raw/02 - Colaboradores/arq3 - v3 - Kathleen/Clinica_2026-10-24_13 - Colaboradora Kathleen.mp4",
+  "projeto_capcut": "/Users/pedroivoborgesraimundo/Movies/CapCut/User Data/Projects/com.lveditor.draft/Colaboradora - Kathleen - clean cut/draft_info.json",
+  "draft_sha256": "3c385088c93fe7888529e2fbda6b5287cc7c0ffa0bc7b3d2dcfc8ebaa7f9f6c5",
+  "fps": 30,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "observacao": "Faixas de texto do CapCut interpretadas como seleção; transcrição automática pode conter erros e palavras nas bordas podem estar cortadas.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 83.8,
+      "origem_fim": 92.7,
+      "saida_inicio": 0,
+      "saida_fim": 8.900000000000006,
+      "quadros": [
+        2514,
+        2781
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 98.8,
+      "origem_fim": 121.76666666666667,
+      "saida_inicio": 8.9,
+      "saida_fim": 31.86666666666666,
+      "quadros": [
+        2964,
+        3653
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 152.2,
+      "origem_fim": 179.46666666666667,
+      "saida_inicio": 31.866666666666667,
+      "saida_fim": 59.133333333333354,
+      "quadros": [
+        4566,
+        5384
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 185.7,
+      "origem_fim": 190.5,
+      "saida_inicio": 59.13333333333333,
+      "saida_fim": 63.93333333333334,
+      "quadros": [
+        5571,
+        5715
+      ]
+    }
+  ]
+}

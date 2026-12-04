@@ -1,0 +1,647 @@
+{
+  "versao_formato": 1,
+  "status": "proposta_pendente_escuta_e_aprovacao",
+  "srt": "selecao-ocorrencias-mapa.srt",
+  "srt_sha256": "5a55364a76bca3de70cea140cb72836481abf6e25cdd068091faf4b09b994862",
+  "mapa_temporal": "mapa-temporal.json",
+  "mapa_sha256": "8868f5519d3430b8ba5faeb7d03ba1f805b6055a7542c33c3c99d5c6104342b8",
+  "relogio": "fonte_original",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "sincronizacao": "referência do mapa e dos tempos",
+      "duracao_segundos": 445.633333
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../../Raw/03 - Clientes/arq2 - v2 - Cliente/1_CAMERA 1.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:47.500, 00:02:38.967, 00:06:16.200; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 445.633333
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../../Raw/03 - Clientes/arq2 - v2 - Cliente/2_CAMERA 2.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:47.500, 00:02:38.967, 00:06:16.200; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 445.633333
+    },
+    {
+      "camera": "camera-3",
+      "arquivo": "../../../../Raw/03 - Clientes/arq2 - v2 - Cliente/3_CAMERA 3.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:47.500, 00:02:38.967, 00:06:16.200; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 445.633333
+    }
+  ],
+  "audio": "Preservar faixa do MP4 do Render 02 correspondente; sem alteração de conteúdo ou duração.",
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "E fiz uma pergunta no Facebook e responderam -me com várias recomendações.",
+      "inicio_srt": "00:01:01.500",
+      "fim_srt": "00:01:07.967",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:01.500",
+          "fim": "00:01:07.967",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 4,
+      "texto_literal": "Eu, na verdade, não reparei em nada de diferente ao nível do crescimento, do rosto, da respiração não estava de todo consciente de que era algo que eu tinha que prestar atenção. Portanto, isso foi algo que me foi trazido à consciência quando eu comecei a vir aqui à clínica com ela.",
+      "inicio_srt": "00:01:30.900",
+      "fim_srt": "00:01:56.133",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:42.900",
+          "fim": "00:01:56.133",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 5,
+      "texto_literal": "A primeira consulta aqui na clínica foi já de si muito diferente. daquilo que eu estava à espera. Apesar de eu querer um sítio e de procurar um dentista, que era o que eu procurava, um dentista para a minha filha. que a soubesse acolher, que soubesse lidar com ela com carinho, com paciência.",
+      "inicio_srt": "00:02:14.200",
+      "fim_srt": "00:02:37.967",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:26.267",
+          "fim": "00:02:37.967",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 7,
+      "texto_literal": "O que me chamou mais a atenção na altura foi realmente o carinho e o cuidado para com a minha filha, a forma como tudo lhe era explicado, a forma como o tempo dela era respeitado.",
+      "inicio_srt": "00:02:50.700",
+      "fim_srt": "00:03:06.633",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:59.500",
+          "fim": "00:03:06.633",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 8,
+      "texto_literal": "A vinda da íris aqui à clínica é muito normal, tranquila, sem qualquer tipo de receios, ao contrário de mim, que cresci. a ter um bocadinho de medo de vir ao dentista, a íris não tem medo nenhum, vem super tranquila Fica sempre um bocadinho nervosa quando não sabe o que é que vai acontecer, mas isso é rapidamente dissipado com toda a atenção e cuidado que lhe são dedicados, e tudo lhe é explicado, e ela precisa mesmo disso. Isso é uma criança que precisa saber tudo e que tudo lhe seja explicado e isso acontece aqui, portanto ela sente -se muito confortável.",
+      "inicio_srt": "00:03:38.267",
+      "fim_srt": "00:04:18.633",
+      "enquadramentos": [
+        {
+          "inicio": "00:04:04.133",
+          "fim": "00:04:18.633",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 9,
+      "texto_literal": "O maior conselho que eu daria aos pais é que realmente estarmos atentos ao nosso filho ou à nossa filha de uma forma Eu sinto que ninguém nos ensina a estar, realmente a olhar para a forma como eles respiram, à forma como eles dormem. E eu sabia que a minha filha não dormia bem. Eu só não sabia que a saúde oral dela estava relacionada com isso.",
+      "inicio_srt": "00:04:49.000",
+      "fim_srt": "00:05:21.033",
+      "enquadramentos": [
+        {
+          "inicio": "00:05:01.867",
+          "fim": "00:05:11.000",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 11,
+      "texto_literal": "Como é que anda durante o dia, se está muito cansada ou não? Como é que respira -se de boca aberta, se respira pelo nariz, porque era também um problema na minha filha e que eu não percebia tempadamente. e que trouxe outros problemas que estamos agora a resolver. E isso é muito importante de se fazer e quanto mais cedo,",
+      "inicio_srt": "00:05:59.200",
+      "fim_srt": "00:06:18.200",
+      "enquadramentos": [
+        {
+          "inicio": "00:05:59.200",
+          "fim": "00:06:05.233",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "SRT derivado das ocorrências exatas do mapa Render 02; texto automático concatenado apenas para referência, pode conter erros e cruzar bordas. Os tempos originais são inclusivos no início e exclusivos no fim.",
+    "Manter integralmente o áudio do MP4 do Render 02; trocar apenas imagens, sem encurtar as ocorrências.",
+    "Câmera 1 frontal e câmera 2 lateral, avaliadas em três quadros; as escolhas e a sincronia labial devem ser verificadas nos pontos de troca por reprodução. Fonte 720p: 110% pode reduzir nitidez.",
+    "O PCM compartilhado apoia o mapeamento amostrado, mas não confirma toda a sincronia audiovisual ou a ausência de deriva.",
+    "Refinamento editorial: trocas internas sugeridas em mudanças de frase ou de ideia; os demais intervalos mantêm o padrão. Conferir pontos por escuta e sincronismo labial antes de executar; não há cortes de áudio."
+  ],
+  "referencia_audio": {
+    "arquivo": "clean-cut-cliente-6.mp4",
+    "sha256_arquivo": "ddd5b1c2f5db5ee84bb43202d3a30fbc7797c7425874e27118f3e8a92c7b5dbb",
+    "observacao": "Manter integralmente o áudio deste corte ajustado; não substituir pelas câmeras."
+  },
+  "revisao_acustica": {
+    "metodo": "RMS mono 8 kHz em janelas de 10 ms; candidato de baixo nível abaixo de -38 dBFS durante pelo menos 80 ms, cruzado com transcrição automática por palavra.",
+    "limites": "Não houve escuta; baixo nível não comprova ausência de voz e tempos/transcrição automática podem errar. Pontos internos são candidatos pendentes de revisão auditiva e de continuidade visual.",
+    "analise_audio_completo_s": 210.4,
+    "transcricao": "../../../../Raw/03 - Clientes/arq2 - v2 - Cliente/words.json",
+    "trechos": [
+      {
+        "inicio_saida_s": 13.833,
+        "fim_saida_s": 20.3,
+        "duracao_s": 6.467,
+        "ocorrencia": 2,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 13.833,
+            "origem_s": 61.5,
+            "rms_medio_dbfs_40ms": -60.4,
+            "pausa_detectada_saida_s": [
+              13.44,
+              13.87
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [],
+            "palavras_depois": [
+              "E",
+              "fiz",
+              "uma",
+              "pergunta",
+              "no",
+              "Facebook",
+              "e",
+              "responderam"
+            ],
+            "possivel_sobreposicao_palavra": [
+              "E"
+            ],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 20.3,
+            "origem_s": 67.967,
+            "rms_medio_dbfs_40ms": -59.6,
+            "pausa_detectada_saida_s": [
+              19.44,
+              20.35
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "no",
+              "Facebook",
+              "e",
+              "responderam",
+              "-me",
+              "com",
+              "várias",
+              "recomendações."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [
+              "recomendações."
+            ],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 38.7,
+        "fim_saida_s": 51.933,
+        "duracao_s": 13.233,
+        "ocorrencia": 4,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 38.7,
+            "origem_s": 102.9,
+            "rms_medio_dbfs_40ms": -56.1,
+            "pausa_detectada_saida_s": [
+              38.52,
+              38.87
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "rosto,",
+              "da",
+              "respiração",
+              "não",
+              "estava",
+              "de",
+              "todo",
+              "consciente"
+            ],
+            "palavras_depois": [
+              "de",
+              "que",
+              "era",
+              "algo",
+              "que",
+              "eu",
+              "tinha",
+              "que"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 51.933,
+            "origem_s": 116.133,
+            "rms_medio_dbfs_40ms": -65.6,
+            "pausa_detectada_saida_s": [
+              51.58,
+              52.15
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "comecei",
+              "a",
+              "vir",
+              "aqui",
+              "à",
+              "clínica",
+              "com",
+              "ela."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 64.0,
+        "fim_saida_s": 75.7,
+        "duracao_s": 11.7,
+        "ocorrencia": 5,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 64.0,
+            "origem_s": 146.267,
+            "rms_medio_dbfs_40ms": -49.3,
+            "pausa_detectada_saida_s": [
+              63.86,
+              64.13
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "de",
+              "eu",
+              "querer",
+              "um",
+              "sítio",
+              "e",
+              "de",
+              "procurar"
+            ],
+            "palavras_depois": [
+              "um",
+              "dentista,",
+              "que",
+              "era",
+              "o",
+              "que",
+              "eu",
+              "procurava,"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 75.7,
+            "origem_s": 157.967,
+            "rms_medio_dbfs_40ms": -68.9,
+            "pausa_detectada_saida_s": [
+              75.29,
+              75.87
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "soubesse",
+              "lidar",
+              "com",
+              "ela",
+              "com",
+              "carinho,",
+              "com",
+              "paciência."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 96.433,
+        "fim_saida_s": 103.567,
+        "duracao_s": 7.133,
+        "ocorrencia": 7,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 96.433,
+            "origem_s": 179.5,
+            "rms_medio_dbfs_40ms": -50.5,
+            "pausa_detectada_saida_s": [
+              96.36,
+              96.52
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "carinho",
+              "e",
+              "o",
+              "cuidado",
+              "para",
+              "com",
+              "a",
+              "minha"
+            ],
+            "palavras_depois": [
+              "filha,",
+              "a",
+              "forma",
+              "como",
+              "tudo",
+              "lhe",
+              "era",
+              "explicado,"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 103.567,
+            "origem_s": 186.633,
+            "rms_medio_dbfs_40ms": -66.1,
+            "pausa_detectada_saida_s": [
+              102.75,
+              103.75
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "a",
+              "forma",
+              "como",
+              "o",
+              "tempo",
+              "dela",
+              "era",
+              "respeitado."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 129.433,
+        "fim_saida_s": 143.933,
+        "duracao_s": 14.5,
+        "ocorrencia": 8,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 129.433,
+            "origem_s": 244.133,
+            "rms_medio_dbfs_40ms": -66.2,
+            "pausa_detectada_saida_s": [
+              129.3,
+              129.55
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "que",
+              "vai",
+              "acontecer,",
+              "mas",
+              "isso",
+              "é",
+              "rapidamente",
+              "dissipado"
+            ],
+            "palavras_depois": [
+              "com",
+              "toda",
+              "a",
+              "atenção",
+              "e",
+              "cuidado",
+              "que",
+              "lhe"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 143.933,
+            "origem_s": 258.633,
+            "rms_medio_dbfs_40ms": -67.5,
+            "pausa_detectada_saida_s": [
+              143.82,
+              144.2
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "isso",
+              "acontece",
+              "aqui,",
+              "portanto",
+              "ela",
+              "sente",
+              "-se",
+              "muito"
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 156.8,
+        "fim_saida_s": 165.933,
+        "duracao_s": 9.133,
+        "ocorrencia": 9,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 156.8,
+            "origem_s": 301.867,
+            "rms_medio_dbfs_40ms": -71.0,
+            "pausa_detectada_saida_s": [
+              156.04,
+              157.57
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "filho",
+              "ou",
+              "à",
+              "nossa",
+              "filha",
+              "de",
+              "uma",
+              "forma"
+            ],
+            "palavras_depois": [
+              "Eu",
+              "sinto",
+              "que",
+              "ninguém",
+              "nos",
+              "ensina",
+              "a",
+              "estar,"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 165.933,
+            "origem_s": 311.0,
+            "rms_medio_dbfs_40ms": -59.3,
+            "pausa_detectada_saida_s": [
+              165.89,
+              165.98
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "como",
+              "eles",
+              "respiram,",
+              "à",
+              "forma",
+              "como",
+              "eles",
+              "dormem."
+            ],
+            "palavras_depois": [
+              "E",
+              "eu",
+              "sabia",
+              "que",
+              "a",
+              "minha",
+              "filha",
+              "não"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 191.4,
+        "fim_saida_s": 197.433,
+        "duracao_s": 6.033,
+        "ocorrencia": 11,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 191.4,
+            "origem_s": 359.2,
+            "rms_medio_dbfs_40ms": -25.0,
+            "pausa_detectada_saida_s": null,
+            "fim_frase_estimado": false,
+            "palavras_antes": [],
+            "palavras_depois": [
+              "Como",
+              "é",
+              "que",
+              "anda",
+              "durante",
+              "o",
+              "dia,",
+              "se"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 197.433,
+            "origem_s": 365.233,
+            "rms_medio_dbfs_40ms": -64.9,
+            "pausa_detectada_saida_s": [
+              197.36,
+              197.49
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "é",
+              "que",
+              "respira",
+              "-se",
+              "de",
+              "boca",
+              "aberta",
+              ","
+            ],
+            "palavras_depois": [
+              ",",
+              "se",
+              "respira",
+              "pelo",
+              "nariz,",
+              "porque",
+              "era",
+              "também"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      }
+    ]
+  },
+  "notas_revisao": [
+    "Novo plano de imagens; não altera seleção ou áudio. Valores orientativos de ritmo, não regras rígidas.",
+    "Planos e ângulos foram herdados das fontes e evidências anteriores; sincronismo labial ainda deve ser conferido em movimento.",
+    "Aprovados previamente: preservar o padrão de João e Médica dentista quando aplicável.",
+    "Densidade revista a pedido: procurar aproximadamente um destaque a cada 30–40 s, com flexibilidade e sem trocar no meio de fala por obrigação de ritmo."
+  ]
+}

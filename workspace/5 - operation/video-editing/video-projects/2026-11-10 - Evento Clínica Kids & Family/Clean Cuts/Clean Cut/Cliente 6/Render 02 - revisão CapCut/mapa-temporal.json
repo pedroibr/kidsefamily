@@ -1,0 +1,131 @@
+{
+  "fonte": "Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+  "projeto_capcut": "/Users/pedroivoborgesraimundo/Movies/CapCut/User Data/Projects/com.lveditor.draft/Cliente 6 - clean cut/draft_info.json",
+  "draft_sha256": "e2fcc7ca019ecbc836dcfdb0701041e74bbf5151b985a79d6078b0748fe5f160",
+  "fps": 30,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "observacao": "Faixas de texto do CapCut interpretadas como seleção; transcrição automática pode conter erros e palavras nas bordas podem estar cortadas.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 46.5,
+      "origem_fim": 60.333333333333336,
+      "saida_inicio": 0,
+      "saida_fim": 13.833333333333336,
+      "quadros": [
+        1395,
+        1810
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 61.5,
+      "origem_fim": 67.96666666666667,
+      "saida_inicio": 13.833333333333334,
+      "saida_fim": 20.299999999999997,
+      "quadros": [
+        1845,
+        2039
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 71.3,
+      "origem_fim": 77.7,
+      "saida_inicio": 20.3,
+      "saida_fim": 26.700000000000003,
+      "quadros": [
+        2139,
+        2331
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 90.9,
+      "origem_fim": 116.13333333333334,
+      "saida_inicio": 26.700000000000003,
+      "saida_fim": 51.93333333333334,
+      "quadros": [
+        2727,
+        3484
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 134.2,
+      "origem_fim": 157.96666666666667,
+      "saida_inicio": 51.93333333333334,
+      "saida_fim": 75.70000000000002,
+      "quadros": [
+        4026,
+        4739
+      ]
+    },
+    {
+      "id": 6,
+      "origem_inicio": 157.96666666666667,
+      "origem_fim": 169.9,
+      "saida_inicio": 75.7,
+      "saida_fim": 87.63333333333335,
+      "quadros": [
+        4739,
+        5097
+      ]
+    },
+    {
+      "id": 7,
+      "origem_inicio": 170.7,
+      "origem_fim": 186.63333333333333,
+      "saida_inicio": 87.63333333333334,
+      "saida_fim": 103.56666666666666,
+      "quadros": [
+        5121,
+        5599
+      ]
+    },
+    {
+      "id": 8,
+      "origem_inicio": 218.26666666666668,
+      "origem_fim": 258.6333333333333,
+      "saida_inicio": 103.56666666666668,
+      "saida_fim": 143.9333333333333,
+      "quadros": [
+        6548,
+        7759
+      ]
+    },
+    {
+      "id": 9,
+      "origem_inicio": 289.0,
+      "origem_fim": 321.03333333333336,
+      "saida_inicio": 143.93333333333334,
+      "saida_fim": 175.9666666666667,
+      "quadros": [
+        8670,
+        9631
+      ]
+    },
+    {
+      "id": 10,
+      "origem_inicio": 340.6666666666667,
+      "origem_fim": 356.1,
+      "saida_inicio": 175.96666666666667,
+      "saida_fim": 191.40000000000003,
+      "quadros": [
+        10220,
+        10683
+      ]
+    },
+    {
+      "id": 11,
+      "origem_inicio": 359.2,
+      "origem_fim": 378.2,
+      "saida_inicio": 191.4,
+      "saida_fim": 210.40000000000003,
+      "quadros": [
+        10776,
+        11346
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "fonte": "Raw/02 - Colaboradores/arq3 - v4 - Isabel/Clinica_2026-10-24_14 - Colaboradora Isabel.mp4",
+  "projeto_capcut": "Colaboradora - Isabel - clean cut",
+  "draft_sha256": "714418280099582c711b1161c8e7008dbfab618353fde431fbf7b42ecc3b04da",
+  "source_sha256": "00c81330657725abf6de53dd425adff865f2d81dc27cf12d52ba9612c2fbd1d7",
+  "fps": 30,
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 12.0,
+      "origem_fim": 42.2,
+      "saida_inicio": 0,
+      "saida_fim": 30.2,
+      "quadros": [
+        360,
+        1266
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 196.43333333333334,
+      "origem_fim": 214.96666666666667,
+      "saida_inicio": 30.2,
+      "saida_fim": 48.733333333333334,
+      "quadros": [
+        5893,
+        6449
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 216.66666666666666,
+      "origem_fim": 243.13333333333333,
+      "saida_inicio": 48.733333333333334,
+      "saida_fim": 75.2,
+      "quadros": [
+        6500,
+        7294
+      ]
+    }
+  ],
+  "ajuste_audio": {
+    "arquivo": "clean-cut-isabel-audio-ajustado.mp4",
+    "trecho_primeiro": "0–30,2 segundos",
+    "ganho_db": 7.6,
+    "lufs_antes": [
+      -40.6,
+      -33.9,
+      -32.3
+    ],
+    "referencia": "média ponderada aproximada dos trechos 2 e 3; demais trechos não foram amplificados",
+    "observacao": "Pode elevar ruído de fundo; aferição auditiva recomendada."
+  }
+}

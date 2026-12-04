@@ -1,0 +1,42 @@
+{
+  "fonte": "Raw/03 - Clientes/arq2 - v1 - Joao/Clinica_2026-10-24_5 - Cliente Joao.mp4",
+  "projeto_capcut": "Cliente - João - clean cut",
+  "draft_sha256": "6c1fe9c176e0689e6bb34483ca1e46100420be6232dcab0c093ac03d52dfa030",
+  "source_sha256": "9ced6403521ed2e5d8220d8dc0ea1166f2b663f38d8843af3ee2841cb2be31bb",
+  "fps": 30,
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 9.7,
+      "origem_fim": 22.266666666666666,
+      "saida_inicio": 0,
+      "saida_fim": 12.566666666666666,
+      "quadros": [
+        291,
+        668
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 62.0,
+      "origem_fim": 66.7,
+      "saida_inicio": 12.566666666666666,
+      "saida_fim": 17.266666666666666,
+      "quadros": [
+        1860,
+        2001
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 154.16666666666666,
+      "origem_fim": 167.53333333333333,
+      "saida_inicio": 17.266666666666666,
+      "saida_fim": 30.633333333333333,
+      "quadros": [
+        4625,
+        5026
+      ]
+    }
+  ]
+}

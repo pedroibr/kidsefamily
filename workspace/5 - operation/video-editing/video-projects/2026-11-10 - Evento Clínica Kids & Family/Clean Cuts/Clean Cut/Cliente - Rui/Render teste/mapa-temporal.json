@@ -1,0 +1,28 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-rui.mp4",
+  "selecao_srt": "../clean-cut.srt",
+  "observacao": "Os tempos de saída são nominais; limites de quadros e concatenação podem causar pequenas diferenças. Render sem legendas, com resolução, taxa de quadros e tags de cor da fonte.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../../Raw/03 - Clientes/arq2 - v5 - Rui/Clinica_2026-10-24_9 - Cliente Rui.mp4",
+      "origem_inicio": 66.22,
+      "origem_fim": 85.7,
+      "saida_inicio_aproximado": 0.0,
+      "saida_fim_aproximado": 19.48,
+      "velocidade": 1
+    },
+    {
+      "id": 2,
+      "fonte": "../../../../Raw/03 - Clientes/arq2 - v5 - Rui/Clinica_2026-10-24_9 - Cliente Rui.mp4",
+      "origem_inicio": 510.58,
+      "origem_fim": 522.159,
+      "saida_inicio_aproximado": 19.48,
+      "saida_fim_aproximado": 31.059,
+      "velocidade": 1
+    }
+  ]
+}

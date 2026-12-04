@@ -1,0 +1,42 @@
+{
+  "fonte": "Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/Clinica_2026-10-24_11 - Colaboradora medica dentista.mp4",
+  "projeto_capcut": "Colaboradora - Médica dentista - clean cut",
+  "draft_sha256": "f372caa4ced7d685721fb0c2182eeaf1ae04d71ad1fad65aecf664c3ef05de4d",
+  "source_sha256": "27046b4b8f749b3034ed2341f3f806a10c16183b2305ea529d395bf9fd5b8ccb",
+  "fps": 30,
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 38.266666666666666,
+      "origem_fim": 92.1,
+      "saida_inicio": 0,
+      "saida_fim": 53.833333333333336,
+      "quadros": [
+        1148,
+        2763
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 117.26666666666667,
+      "origem_fim": 152.43333333333334,
+      "saida_inicio": 53.833333333333336,
+      "saida_fim": 89.0,
+      "quadros": [
+        3518,
+        4573
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 212.26666666666668,
+      "origem_fim": 256.06666666666666,
+      "saida_inicio": 89.0,
+      "saida_fim": 132.8,
+      "quadros": [
+        6368,
+        7682
+      ]
+    }
+  ]
+}

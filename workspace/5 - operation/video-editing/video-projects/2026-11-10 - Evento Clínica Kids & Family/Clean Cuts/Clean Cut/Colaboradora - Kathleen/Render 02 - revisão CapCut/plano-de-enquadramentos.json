@@ -1,0 +1,205 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "754bab28b5425c364081c92e272abd095c4272257ff9a568768a00901023f1a1",
+  "relogio": "fonte_original",
+  "camera_referencia": "camera-1",
+  "fonte_selecao": {
+    "mapa": "mapa-temporal.json",
+    "sha256": "b4dc64ec9ccc6cb1dc11c6087287b9af423530a0cd079cfbd81ec198462d070c",
+    "arquivo_referencia": "../../../../Raw/02 - Colaboradores/arq3 - v3 - Kathleen/Clinica_2026-10-24_13 - Colaboradora Kathleen.mp4",
+    "sha256_arquivo_referencia": "5c44bc82e0d10ef1dd81aa8eb80d2f5cdec7518d00a991f5f82a0393d02fa96c",
+    "fps": 30
+  },
+  "audio": {
+    "arquivo": "clean-cut-kathleen.mp4",
+    "sha256": "7cc78fe6acb437b7984387463258ceaa0404ca695af672913402ac1af963c828",
+    "instrucao": "Preservar integralmente o áudio do vídeo ajustado, sem substituição pelas câmeras; copiar fluxo sem recodificação quando tecnicamente possível.",
+    "observacao": "Manter o áudio contínuo da versão ajustada."
+  },
+  "fontes": [
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../../Raw/02 - Colaboradores/arq3 - v3 - Kathleen/1_CAMERA 1.mp4",
+      "sha256": "41c4cf6d257290219e558eecf52ccd52948d99de2335247cbbb07dfca1b41e3d",
+      "sincronizacao": "referencia visual; áudio coincide com a fonte combinada",
+      "evidencia": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../../Raw/02 - Colaboradores/arq3 - v3 - Kathleen/2_CAMERA 2.mp4",
+      "sha256": "5328536d905aab375d5a04ce7e888015ad3014da22a3aceea457f257f13a8e99",
+      "sincronizacao": "offset 0 segundos no relógio da fonte; PCM coincide em cada ocorrência completa",
+      "evidencia": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "E só me enriqueci de conhecimento Cada dia a gente aprende alguma coisa diferente, seja com a doutora, seja com os outros médicos e até mesmo com a nossa equipa. Cada um agrega cada dia mais aqui. Acho que a gente tem uma equipe multidisciplinar rica em conhecimento.",
+      "inicio_srt": "00:01:38.800",
+      "fim_srt": "00:02:01.767",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:38.800",
+          "fim": "00:01:48.067",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Lateral para mudança de ideia e variação visual"
+        },
+        {
+          "inicio": "00:01:57.133",
+          "fim": "00:02:01.767",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Lateral para mudança de ideia e variação visual"
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "O método da doutora eu vejo que é um método mais humanizado. The mãe and the pai changed with a criança assustados. A mãe and the paired satisfied with a sorriso in the rost and a criança Que não sai aos berros chorando. Então, eu acho que é um método que veio para crescer mais, revolucionar, and é isso que eu",
+      "inicio_srt": "00:02:32.200",
+      "fim_srt": "00:02:59.467",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:45.733",
+          "fim": "00:02:54.333",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Lateral para mudança de ideia e variação visual"
+        }
+      ]
+    }
+  ],
+  "cortes_timeline": [
+    {
+      "ocorrencia": 1,
+      "inicio": "00:01:23.800",
+      "fim": "00:01:32.700",
+      "quadros": [
+        2514,
+        2781
+      ],
+      "saida_inicio": "00:00:00.000",
+      "saida_fim": "00:00:08.900",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 2,
+      "inicio": "00:01:38.800",
+      "fim": "00:01:48.067",
+      "quadros": [
+        2964,
+        3242
+      ],
+      "saida_inicio": "00:00:08.900",
+      "saida_fim": "00:00:18.167",
+      "camera": "camera-2",
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 2,
+      "inicio": "00:01:48.067",
+      "fim": "00:01:57.133",
+      "quadros": [
+        3242,
+        3514
+      ],
+      "saida_inicio": "00:00:18.167",
+      "saida_fim": "00:00:27.233",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 2,
+      "inicio": "00:01:57.133",
+      "fim": "00:02:01.767",
+      "quadros": [
+        3514,
+        3653
+      ],
+      "saida_inicio": "00:00:27.233",
+      "saida_fim": "00:00:31.867",
+      "camera": "camera-2",
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 3,
+      "inicio": "00:02:32.200",
+      "fim": "00:02:45.733",
+      "quadros": [
+        4566,
+        4972
+      ],
+      "saida_inicio": "00:00:31.867",
+      "saida_fim": "00:00:45.400",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 3,
+      "inicio": "00:02:45.733",
+      "fim": "00:02:54.333",
+      "quadros": [
+        4972,
+        5230
+      ],
+      "saida_inicio": "00:00:45.400",
+      "saida_fim": "00:00:54.000",
+      "camera": "camera-2",
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 3,
+      "inicio": "00:02:54.333",
+      "fim": "00:02:59.467",
+      "quadros": [
+        5230,
+        5384
+      ],
+      "saida_inicio": "00:00:54.000",
+      "saida_fim": "00:00:59.133",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 4,
+      "inicio": "00:03:05.700",
+      "fim": "00:03:10.500",
+      "quadros": [
+        5571,
+        5715
+      ],
+      "saida_inicio": "00:00:59.133",
+      "saida_fim": "00:01:03.933",
+      "camera": "camera-1",
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    }
+  ],
+  "convencoes": "Início inclusivo e fim exclusivo. SRT consolidado por ocorrência, incluindo pausas: textos agrupados da seleção de origem sem correção. Segmentos anotam intervalos contínuos em câmera 2; o restante usa câmera 1 padrão. cortes_timeline cobre toda a seleção, é consistente com segmentos e inclui quadros exatos a 30 fps; tempos em milissegundos arredondados. Não alterar seleção nem áudio.",
+  "limitacoes": [
+    "Pranchas verificadas em ponto médio de cada ocorrência; sem revisão visual contínua dos limites, gestos ou sincronia labial.",
+    "PCM idêntico pode ser uma faixa comum, não prova por si só sincronismo dos lábios; conferir antes da montagem.",
+    "Detecção de preto (0,3 s ou mais) sem ocorrência nas câmeras 1 e 2 nas seleções; não elimina falhas visuais breves ou outros problemas.",
+    "Transcrição automática e junções carecem de revisão auditiva; razões editoriais são provisórias.",
+    "Plano apenas; nenhum render ou edição foi executado."
+  ],
+  "srt_original": {
+    "arquivo": "selecao-tempo-original.srt",
+    "sha256": "d12085d8d57b2ff04297a42ae19a600ed6279fa34819fae2cfe0d80a3628b1f6"
+  }
+}

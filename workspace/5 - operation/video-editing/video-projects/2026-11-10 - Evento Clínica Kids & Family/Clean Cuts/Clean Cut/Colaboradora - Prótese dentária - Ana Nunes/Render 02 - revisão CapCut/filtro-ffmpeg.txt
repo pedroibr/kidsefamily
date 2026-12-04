@@ -1,0 +1,11 @@
+[0:v]trim=start_frame=201:end_frame=709,setpts=PTS-STARTPTS[v0];
+[0:a]atrim=start_sample=321600:end_sample=1134400,asetpts=PTS-STARTPTS[a0];
+[0:v]trim=start_frame=1217:end_frame=2095,setpts=PTS-STARTPTS[v1];
+[0:a]atrim=start_sample=1947200:end_sample=3352000,asetpts=PTS-STARTPTS[a1];
+[0:v]trim=start_frame=2300:end_frame=2760,setpts=PTS-STARTPTS[v2];
+[0:a]atrim=start_sample=3680000:end_sample=4416000,asetpts=PTS-STARTPTS[a2];
+[0:v]trim=start_frame=3968:end_frame=4561,setpts=PTS-STARTPTS[v3];
+[0:a]atrim=start_sample=6348800:end_sample=7297600,asetpts=PTS-STARTPTS[a3];
+[0:v]trim=start_frame=5903:end_frame=6029,setpts=PTS-STARTPTS[v4];
+[0:a]atrim=start_sample=9444800:end_sample=9646400,asetpts=PTS-STARTPTS[a4];
+[v0][a0][v1][a1][v2][a2][v3][a3][v4][a4]concat=n=5:v=1:a=1[v][a]

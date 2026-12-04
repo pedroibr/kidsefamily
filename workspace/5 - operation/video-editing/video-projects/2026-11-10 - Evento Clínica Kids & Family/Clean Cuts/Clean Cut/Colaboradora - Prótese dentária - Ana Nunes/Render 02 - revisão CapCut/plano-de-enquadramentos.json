@@ -1,0 +1,118 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "63dfa99ed254a7a5e35d18ca9fe6c7dbdaff08ac7a92e620f2c8d2e75fa373ef",
+  "relogio": "fonte_original",
+  "camera_referencia": "referencia",
+  "fontes": [
+    {
+      "camera": "referencia",
+      "arquivo": "../../../../Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/Clinica_2026-10-24_18 - Colaboradora protese dentaria.mp4",
+      "sha256": "5c54fe1a0faa19a0f0bd0712f03bac5b7ed64dafb0e9e60a4be9df34654263d9",
+      "sincronizacao": "relógio da seleção"
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../../Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/1_CAMERA 1.mp4",
+      "sha256": "7f6d7f1aed88dd2356025188fe1447fdc4b070afff2a709b37bf1e07c55cd441",
+      "enquadramento": "frontal",
+      "mapeamento": "tempo_câmera = tempo_referência + (0) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 1. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../../Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/2_CAMERA 2.mp4",
+      "sha256": "d1bfa342d572b404576f087087d7bd52dc07a20efa6d874f986f11e70ee8704d",
+      "enquadramento": "lateral",
+      "mapeamento": "tempo_câmera = tempo_referência + (-0.002) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 0.9998. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 1,
+      "texto_literal": "Olá, meu nome é Ana Nunes e eu sou técnica de protosentária. que trabalho aqui na clínica para a doutora Cristiane e para esta equipa maravilhosa com o Dr. Paulo e com a Dra Mariana e tenho feito os trabalhos de proto sedentária cá para a clínica.",
+      "inicio_srt": "00:00:06.700",
+      "fim_srt": "00:00:23.633",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:10.933",
+          "fim": "00:00:18.553",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+        }
+      ]
+    },
+    {
+      "numero_srt": 2,
+      "texto_literal": "e depois vim conhecer a doutora Cristiana, que foi um prazer e que me recebeu de braços abertos, e foi pelo desafio em si, pelos casos clínicos. e por me propor a fazer mais e melhor pelos nossos pacientes. E foi um gosto e um prazer enorme aceitar este desafio que me foi colocado por parte.",
+      "inicio_srt": "00:00:40.567",
+      "fim_srt": "00:01:09.833",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:45.567",
+          "fim": "00:00:55.567",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "I think it 's a entrega, the means that the Dutch proportion diariat. Sem dúvida.",
+      "inicio_srt": "00:01:16.667",
+      "fim_srt": "00:01:32.000",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:20.500",
+          "fim": "00:01:27.400",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+        }
+      ]
+    },
+    {
+      "numero_srt": 4,
+      "texto_literal": "nós dedicamos o nosso tempo, temos um alinhamento que tentamos cumprir para cada caso, debatemos até à exaustão até que chegarmos à perfeição. e que o nosso paciente gosta tanto de se ver como nós o gostamos de ver a ele. Ou seja, isto há um casamento entre as duas partes, entre nós e o doente.",
+      "inicio_srt": "00:02:12.267",
+      "fim_srt": "00:02:32.033",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:17.208",
+          "fim": "00:02:26.103",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "arquivo": "clean-cut-ana-nunes.mp4",
+    "sha256": "5f7d224b33508160e6dedcb130b1ca9d7445756bef0e717514f4b34c5770e4b3",
+    "instrucao": "Preservar integralmente o áudio do corte ajustado; trocar somente imagem."
+  },
+  "mapa_temporal": {
+    "arquivo": "mapa-temporal.json",
+    "sha256": "ae3b578c231f11c701fdc78e94dca3cfd8b96f133b7905830c5facf9e38410c4",
+    "instrucao": "Converter tempos originais para a timeline cortada usando ocorrências; as decisões cobrem intervalos contínuos, inclusive pausas entre legendas."
+  },
+  "limitacoes": [
+    "Plano editorial, não executado. Revisar sincronização audiovisual, enquadramento e pontos de troca no vídeo inteiro antes de montar.",
+    "Transcrição automática e limites carecem de revisão auditiva.",
+    "A correlação de áudio não comprova sincronia labial quando os arquivos compartilham a mesma trilha.",
+    "Os tempos sugeridos são pontos de partida; revisar fala, movimentos e sincronia labial antes de editar. Ocorrências curtas mantêm câmera frontal."
+  ],
+  "fonte_srt_transcricao": {
+    "arquivo": "selecao-tempo-original.srt",
+    "sha256": "57e4a3404bd99a5aaa5246e6afb66c4236c89f17cd7f84cb2f3a27e4599c3e03",
+    "observacao": "Texto automático agrupado por ocorrência sem correção; pode ter lacunas, sobreposições ou erros."
+  }
+}

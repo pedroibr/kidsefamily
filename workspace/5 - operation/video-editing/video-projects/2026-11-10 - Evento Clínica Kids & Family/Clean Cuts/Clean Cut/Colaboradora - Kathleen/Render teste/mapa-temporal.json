@@ -1,0 +1,41 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-kathleen.mp4",
+  "referencia_srt": "../clean-cut.srt",
+  "capcut_export_srt_comparado": true,
+  "observacao": "Tempos do SRT Clean Cuts usados; diferenças CapCut inferiores a meio quadro em 30 fps. Vídeo e áudio cortados em sincronia; sem legendas gravadas.",
+  "video": {
+    "codec": "libx264",
+    "preset": "veryfast",
+    "crf": 19,
+    "resolucao": [
+      1280,
+      720
+    ],
+    "fps_mode": "passthrough",
+    "pix_fmt": "yuv420p",
+    "color_primaries": "bt709",
+    "color_transfer": "bt709",
+    "color_space": "bt709",
+    "color_range": "tv"
+  },
+  "audio": {
+    "codec": "aac",
+    "bitrate_kbps": 192,
+    "sample_rate_hz": 48000,
+    "channels": 2
+  },
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../../Raw/02 - Colaboradores/arq3 - v3 - Kathleen/Clinica_2026-10-24_13 - Colaboradora Kathleen.mp4",
+      "origem_inicio": 83.8,
+      "origem_fim": 121.76,
+      "saida_inicio": 0.0,
+      "saida_fim": 37.96,
+      "velocidade": 1.0
+    }
+  ]
+}

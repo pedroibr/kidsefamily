@@ -1,0 +1,37 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-cliente-7.mp4",
+  "selecao_srt": "../clean-cut.srt",
+  "observacao": "Os tempos de saída são nominais; limites de quadros e concatenação podem causar pequenas diferenças. Render sem legendas, com resolução, taxa de quadros e tags de cor da fonte.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../../Raw/03 - Clientes/arq2 - v3 - Cliente/Clinica_2026-10-24_7 - Cliente.mp4",
+      "origem_inicio": 9.16,
+      "origem_fim": 36.879,
+      "saida_inicio_aproximado": 0.0,
+      "saida_fim_aproximado": 27.719,
+      "velocidade": 1
+    },
+    {
+      "id": 2,
+      "fonte": "../../../../Raw/03 - Clientes/arq2 - v3 - Cliente/Clinica_2026-10-24_7 - Cliente.mp4",
+      "origem_inicio": 133.16,
+      "origem_fim": 138.98,
+      "saida_inicio_aproximado": 27.719,
+      "saida_fim_aproximado": 33.539,
+      "velocidade": 1
+    },
+    {
+      "id": 3,
+      "fonte": "../../../../Raw/03 - Clientes/arq2 - v3 - Cliente/Clinica_2026-10-24_7 - Cliente.mp4",
+      "origem_inicio": 177.36,
+      "origem_fim": 179.28,
+      "saida_inicio_aproximado": 33.539,
+      "saida_fim_aproximado": 35.459,
+      "velocidade": 1
+    }
+  ]
+}

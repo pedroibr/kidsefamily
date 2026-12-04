@@ -1,0 +1,55 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-dr-paulo.mp4",
+  "fonte": "../../../../Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/Clinica_2026-10-24_15 - Colaborador Dr Paulo.mp4",
+  "srt_fonte_tempo": "../clean-cut.srt",
+  "video": {
+    "codec": "h264",
+    "preset": "veryfast",
+    "crf": 19,
+    "resolucao": "1280x720",
+    "fps_modo": "passthrough",
+    "fps_nominal_fonte": "30/1",
+    "pixel_format": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709"
+  },
+  "audio": {
+    "codec": "aac",
+    "bitrate": "192k",
+    "sample_rate_hz": 48000,
+    "channels": 2
+  },
+  "legendas": "nao_incluidas",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../../../Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/Clinica_2026-10-24_15 - Colaborador Dr Paulo.mp4",
+      "origem_inicio": 53.6,
+      "origem_fim": 79.0,
+      "saida_inicio": 0.0,
+      "saida_fim": 25.4,
+      "velocidade": 1.0
+    }
+  ],
+  "duracao_planejada_s": 25.4,
+  "duracao_render_s": 25.4,
+  "tolerancia_validacao_s": 0.1,
+  "validacoes": {
+    "h264": true,
+    "dimensions": true,
+    "pix_fmt": true,
+    "fps_nominal": true,
+    "audio_aac_192k": true,
+    "no_subtitles": true,
+    "color_color_range": true,
+    "color_color_space": true,
+    "color_color_primaries": true,
+    "color_color_transfer": true,
+    "duration_close": true
+  }
+}

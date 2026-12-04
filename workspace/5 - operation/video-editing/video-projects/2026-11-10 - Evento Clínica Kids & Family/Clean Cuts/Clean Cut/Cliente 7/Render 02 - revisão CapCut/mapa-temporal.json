@@ -1,0 +1,53 @@
+{
+  "fonte": "Raw/03 - Clientes/arq2 - v3 - Cliente/Clinica_2026-10-24_7 - Cliente.mp4",
+  "projeto_capcut": "Cliente 7 - clean cut",
+  "draft_sha256": "7b2840fb5849430d7f8439b7b5cbfd70454d004e549182e85da89736233fcc82",
+  "source_sha256": "f544dc45cf8d3a9ca374ba1dfd0c8bfa19fc2f4fe7ef13b595698d6b7f171ca8",
+  "fps": 30,
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 9.166666666666666,
+      "origem_fim": 36.86666666666667,
+      "saida_inicio": 0,
+      "saida_fim": 27.7,
+      "quadros": [
+        275,
+        1106
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 62.166666666666664,
+      "origem_fim": 112.86666666666666,
+      "saida_inicio": 27.7,
+      "saida_fim": 78.4,
+      "quadros": [
+        1865,
+        3386
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 133.16666666666666,
+      "origem_fim": 172.36666666666667,
+      "saida_inicio": 78.4,
+      "saida_fim": 117.60000000000001,
+      "quadros": [
+        3995,
+        5171
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 177.36666666666667,
+      "origem_fim": 193.06666666666666,
+      "saida_inicio": 117.60000000000001,
+      "saida_fim": 133.3,
+      "quadros": [
+        5321,
+        5792
+      ]
+    }
+  ]
+}

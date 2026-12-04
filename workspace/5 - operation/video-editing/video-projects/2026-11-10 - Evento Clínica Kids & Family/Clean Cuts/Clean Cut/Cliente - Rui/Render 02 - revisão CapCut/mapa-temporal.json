@@ -1,0 +1,75 @@
+{
+  "fonte": "Raw/03 - Clientes/arq2 - v5 - Rui/Clinica_2026-10-24_9 - Cliente Rui.mp4",
+  "projeto_capcut": "Cliente - Rui - clean cut",
+  "draft_sha256": "dc537e5a20b1f1621108c0a03d7b8f601c2787fd615ab7f26fe1388da758b65e",
+  "source_sha256": "ee2a4d570afd2475225b4bb106e4d57a69f2facadb901c20959b637b6051156a",
+  "fps": 30,
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 66.23333333333333,
+      "origem_fim": 83.93333333333334,
+      "saida_inicio": 0,
+      "saida_fim": 17.7,
+      "quadros": [
+        1987,
+        2518
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 91.93333333333334,
+      "origem_fim": 125.2,
+      "saida_inicio": 17.7,
+      "saida_fim": 50.96666666666667,
+      "quadros": [
+        2758,
+        3756
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 158.13333333333333,
+      "origem_fim": 166.93333333333334,
+      "saida_inicio": 50.96666666666667,
+      "saida_fim": 59.766666666666666,
+      "quadros": [
+        4744,
+        5008
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 178.03333333333333,
+      "origem_fim": 185.03333333333333,
+      "saida_inicio": 59.766666666666666,
+      "saida_fim": 66.76666666666667,
+      "quadros": [
+        5341,
+        5551
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 258.26666666666665,
+      "origem_fim": 377.96666666666664,
+      "saida_inicio": 66.76666666666667,
+      "saida_fim": 186.46666666666667,
+      "quadros": [
+        7748,
+        11339
+      ]
+    },
+    {
+      "id": 6,
+      "origem_inicio": 510.6,
+      "origem_fim": 522.1666666666666,
+      "saida_inicio": 186.46666666666667,
+      "saida_fim": 198.03333333333333,
+      "quadros": [
+        15318,
+        15665
+      ]
+    }
+  ]
+}

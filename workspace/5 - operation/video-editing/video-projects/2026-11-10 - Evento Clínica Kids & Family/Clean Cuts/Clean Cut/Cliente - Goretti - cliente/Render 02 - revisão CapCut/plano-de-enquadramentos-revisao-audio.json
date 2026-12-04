@@ -1,0 +1,340 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "644158fc8277354cc43f2deb43beebbb951a33dabea42bddf52f0cd2b3f58d63",
+  "relogio": "fonte_original",
+  "camera_referencia": "referencia",
+  "fontes": [
+    {
+      "camera": "referencia",
+      "arquivo": "../../../../Raw/03 - Clientes/Corte - Dra Goretti/Corte - Dra Goretti - cliente.mp4",
+      "sha256": "bbe7d7139c674725ed2db91a2e745c0fc8dc735ff9b28cdcc16b1b25331d9545",
+      "sincronizacao": "relógio da seleção"
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../../Raw/03 - Clientes/Corte - Dra Goretti/Camera 1 - Goretti - cliente.mp4",
+      "sha256": "b2b8e62038877587c91c3248c5ae488aaf234089a2fe76944737a64cdceb69a9",
+      "enquadramento": "frontal",
+      "mapeamento": "tempo_câmera = tempo_referência + (0.0002) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 0.9352. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../../Raw/03 - Clientes/Corte - Dra Goretti/Camera 2 - Goretti - cliente.mp4",
+      "sha256": "374c6e135e9bff46d57b819d80593637cbfde8c85c5250f7f0930b92726eb490",
+      "enquadramento": "lateral",
+      "mapeamento": "tempo_câmera = tempo_referência + (0.0002) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 0.9352. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 1,
+      "texto_literal": "E eu comecei a frequentar a doutora Cristiana por recomendação Trouxe o meu filho com 3 anos e a primeira abordagem foi calorosa, tal como eu disse inicialmente. atenta, cuidadosa, ao qual não deixou nenhumas marcas mais profundas emocionalmente no menino. E",
+      "inicio_srt": "00:00:57.233",
+      "fim_srt": "00:01:21.567",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:03.333",
+          "fim": "00:01:17.200",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "e eu queria encontrar alguém que de facto. criasse memórias saudáveis nos meus filhos, nestas experiências que poderão sim surgir alguns medos. And com os meus filhos, primeiro com o mais velho e depois com as meninas, isto não aconteceu, pelo contrário. Eu achei delicioso when elas me perguntavam e estavam ansiosas para vir à consulta com eles. Eu olhava para elas e pensei, bem, isto é maravilhoso, porque efetivamente não é a minha experiência e acho que criar estas memórias nas crianças da ida ao dentista é fantástico. Fantástico.",
+      "inicio_srt": "00:01:40.867",
+      "fim_srt": "00:02:21.933",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:45.100",
+          "fim": "00:01:52.933",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        },
+        {
+          "inicio": "00:02:08.800",
+          "fim": "00:02:21.933",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "arquivo": "clean-cut-goretti-cliente.mp4",
+    "sha256": "57d2b214348a84c5554b1a9caae0e2f9649bb43f5964a071e927bc7a2ed15524",
+    "instrucao": "Preservar integralmente o áudio do corte ajustado; trocar somente imagem."
+  },
+  "mapa_temporal": {
+    "arquivo": "mapa-temporal.json",
+    "sha256": "08e0bd24d72d9e524c69778ca7233279c034feee40adae5a3a1f8fa19468f891",
+    "instrucao": "Converter tempos originais para a timeline cortada usando ocorrências; as decisões cobrem intervalos contínuos, inclusive pausas entre legendas."
+  },
+  "limitacoes": [
+    "Plano editorial, não executado. Revisar sincronização audiovisual, enquadramento e pontos de troca no vídeo inteiro antes de montar.",
+    "Transcrição automática e limites carecem de revisão auditiva.",
+    "A correlação de áudio não comprova sincronia labial quando os arquivos compartilham a mesma trilha.",
+    "Os tempos sugeridos são pontos de partida; revisar fala, movimentos e sincronia labial antes de editar. Ocorrências curtas mantêm câmera frontal."
+  ],
+  "mapa_de_cameras": {
+    "arquivo": "../../../../Raw/03 - Clientes/Corte - Dra Goretti/mapa-temporal-cameras.json",
+    "sha256": "05214a86816322b5edc8117c6e46bf329d31cd29a483849afac73091a21f8699",
+    "observacao": "Câmeras recortadas alinhadas à referência; arquivo contém tempos no original da entrevista mais longa. Usar mapeamento relativo aos cortes, não aplicar início original duas vezes."
+  },
+  "fonte_srt_transcricao": {
+    "arquivo": "selecao-tempo-original.srt",
+    "sha256": "dbf9dd2e46b04f06ef8d3916fdf1ff8c5432a9a1eabae179150897fba8a9a56f",
+    "observacao": "Texto automático agrupado por ocorrência sem correção; pode ter lacunas, sobreposições ou erros."
+  },
+  "mapa_sha256": "08e0bd24d72d9e524c69778ca7233279c034feee40adae5a3a1f8fa19468f891",
+  "status": "proposta_pendente_escuta_e_aprovacao",
+  "referencia_audio": {
+    "arquivo": "clean-cut-goretti-cliente.mp4",
+    "sha256_arquivo": "57d2b214348a84c5554b1a9caae0e2f9649bb43f5964a071e927bc7a2ed15524",
+    "observacao": "Manter integralmente o áudio deste corte ajustado; não substituir pelas câmeras."
+  },
+  "revisao_acustica": {
+    "metodo": "RMS mono 8 kHz em janelas de 10 ms; candidato de baixo nível abaixo de -38 dBFS durante pelo menos 80 ms, cruzado com transcrição automática por palavra.",
+    "limites": "Não houve escuta; baixo nível não comprova ausência de voz e tempos/transcrição automática podem errar. Pontos internos são candidatos pendentes de revisão auditiva e de continuidade visual.",
+    "analise_audio_completo_s": 84.7,
+    "transcricao": "../../../../Raw/03 - Clientes/Corte - Dra Goretti/words.json",
+    "trechos": [
+      {
+        "inicio_saida_s": 6.1,
+        "fim_saida_s": 19.967,
+        "duracao_s": 13.867,
+        "ocorrencia": 1,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 6.1,
+            "origem_s": 63.333,
+            "rms_medio_dbfs_40ms": -62.4,
+            "pausa_detectada_saida_s": [
+              5.5,
+              6.67
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "comecei",
+              "a",
+              "frequentar",
+              "a",
+              "doutora",
+              "Cristiana",
+              "por",
+              "recomendação"
+            ],
+            "palavras_depois": [
+              "Trouxe",
+              "o",
+              "meu",
+              "filho",
+              "com",
+              "3",
+              "anos",
+              "e"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 19.967,
+            "origem_s": 77.2,
+            "rms_medio_dbfs_40ms": -43.5,
+            "pausa_detectada_saida_s": [
+              19.93,
+              20.01
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "inicialmente.",
+              "atenta,",
+              "cuidadosa,",
+              "ao",
+              "qual",
+              "não",
+              "deixou",
+              "nenhumas"
+            ],
+            "palavras_depois": [
+              "marcas",
+              "mais",
+              "profundas",
+              "emocionalmente",
+              "no",
+              "menino.",
+              "E"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 47.867,
+        "fim_saida_s": 55.7,
+        "duracao_s": 7.833,
+        "ocorrencia": 3,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 47.867,
+            "origem_s": 105.1,
+            "rms_medio_dbfs_40ms": -50.9,
+            "pausa_detectada_saida_s": [
+              47.68,
+              48.07
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "eu",
+              "queria",
+              "encontrar",
+              "alguém",
+              "que",
+              "de",
+              "facto."
+            ],
+            "palavras_depois": [
+              "criasse",
+              "memórias",
+              "saudáveis",
+              "nos",
+              "meus",
+              "filhos,",
+              "nestas",
+              "experiências"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 55.7,
+            "origem_s": 112.933,
+            "rms_medio_dbfs_40ms": -72.7,
+            "pausa_detectada_saida_s": [
+              55.42,
+              55.95
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "meus",
+              "filhos,",
+              "nestas",
+              "experiências",
+              "que",
+              "poderão",
+              "sim",
+              "surgir"
+            ],
+            "palavras_depois": [
+              "alguns",
+              "medos.",
+              "And",
+              "com",
+              "os",
+              "meus",
+              "filhos,",
+              "primeiro"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 71.567,
+        "fim_saida_s": 84.7,
+        "duracao_s": 13.133,
+        "ocorrencia": 3,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 71.567,
+            "origem_s": 128.8,
+            "rms_medio_dbfs_40ms": -69.3,
+            "pausa_detectada_saida_s": [
+              71.19,
+              71.96
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "estavam",
+              "ansiosas",
+              "para",
+              "vir",
+              "à",
+              "consulta",
+              "com",
+              "eles."
+            ],
+            "palavras_depois": [
+              "Eu",
+              "olhava",
+              "para",
+              "elas",
+              "e",
+              "pensei",
+              ",",
+              "bem,"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 84.7,
+            "origem_s": 141.933,
+            "rms_medio_dbfs_40ms": -43.5,
+            "pausa_detectada_saida_s": [
+              83.82,
+              84.7
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "crianças",
+              "da",
+              "ida",
+              "ao",
+              "dentista",
+              "é",
+              "fantástico.",
+              "Fantástico."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [
+              "Fantástico."
+            ],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      }
+    ]
+  },
+  "notas_revisao": [
+    "Novo plano de imagens; não altera seleção ou áudio. Valores orientativos de ritmo, não regras rígidas.",
+    "Planos e ângulos foram herdados das fontes e evidências anteriores; sincronismo labial ainda deve ser conferido em movimento.",
+    "Aprovados previamente: preservar o padrão de João e Médica dentista quando aplicável.",
+    "Densidade revista a pedido: procurar aproximadamente um destaque a cada 30–40 s, com flexibilidade e sem trocar no meio de fala por obrigação de ritmo."
+  ]
+}

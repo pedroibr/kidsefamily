@@ -1,0 +1,7 @@
+[0:v]trim=start_frame=1717:end_frame=2447,setpts=PTS-STARTPTS[v0];
+[0:a]atrim=start_sample=2747200:end_sample=3915200,asetpts=PTS-STARTPTS[a0];
+[0:v]trim=start_frame=2447:end_frame=3026,setpts=PTS-STARTPTS[v1];
+[0:a]atrim=start_sample=3915200:end_sample=4841600,asetpts=PTS-STARTPTS[a1];
+[0:v]trim=start_frame=3026:end_frame=4258,setpts=PTS-STARTPTS[v2];
+[0:a]atrim=start_sample=4841600:end_sample=6812800,asetpts=PTS-STARTPTS[a2];
+[v0][a0][v1][a1][v2][a2]concat=n=3:v=1:a=1[v][a]

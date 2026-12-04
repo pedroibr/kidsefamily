@@ -1,0 +1,31 @@
+{
+  "fonte": "Raw/02 - Colaboradores/arq3 - v5 - Dr Paulo/Clinica_2026-10-24_15 - Colaborador Dr Paulo.mp4",
+  "projeto_capcut": "Colaborador - Dr Paulo - clean cut",
+  "draft_sha256": "f36de5164371c53465fadb1f79aac29e121cc2ad68fe23188d56498b565f9c2a",
+  "source_sha256": "43ddd711207aa9b99175773ada7d236a01b2ece6134e049f4c9b32af531087fe",
+  "fps": 30,
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 11.033333333333333,
+      "origem_fim": 19.666666666666668,
+      "saida_inicio": 0,
+      "saida_fim": 8.633333333333333,
+      "quadros": [
+        331,
+        590
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 53.6,
+      "origem_fim": 79.0,
+      "saida_inicio": 8.633333333333333,
+      "saida_fim": 34.03333333333333,
+      "quadros": [
+        1608,
+        2370
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "c5387e12971da884f8221a87ea86c132bc0fcf28901da2c32f3f14d75d7533a4",
+  "relogio": "fonte_original",
+  "camera_referencia": "referencia",
+  "fontes": [
+    {
+      "camera": "referencia",
+      "arquivo": "../../../../Raw/02 - Colaboradores/Corte - Dra Goretti/Corte - Dra Goretti - colaboradora.mp4",
+      "sha256": "cd85c6fc8718dd958a7820fccf1efc02ad42c15b87d716f8eacf524ef683d4ef",
+      "sincronizacao": "relógio da seleção"
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../../Raw/02 - Colaboradores/Corte - Dra Goretti/Camera 1 - Goretti - colaboradora.mp4",
+      "sha256": "d4836c9aadf703c8a8f1a5275822ea5f7ee845297abcc4240b9baef016a1d22d",
+      "enquadramento": "frontal",
+      "mapeamento": "tempo_câmera = tempo_referência + (-0.0005) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 0.9769. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../../Raw/02 - Colaboradores/Corte - Dra Goretti/Camera 2 - Goretti - colaboradora.mp4",
+      "sha256": "c3063d111019cf2be10cb1217e9f4f289c6d0fa09022316f43966bbe118f0aa3",
+      "enquadramento": "lateral",
+      "mapeamento": "tempo_câmera = tempo_referência + (-0.0005) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 0.9769. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 1,
+      "texto_literal": "Nós quando entramos, efetivamente, sente-se um. acolhimento, sente-se um carinho especial, sente-se uma atenção também especial com quem entra, com quem faz parte da clínica, com a equipa. Portanto, acredito que este acolhimento, esta atenção. Com cada pessoa já é diferencial.",
+      "inicio_srt": "00:00:39.980",
+      "fim_srt": "00:01:08.119",
+      "enquadramentos": [
+        {
+          "inicio": "00:00:44.980",
+          "fim": "00:00:54.980",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "arquivo": "clean-cut-goretti.mp4",
+    "sha256": "9498fc9937dc94709c09e58944f168330f188ba3d9cd608d7a6575c1fcbaedea",
+    "instrucao": "Preservar integralmente o áudio do corte ajustado; trocar somente imagem."
+  },
+  "mapa_temporal": {
+    "arquivo": "mapa-temporal.json",
+    "sha256": "d8e8e7c28b70137ff89c63475d0c10c90cd8aa9026ba69355c34601bed1db331",
+    "instrucao": "Converter tempos originais para a timeline cortada usando ocorrências; as decisões cobrem intervalos contínuos, inclusive pausas entre legendas.",
+    "sha256_antes_da_migracao": "cb75d0f6fb3ef9f364eadcf77e215628643d22384983b37b11dcfbd5fbcbdd58"
+  },
+  "limitacoes": [
+    "Plano editorial, não executado. Revisar sincronização audiovisual, enquadramento e pontos de troca no vídeo inteiro antes de montar.",
+    "Transcrição automática e limites carecem de revisão auditiva.",
+    "A correlação de áudio não comprova sincronia labial quando os arquivos compartilham a mesma trilha.",
+    "Os tempos sugeridos são pontos de partida; revisar fala, movimentos e sincronia labial antes de editar. Ocorrências curtas mantêm câmera frontal."
+  ],
+  "mapa_de_cameras": {
+    "arquivo": "../../../../Raw/02 - Colaboradores/Corte - Dra Goretti/mapa-temporal-cameras.json",
+    "sha256": "199059c2422e13f85d25c7dd816cfe2d7a39be6206aabc6ab9279395b7a227a6",
+    "observacao": "Câmeras recortadas alinhadas à referência; arquivo contém tempos no original da entrevista mais longa. Usar mapeamento relativo aos cortes, não aplicar início original duas vezes."
+  },
+  "fonte_srt_transcricao": {
+    "arquivo": "../clean-cut.srt",
+    "sha256": "c5387e12971da884f8221a87ea86c132bc0fcf28901da2c32f3f14d75d7533a4",
+    "observacao": "Texto automático agrupado por ocorrência sem correção; pode ter lacunas, sobreposições ou erros."
+  }
+}

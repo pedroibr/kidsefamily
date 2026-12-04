@@ -1,0 +1,97 @@
+{
+  "versao_formato": 1,
+  "status": "proposta_pendente_revisao_visual_e_auditiva",
+  "srt": "selecao-ocorrencias-mapa.srt",
+  "srt_sha256": "d7e60683ef1d4c433c8598a3ce40effbe864be75ef2f30f3a2a76fa4d2b9c524",
+  "mapa_temporal": "mapa-temporal.json",
+  "mapa_sha256": "ce31938695d1f103d4ec8409dccf8c86204c1bce314729f2a03bd6af00779374",
+  "relogio": "fonte_original",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../../../Raw/03 - Clientes/arq2 - v4 - Cliente/Clinica_2026-10-24_8 - Cliente.mp4",
+      "sincronizacao": "referência do mapa e dos tempos",
+      "duracao_segundos": 363.967
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../../Raw/03 - Clientes/arq2 - v4 - Cliente/1_CAMERA 1.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:07.900, 00:03:25.600, 00:04:00.467; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 363.966667
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../../Raw/03 - Clientes/arq2 - v4 - Cliente/2_CAMERA 2.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:07.900, 00:03:25.600, 00:04:00.467; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 363.966667
+    },
+    {
+      "camera": "camera-3",
+      "arquivo": "../../../../Raw/03 - Clientes/arq2 - v4 - Cliente/3_CAMERA 3.mp4",
+      "sincronizacao": "PCM mono 8 kHz de 1 s idêntico ao combinado nos três pontos 00:00:07.900, 00:03:25.600, 00:04:00.467; offset de áudio amostrado 0 s. Não comprova lip sync completo.",
+      "mapeamento": "tempo desta câmera = tempo do combinado + 0 s, hipótese suportada por amostras",
+      "duracao_segundos": 363.966667
+    }
+  ],
+  "audio": "Preservar faixa do MP4 do Render 02 correspondente; sem alteração de conteúdo ou duração.",
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "Não era só uma questão da projeção dos dentinhos para frente. Era algo muito mais amplo que ia ser tratado. And a melhora foi muito grande.",
+      "inicio_srt": "00:02:46.667",
+      "fim_srt": "00:02:56.133",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:46.667",
+          "fim": "00:02:56.133",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Enfatizar a amplitude do tratamento."
+        }
+      ]
+    },
+    {
+      "numero_srt": 4,
+      "texto_literal": "não chupava mais o dedinho, perdeu o hábito com o uso do aparelho também. Noite",
+      "inicio_srt": "00:03:24.600",
+      "fim_srt": "00:03:29.767",
+      "enquadramentos": [
+        {
+          "inicio": "00:03:24.600",
+          "fim": "00:03:29.767",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Acompanhar a mudança de hábitos relatada."
+        }
+      ]
+    },
+    {
+      "numero_srt": 7,
+      "texto_literal": "falo um grupo de amigos: olha, ela é excelente. Dico mesmo, porque o que é bom é para ser indicado,",
+      "inicio_srt": "00:03:55.167",
+      "fim_srt": "00:04:02.467",
+      "enquadramentos": [
+        {
+          "inicio": "00:03:55.167",
+          "fim": "00:04:02.467",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Valorizar a recomendação final."
+        }
+      ]
+    }
+  ],
+  "notas": [
+    "SRT derivado das ocorrências exatas do mapa Render 02; texto automático concatenado apenas para referência, pode conter erros e cruzar bordas. Os tempos originais são inclusivos no início e exclusivos no fim.",
+    "Manter integralmente o áudio do MP4 do Render 02; trocar apenas imagens, sem encurtar as ocorrências.",
+    "Câmera 1 frontal e câmera 2 lateral, avaliadas em três quadros; as escolhas e a sincronia labial devem ser verificadas nos pontos de troca por reprodução. Fonte 720p: 110% pode reduzir nitidez.",
+    "O PCM compartilhado apoia o mapeamento amostrado, mas não confirma toda a sincronia audiovisual ou a ausência de deriva."
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "versao_formato": 1,
+  "status": "teste_02_trocas_somente_nas_juncoes",
+  "srt": "selecao-marcacoes-capcut.srt",
+  "srt_sha256": "20842e64205f329027819db0048de8b0ee03ebd677f9cc8029d00412c9e558d5",
+  "relogio": "fonte_original_video",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "sincronizacao": "referência temporal de imagem"
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../../Raw/01 - Cris/Corte - Cris/Camera 1 - Cris.mp4",
+      "offset_segundos": 0,
+      "sincronizacao": "Correlação de áudio por trechos de 4 s a 4 kHz; pontos 115, 440, 880 e 1309 s; melhor alinhamento observado dentro de 0,00025 s. Pontos amostrais; conferir quadro/lábios antes de renderizar. Ver mapa-temporal-cameras.json. Correlação normalizada mínima 0.9997 nesses pontos."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../../Raw/01 - Cris/Corte - Cris/Camera 2 - Cris.mp4",
+      "offset_segundos": 0,
+      "sincronizacao": "Correlação de áudio por trechos de 4 s a 4 kHz; pontos 115, 440, 880 e 1309 s; melhor alinhamento observado dentro de 0,00025 s. Pontos amostrais; conferir quadro/lábios antes de renderizar. Ver mapa-temporal-cameras.json. Correlação normalizada mínima 0.9997 nesses pontos."
+    }
+  ],
+  "audio": {
+    "arquivo": "clean-cut-cris.mp4",
+    "modo": "copiar fluxo do corte revisado; não mudar volume ou sincronia",
+    "nota": "Usar áudio já incluído no corte revisado."
+  },
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 2,
+      "texto_literal": "E que hoje já estão na universidade, já casadas, e já trazem os seus filhos.",
+      "inicio_srt": "00:02:05.533",
+      "fim_srt": "00:02:12.833",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:05.533",
+          "fim": "00:02:12.833",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "Fiz parte da história daquela família e isso não tem preço.",
+      "inicio_srt": "00:02:16.833",
+      "fim_srt": "00:02:21.567",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:16.833",
+          "fim": "00:02:21.567",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 8,
+      "texto_literal": "Podemos crescer em tudo, menos no carinho com o que recebemos cada pessoa. na forma humana de atender cada um dos meus pequeninos, cada",
+      "inicio_srt": "00:04:06.967",
+      "fim_srt": "00:04:19.567",
+      "enquadramentos": [
+        {
+          "inicio": "00:04:06.967",
+          "fim": "00:04:19.567",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 10,
+      "texto_literal": "Eu queria que a pessoa entrasse bem e, às vezes, até perdesse o medo por aqui e que saíssem a sorrir, sem medo, feliz por essa conquista.",
+      "inicio_srt": "00:05:47.233",
+      "fim_srt": "00:06:00.033",
+      "enquadramentos": [
+        {
+          "inicio": "00:05:47.233",
+          "fim": "00:06:00.033",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 14,
+      "texto_literal": "Lembro -me muito de que as crianças chegavam com muito medo e que algumas consultárias Minutos depois, já entrava a correr felizes e muitas vezes sozinha. Foi aí que eu percebi que estava no caminho certo.",
+      "inicio_srt": "00:07:08.467",
+      "fim_srt": "00:07:21.267",
+      "enquadramentos": [
+        {
+          "inicio": "00:07:08.467",
+          "fim": "00:07:21.267",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 15,
+      "texto_literal": "Tratar uma criança é, antes de tudo, ganhar a confiança da sua família.",
+      "inicio_srt": "00:07:21.267",
+      "fim_srt": "00:07:26.867",
+      "enquadramentos": [
+        {
+          "inicio": "00:07:21.267",
+          "fim": "00:07:26.867",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 20,
+      "texto_literal": "Não fazia sentido cuidar de uma criança durante anos e depois deixá -la à porta quando crescesse. E isso nunca aconteceu. A decisão de crescer nasceu daí - da escuta da",
+      "inicio_srt": "00:10:35.033",
+      "fim_srt": "00:10:49.867",
+      "enquadramentos": [
+        {
+          "inicio": "00:10:35.033",
+          "fim": "00:10:49.867",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 23,
+      "texto_literal": "O investimento também foi um desafio bem grande. Houve years in which I perguntei se queria continuar.",
+      "inicio_srt": "00:11:51.167",
+      "fim_srt": "00:12:01.733",
+      "enquadramentos": [
+        {
+          "inicio": "00:11:51.167",
+          "fim": "00:12:01.733",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 24,
+      "texto_literal": "Dormia, pensava, chorava, repensava, porque era mesmo muito, muito cansativo e muito desafiador.",
+      "inicio_srt": "00:12:02.033",
+      "fim_srt": "00:12:09.833",
+      "enquadramentos": [
+        {
+          "inicio": "00:12:02.033",
+          "fim": "00:12:09.833",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 28,
+      "texto_literal": "E hoje estamos aqui todos. Sozinha eu não tinha chegado aqui. Com eles cheguei.",
+      "inicio_srt": "00:12:51.767",
+      "fim_srt": "00:12:59.500",
+      "enquadramentos": [
+        {
+          "inicio": "00:12:51.767",
+          "fim": "00:12:59.500",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 33,
+      "texto_literal": "A mesma atenção agora para toda a família. Quem nos conhece em criança pode continuar conosco e os Paz também. Do primeiro dentinho ao sorriso de adulto, no mesmo sítio.",
+      "inicio_srt": "00:16:16.967",
+      "fim_srt": "00:16:32.100",
+      "enquadramentos": [
+        {
+          "inicio": "00:16:16.967",
+          "fim": "00:16:32.100",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    },
+    {
+      "numero_srt": 37,
+      "texto_literal": "Obrigado por crescerem conosco.",
+      "inicio_srt": "00:20:34.733",
+      "fim_srt": "00:20:37.667",
+      "enquadramentos": [
+        {
+          "inicio": "00:20:34.733",
+          "fim": "00:20:37.667",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+        }
+      ]
+    }
+  ],
+  "observacoes": [
+    "Nenhuma imagem ou áudio foi renderizado. Verificar sequência visual e legibilidade das falas nas bordas; os pontos internos são propostas, com câmera padrão cobrindo o restante.",
+    "Trechos selecionados e intervalos vêm do mapa da versão ajustada; não interpretar as barras ocultas como seleção.",
+    "SRT foi agrupado por trechos de seleção com texto automático, sujeito a erros; mapear tempos para saída usando mapa-temporal.json."
+  ],
+  "mapa_sha256": "477b4ebaa2385cb23c60bb9ad3df7777191992431fd8672da9be73fb1e87e77e",
+  "notas": [
+    "Revisão solicitada pelo usuário: trocas de câmera somente nas junções das ocorrências do corte ajustado; sem trocas internas.",
+    "Preservar áudio integral do corte ajustado, sem recodificação.",
+    "Conferir sincronismo visual e ritmo em movimento."
+  ]
+}

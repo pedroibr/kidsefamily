@@ -1,0 +1,87 @@
+{
+  "fonte": "Raw/03 - Clientes/arq3 - v6 - Marta/Clinica_2026-10-24_16 - Cliente Marta.mp4",
+  "projeto_capcut": "/Users/pedroivoborgesraimundo/Movies/CapCut/User Data/Projects/com.lveditor.draft/Cliente - Marta - clean cut/draft_info.json",
+  "draft_sha256": "8e976f79680188c970ec9808831e1e86c0777a4b1c76044e631b392f51218364",
+  "fps": 30,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "observacao": "Faixas de texto do CapCut interpretadas como seleção; transcrição automática pode conter erros e palavras nas bordas podem estar cortadas.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 30.566666666666666,
+      "origem_fim": 48.766666666666666,
+      "saida_inicio": 0,
+      "saida_fim": 18.2,
+      "quadros": [
+        917,
+        1463
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 50.53333333333333,
+      "origem_fim": 52.8,
+      "saida_inicio": 18.2,
+      "saida_fim": 20.46666666666667,
+      "quadros": [
+        1516,
+        1584
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 56.36666666666667,
+      "origem_fim": 59.166666666666664,
+      "saida_inicio": 20.466666666666665,
+      "saida_fim": 23.26666666666666,
+      "quadros": [
+        1691,
+        1775
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 59.833333333333336,
+      "origem_fim": 61.13333333333333,
+      "saida_inicio": 23.266666666666666,
+      "saida_fim": 24.56666666666667,
+      "quadros": [
+        1795,
+        1834
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 61.766666666666666,
+      "origem_fim": 73.56666666666666,
+      "saida_inicio": 24.566666666666666,
+      "saida_fim": 36.36666666666666,
+      "quadros": [
+        1853,
+        2207
+      ]
+    },
+    {
+      "id": 6,
+      "origem_inicio": 77.63333333333334,
+      "origem_fim": 102.4,
+      "saida_inicio": 36.36666666666667,
+      "saida_fim": 61.13333333333334,
+      "quadros": [
+        2329,
+        3072
+      ]
+    },
+    {
+      "id": 7,
+      "origem_inicio": 111.06666666666666,
+      "origem_fim": 128.8,
+      "saida_inicio": 61.13333333333333,
+      "saida_fim": 78.86666666666667,
+      "quadros": [
+        3332,
+        3864
+      ]
+    }
+  ]
+}

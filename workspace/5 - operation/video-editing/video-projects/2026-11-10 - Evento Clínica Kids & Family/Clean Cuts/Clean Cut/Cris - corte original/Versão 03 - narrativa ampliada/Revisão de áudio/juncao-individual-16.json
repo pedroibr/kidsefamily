@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7ScAvmiyntO7QbtSaJncbBLjggg",
+  "object": "chat.completion",
+  "created": 1794422146,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N15_N16\", \"palavras_antes\": \"Por isso, a regra sempre foi a mesma:\", \"palavras_depois\": \"Podemos crescer em tudo, menos no CAI\", \"diagnostico\": \"ok\", \"motivo\": \"A transição entre as frases é clara e coerente, sem cortes fonéticos abruptos ou falta de continuidade gramatical.\", \"confianca\": \"alta\", \"acao_sugerida\": \"Nenhuma ação necessária\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 103,
+    "total_tokens": 438,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 103
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

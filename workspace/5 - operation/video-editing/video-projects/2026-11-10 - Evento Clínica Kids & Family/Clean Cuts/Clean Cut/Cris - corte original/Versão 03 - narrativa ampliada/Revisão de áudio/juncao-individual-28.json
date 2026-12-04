@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7SkZdg8oSPWoMBYl3ZpGUzREc4i",
+  "object": "chat.completion",
+  "created": 1794422154,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N27_N28\", \"palavras_antes\": \"sorriso de adulto, a um no mesmo sítio.\", \"palavras_depois\": \"fui me especializando, degrau a degrau, até\", \"diagnostico\": \"ok\", \"motivo\": \"a transição entre as frases é natural e sem cortes fonéticos ou gramaticais\", \"confianca\": \"alta\", \"acao_sugerida\": \"nenhuma\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 99,
+    "total_tokens": 434,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 99
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

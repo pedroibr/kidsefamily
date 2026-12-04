@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7Sl7OXgf6AgOZ2ISgRICL0eyFdH",
+  "object": "chat.completion",
+  "created": 1794422155,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N29_N30\", \"palavras_antes\": \"de forma integrada. Casa é a\", \"palavras_depois\": \"minha casa porque é aqui que passo\", \"diagnostico\": \"ok\", \"motivo\": \"a transição entre as frases soa natural, sem cortes fonéticos ou gramaticais\", \"confianca\": \"alta\", \"acao_sugerida\": \"nenhuma\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 89,
+    "total_tokens": 424,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 89
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

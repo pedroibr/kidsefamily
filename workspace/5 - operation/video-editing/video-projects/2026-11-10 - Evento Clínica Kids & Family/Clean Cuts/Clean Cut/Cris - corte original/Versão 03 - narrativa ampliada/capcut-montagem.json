@@ -1,0 +1,1060 @@
+{
+  "name": "Cris - montagem experimental v03",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "tracks": [
+    {
+      "type": "video",
+      "name": "Narrativa - cortes editáveis",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 0.0,
+          "sourceStart": 277.6666666666667,
+          "duration": 14.6
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 14.6,
+          "sourceStart": 347.23333333333335,
+          "duration": 12.8
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 27.4,
+          "sourceStart": 360.03333333333336,
+          "duration": 19.733333333333334
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 47.13333333333333,
+          "sourceStart": 379.76666666666665,
+          "duration": 4.966666666666667
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 52.1,
+          "sourceStart": 399.03333333333336,
+          "duration": 28.633333333333333
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 80.73333333333333,
+          "sourceStart": 441.26666666666665,
+          "duration": 5.6
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 86.33333333333333,
+          "sourceStart": 113.33333333333333,
+          "duration": 9.033333333333333
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 95.36666666666666,
+          "sourceStart": 125.53333333333333,
+          "duration": 7.3
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 102.66666666666667,
+          "sourceStart": 136.83333333333334,
+          "duration": 5.133333333333334
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 107.8,
+          "sourceStart": 148.93333333333334,
+          "duration": 8.233333333333333
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 116.03333333333333,
+          "sourceStart": 564.6666666666666,
+          "duration": 12.566666666666666
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 128.6,
+          "sourceStart": 601.9333333333333,
+          "duration": 9.533333333333333
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 138.13333333333333,
+          "sourceStart": 635.0333333333333,
+          "duration": 17.7
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 155.83333333333334,
+          "sourceStart": 216.0,
+          "duration": 19.8
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 175.63333333333333,
+          "sourceStart": 235.8,
+          "duration": 11.166666666666666
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 186.8,
+          "sourceStart": 246.96666666666667,
+          "duration": 13.766666666666667
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 200.56666666666666,
+          "sourceStart": 692.1666666666666,
+          "duration": 7.266666666666667
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 207.83333333333334,
+          "sourceStart": 711.1666666666666,
+          "duration": 2.8
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 210.63333333333333,
+          "sourceStart": 722.0333333333333,
+          "duration": 7.8
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 218.43333333333334,
+          "sourceStart": 730.2333333333333,
+          "duration": 16.833333333333332
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 235.26666666666668,
+          "sourceStart": 771.7666666666667,
+          "duration": 7.733333333333333
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 243.0,
+          "sourceStart": 1128.1666666666667,
+          "duration": 12.666666666666666
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 255.66666666666666,
+          "sourceStart": 506.73333333333335,
+          "duration": 18.8
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 274.46666666666664,
+          "sourceStart": 170.83333333333334,
+          "duration": 18.266666666666666
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 292.73333333333335,
+          "sourceStart": 955.6666666666666,
+          "duration": 16.9
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 309.6333333333333,
+          "sourceStart": 875.2,
+          "duration": 33.4
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 343.03333333333336,
+          "sourceStart": 976.9666666666667,
+          "duration": 15.866666666666667
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 358.9,
+          "sourceStart": 1057.6333333333334,
+          "duration": 12.866666666666667
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 371.76666666666665,
+          "sourceStart": 1148.7666666666667,
+          "duration": 18.033333333333335
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 389.8,
+          "sourceStart": 1094.7666666666667,
+          "duration": 19.0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 408.8,
+          "sourceStart": 1183.4666666666667,
+          "duration": 14.566666666666666
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 423.3666666666667,
+          "sourceStart": 1234.7333333333333,
+          "duration": 3.1333333333333333
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Transcrição para revisão",
+      "items": [
+        {
+          "text": "Quando comecei em Portugal há 26 anos, eu queria uma coisa",
+          "start": 0.0,
+          "duration": 4.333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "simples. Queria que a ida ao dentista deixasse de ser com",
+          "start": 4.333333333333333,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "medo para que as crianças e os adultos tivessem um clima",
+          "start": 9.133333333333333,
+          "duration": 4.433333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "bom.",
+          "start": 13.8,
+          "duration": 0.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Eu queria que a pessoa entrasse bem e, às vezes,",
+          "start": 14.6,
+          "duration": 4.7,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "até perdesse o medo por aqui",
+          "start": 19.3,
+          "duration": 1.8333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "e que saíssem a sorrir, sem medo, feliz por essa",
+          "start": 22.033333333333335,
+          "duration": 4.3,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "conquista.",
+          "start": 26.333333333333332,
+          "duration": 1.0666666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "O meu primeiro espaço foi dentro de um outro espaço, um espaço muito",
+          "start": 27.4,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "pequenininho. Foi aí que tudo começou. Dois anos e meio",
+          "start": 32.36666666666667,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "ou três depois, passei para a clínica anterior. Comecei com",
+          "start": 37.166666666666664,
+          "duration": 4.766666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "uma sala, depois com outra, e ao final estávamos com três",
+          "start": 41.93333333333333,
+          "duration": 4.5,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "salas.",
+          "start": 46.43333333333333,
+          "duration": 0.7,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Aí tentamos colocar lá o nosso amigo dinossauro, mas ele não cabia.",
+          "start": 47.13333333333333,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Agora aqui, temos a sala de odontopediatria",
+          "start": 52.1,
+          "duration": 3.9,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "completa, com tudo o que a criança precisa, com muita parte",
+          "start": 56.0,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "lúdica envolvida. Desde o primeiro espaço, Tudo foi",
+          "start": 60.8,
+          "duration": 4.4,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "pensado ao detalhe para que o bem -estar e o acolhimento das crianças",
+          "start": 65.2,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "e das suas famílias fossem exemplar. Lá era pequeno, mas",
+          "start": 70.16666666666667,
+          "duration": 4.866666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "sempre muito muito acolhedor. Eu tinha muitas ideias que não cabiam naquele",
+          "start": 75.03333333333333,
+          "duration": 4.833333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "espaço.",
+          "start": 79.86666666666666,
+          "duration": 0.8666666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Tratar uma criança é, antes de tudo, ganhar a confiança da sua",
+          "start": 80.73333333333333,
+          "duration": 4.466666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "família.",
+          "start": 85.2,
+          "duration": 1.1333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Ver crescer as crianças que eu acompanho é um privilégio. É mesmo",
+          "start": 86.33333333333333,
+          "duration": 4.4,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "muito bom. Há crianças que eu conheci mesmo antes do nascimento",
+          "start": 91.03333333333333,
+          "duration": 4.333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "E que hoje já estão na universidade, já casadas, e",
+          "start": 95.36666666666666,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "já trazem os seus filhos.",
+          "start": 100.33333333333333,
+          "duration": 2.3333333333333335,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Fiz parte da história daquela família e isso não tem",
+          "start": 102.66666666666667,
+          "duration": 4.166666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "preço.",
+          "start": 106.83333333333333,
+          "duration": 0.9666666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Muitas vezes eu. Começava a atender a criança, o",
+          "start": 107.8,
+          "duration": 4.633333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "pai me perguntava se também podia atendê -los.",
+          "start": 112.43333333333334,
+          "duration": 3.6,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Várias vezes, muitos pacientes diziam, doutora, precisava de",
+          "start": 116.03333333333333,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "mais um espaço, podia ter aqui mais aquilo, mais aquela outra",
+          "start": 120.83333333333333,
+          "duration": 4.666666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "coisa, e aí fomos crescendo aos pouquinhos.",
+          "start": 125.5,
+          "duration": 3.1,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "E eu pensei de criar outras valências e de ter outros",
+          "start": 128.6,
+          "duration": 4.733333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "colegas para atender esse público que estava a ficar mais velho.",
+          "start": 133.33333333333334,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Não fazia sentido cuidar de uma criança durante anos e depois deixá",
+          "start": 138.13333333333333,
+          "duration": 4.933333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "-la à porta quando crescesse. E isso nunca",
+          "start": 143.06666666666666,
+          "duration": 4.333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "aconteceu. A decisão de crescer nasceu daí - da escuta da",
+          "start": 147.4,
+          "duration": 4.066666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "famílias.",
+          "start": 151.83333333333334,
+          "duration": 4.0,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "A minha maior preocupação era não perder a minha essência.",
+          "start": 155.83333333333334,
+          "duration": 4.866666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Esse sempre foi um sítio pensado para que as crianças se sentissem",
+          "start": 160.7,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "em casa e as suas famílias também. Só que antes de uma",
+          "start": 165.66666666666666,
+          "duration": 4.766666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "forma muito pequena. Agora é uma clínica muito",
+          "start": 170.43333333333334,
+          "duration": 4.333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "maior.",
+          "start": 174.76666666666668,
+          "duration": 0.8666666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Sempre tive receio de que, ao crescer, ficássemos com uma",
+          "start": 175.63333333333333,
+          "duration": 4.466666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "clínica igual às outras. Sem diferencial. Por isso, a",
+          "start": 180.1,
+          "duration": 4.566666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "regra sempre foi a mesma.",
+          "start": 184.66666666666666,
+          "duration": 2.1333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Podemos crescer em tudo, menos no carinho com o",
+          "start": 186.8,
+          "duration": 4.9,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "que recebemos cada pessoa. na forma humana de atender cada",
+          "start": 191.7,
+          "duration": 4.933333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "um dos meus pequeninos, cada família.",
+          "start": 196.63333333333333,
+          "duration": 3.933333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Eu não chamo esse momento difícil, chamo ele desafiador. As obras foram",
+          "start": 200.56666666666666,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "muito, mas muito desafiadoras.",
+          "start": 205.36666666666667,
+          "duration": 2.466666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "O investimento também foi um desafio bem grande.",
+          "start": 207.83333333333334,
+          "duration": 2.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Dormia, pensava, chorava, repensava, porque era mesmo",
+          "start": 210.63333333333333,
+          "duration": 4.4,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "muito, muito cansativo e muito desafiador.",
+          "start": 215.26666666666668,
+          "duration": 3.1666666666666665,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "A clínica ia crescer e passar para um espaço maior. A",
+          "start": 218.43333333333334,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "equipe toda tinha que crescer também. Mais salas, mais lugares específicos",
+          "start": 223.23333333333332,
+          "duration": 4.7,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "para as crianças, colegas com experiência em adultos. Equipamentos",
+          "start": 227.93333333333334,
+          "duration": 4.7,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "novos para tratar com mais conforto",
+          "start": 232.63333333333333,
+          "duration": 2.6333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "E hoje estamos aqui todos. Sozinha eu não",
+          "start": 235.26666666666668,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "tinha chegado aqui. Com eles cheguei.",
+          "start": 240.06666666666666,
+          "duration": 2.933333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Dedicação, porque cada pessoa dessa equipa trata as crianças e os",
+          "start": 243.0,
+          "duration": 4.5,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "adultos como se fossem seus. E isso",
+          "start": 247.5,
+          "duration": 3.2666666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "não se ensina, foi isso que me trouxe até aqui.",
+          "start": 251.96666666666667,
+          "duration": 3.7,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Na clínica anterior já tínhamos esse cuidado, mas aqui tivemos um cuidado",
+          "start": 255.66666666666666,
+          "duration": 4.633333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "muito maior com esse. Com essa cultura antimedo. Criamos",
+          "start": 260.3,
+          "duration": 4.5,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "vários espaços para que as pessoas não sentissem medo, muito menos",
+          "start": 265.03333333333336,
+          "duration": 4.566666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "uma criança. e para que todos se sentissem acolhidos como num hotel.",
+          "start": 269.76666666666665,
+          "duration": 4.7,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Na clínica anterior, já atendimos crianças e adultos, mas nesse novo",
+          "start": 274.46666666666664,
+          "duration": 4.7,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "espaço temos um lugar muito mais direcionado. e conseguimos",
+          "start": 279.1666666666667,
+          "duration": 4.6,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "trabalhar de uma forma muito mais integrada com outras",
+          "start": 283.76666666666665,
+          "duration": 4.166666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "especialidades que antes eu não conseguia juntar.",
+          "start": 287.93333333333334,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Essa mesma atenção é agora muito mais integrada. Consigo juntar",
+          "start": 292.73333333333335,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "a minha especialidade com outras, com tranquilidade, no mesmo",
+          "start": 297.7,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "espaço e ter. uma relação melhor com cada",
+          "start": 302.73333333333335,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "família.",
+          "start": 307.8,
+          "duration": 1.8333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Hoje, quando vejo pais e filhos na sala de espera à espera da consulta, a",
+          "start": 309.6333333333333,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "criança entra para mim e o pai ou a mãe entram para um dos meus outros",
+          "start": 314.6,
+          "duration": 3.9,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "colegas. Eu fico mesmo muito feliz e orgulhosa daquilo que",
+          "start": 318.5,
+          "duration": 4.1,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "construímos. Às vezes vem para a medicina dentária, às vezes vem",
+          "start": 322.6,
+          "duration": 4.933333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "para outras especialidades, mas vem os dois. e",
+          "start": 327.53333333333336,
+          "duration": 4.533333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "aproveitam o tempo no mesmo espaço, muitas vezes no mesmo horário.",
+          "start": 332.06666666666666,
+          "duration": 4.733333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Fazem -se duas consultas, de uma forma muito mais dinâmica para",
+          "start": 336.8,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "essa família.",
+          "start": 341.6,
+          "duration": 1.4333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "A mesma atenção agora para toda a família. Quem nos conhece",
+          "start": 343.03333333333336,
+          "duration": 4.733333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "em criança pode continuar conosco e os pais também.",
+          "start": 348.1,
+          "duration": 4.9,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Do primeiro dentinho ao sorriso de adulto, no mesmo",
+          "start": 353.0,
+          "duration": 4.133333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "sítio.",
+          "start": 357.1333333333333,
+          "duration": 1.7666666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Fui me especializando degrau a degrau até chegar",
+          "start": 358.9,
+          "duration": 4.866666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "a esta vertente que é o método Respira e Cresce e que ainda",
+          "start": 363.76666666666665,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "tem muito para ser desenvolvido.",
+          "start": 368.73333333333335,
+          "duration": 3.033333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Crescimento, porque não começamos do zero. Estamos a dar",
+          "start": 371.76666666666665,
+          "duration": 4.566666666666666,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "continuidade a uma história de uma forma muito maior.",
+          "start": 376.3333333333333,
+          "duration": 4.633333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "com muito mais especialidades e agora num espaço todo pensado e organizado",
+          "start": 381.4,
+          "duration": 4.733333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "para receber as pessoas de forma integrada.",
+          "start": 386.1333333333333,
+          "duration": 3.6666666666666665,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Casa. É a minha casa porque é aqui que passo a maior parte",
+          "start": 389.8,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "dos meus dias.",
+          "start": 394.76666666666665,
+          "duration": 1.5333333333333334,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "É aqui que eu quero que a minha família se sinta ao entrar, que chegou a",
+          "start": 397.3666666666667,
+          "duration": 4.8,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "um sítio onde é conhecida pelo nome, onde é acolhida,",
+          "start": 402.1666666666667,
+          "duration": 4.466666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "entendida e compreendida.",
+          "start": 406.6333333333333,
+          "duration": 2.1666666666666665,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Gratidão, gratidão total, porque nos confiaram",
+          "start": 408.8,
+          "duration": 4.966666666666667,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "e continuam a confiar os seus filhos há mais de 22",
+          "start": 413.9,
+          "duration": 4.333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "anos. E a confiança é a coisa mais bonita que alguém pode",
+          "start": 418.23333333333335,
+          "duration": 4.5,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "dar.",
+          "start": 422.73333333333335,
+          "duration": 0.6333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        },
+        {
+          "text": "Obrigado por crescerem conosco.",
+          "start": 423.3666666666667,
+          "duration": 3.1333333333333333,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.75
+        }
+      ]
+    }
+  ]
+}

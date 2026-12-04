@@ -1,0 +1,211 @@
+{
+  "job": "Cliente - Goretti - cliente",
+  "render": "cliente---goretti---cliente-multicamera-01.mp4",
+  "created_local_time": "2026-11-16T09:34:28-0300",
+  "plan_file": "plano-de-enquadramentos.json",
+  "plan_sha256": "38d918807461ebaf6607a39d0eb2e7b6e2b81c60a214cd8b93085ce8e34df466",
+  "selection_srt": "selecao-ocorrencias-consolidada.srt",
+  "selection_srt_sha256": "644158fc8277354cc43f2deb43beebbb951a33dabea42bddf52f0cd2b3f58d63",
+  "temporal_map": "mapa-temporal.json",
+  "temporal_map_sha256": "08e0bd24d72d9e524c69778ca7233279c034feee40adae5a3a1f8fa19468f891",
+  "source_video": "clean-cut-goretti-cliente.mp4",
+  "source_video_sha256": "57d2b214348a84c5554b1a9caae0e2f9649bb43f5964a071e927bc7a2ed15524",
+  "fps": 30,
+  "output_width": 1280,
+  "output_height": 720,
+  "total_frames": 2541,
+  "default_camera": "camera-1",
+  "used_cameras": [
+    "camera-1",
+    "camera-2"
+  ],
+  "camera_sources": {
+    "camera-1": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/03 - Clientes/Corte - Dra Goretti/Camera 1 - Goretti - cliente.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "duration": 220.6,
+      "frames": 6618,
+      "sha256": "b2b8e62038877587c91c3248c5ae488aaf234089a2fe76944737a64cdceb69a9",
+      "offset_seconds": 0.0002,
+      "offset_frames": 0
+    },
+    "camera-2": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/03 - Clientes/Corte - Dra Goretti/Camera 2 - Goretti - cliente.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "duration": 220.6,
+      "frames": 6618,
+      "sha256": "374c6e135e9bff46d57b819d80593637cbfde8c85c5250f7f0930b92726eb490",
+      "offset_seconds": 0.0002,
+      "offset_frames": 0
+    }
+  },
+  "camera_source_excluded": [],
+  "camera_offset_interpretation": "mapeamento de câmera arredondado ao quadro mais próximo; offsets < 1/2 quadro não alteram índice de quadro",
+  "mapa_continuo_sem_gaps": true,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 150,
+      "frames": 150,
+      "source_frame_start": 1717,
+      "camera_frame_start": 1717,
+      "camera_frame_end": 1867,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 150,
+      "out_end": 450,
+      "frames": 300,
+      "source_frame_start": 1867,
+      "camera_frame_start": 1867,
+      "camera_frame_end": 2167,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+    },
+    {
+      "out_start": 450,
+      "out_end": 730,
+      "frames": 280,
+      "source_frame_start": 2167,
+      "camera_frame_start": 2167,
+      "camera_frame_end": 2447,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 730,
+      "out_end": 875,
+      "frames": 145,
+      "source_frame_start": 2447,
+      "camera_frame_start": 2447,
+      "camera_frame_end": 2592,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 875,
+      "out_end": 1135,
+      "frames": 260,
+      "source_frame_start": 2592,
+      "camera_frame_start": 2592,
+      "camera_frame_end": 2852,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+    },
+    {
+      "out_start": 1135,
+      "out_end": 1309,
+      "frames": 174,
+      "source_frame_start": 2852,
+      "camera_frame_start": 2852,
+      "camera_frame_end": 3026,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1309,
+      "out_end": 1459,
+      "frames": 150,
+      "source_frame_start": 3026,
+      "camera_frame_start": 3026,
+      "camera_frame_end": 3176,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1459,
+      "out_end": 1759,
+      "frames": 300,
+      "source_frame_start": 3176,
+      "camera_frame_start": 3176,
+      "camera_frame_end": 3476,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+    },
+    {
+      "out_start": 1759,
+      "out_end": 2541,
+      "frames": 782,
+      "source_frame_start": 3476,
+      "camera_frame_start": 3476,
+      "camera_frame_end": 4258,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    }
+  ],
+  "evidencias": {
+    "camera-1": {
+      "file": "evidencias/camera-1.jpg",
+      "output_frame": 75,
+      "time_seconds": 2.5,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 0,
+        "end_frame_exclusive": 150
+      }
+    },
+    "camera-2": {
+      "file": "evidencias/camera-2.jpg",
+      "output_frame": 300,
+      "time_seconds": 10.0,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 150,
+        "end_frame_exclusive": 450
+      }
+    }
+  },
+  "validacao": {
+    "input_video_frames": 2541,
+    "output_video_frames": 2541,
+    "input_video_duration": 84.7,
+    "output_video_duration": 84.7,
+    "input_audio_codec": "aac",
+    "output_audio_codec": "aac",
+    "input_audio_packets": 3972,
+    "output_audio_packets": 3972,
+    "input_audio_duration": 84.7,
+    "output_audio_duration": 84.7,
+    "output_video_fps": "30/1",
+    "output_dimensions": [
+      1280,
+      720
+    ],
+    "input_aac_adts_sha256": "3988c96a65b5fe962d756d315aee792694de706dd5a56f77649d5eaa9ed2e6ba",
+    "output_aac_adts_sha256": "3988c96a65b5fe962d756d315aee792694de706dd5a56f77649d5eaa9ed2e6ba",
+    "aac_adts_sha256_identical": true,
+    "input_aac_adts_bytes": 2065756,
+    "output_aac_adts_bytes": 2065756,
+    "audio_exactly_preserved": true,
+    "frame_count_exact": true,
+    "duration_exact_to_frame": true,
+    "one_image_per_used_camera": true,
+    "all_passed": true
+  },
+  "ffmpeg_video_codec": "libx264 CRF 18, preset fast",
+  "audio": "AAC copiado do clean cut; sem recodificação; validado por SHA-256 do fluxo ADTS extraído",
+  "plan_sha256_antes_da_migracao": "0707cb12414187f232efd37d97ac3ca2733bdeb9752f4b945e1178fe4483d121"
+}

@@ -1,0 +1,105 @@
+{
+  "origem_planos": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Cliente - Joao/Render 02 - revisão CapCut/Multicâmera - revisão áudio/mapa-execucao.json",
+  "origem_cortes": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Clean Cut/Cliente - Joao/Render 02 - revisão CapCut/mapa-temporal.json",
+  "fontes": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/03 - Clientes/arq2 - v1 - Joao",
+  "fps": 30,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 377,
+      "frames": 377,
+      "source_frame_start": 291,
+      "camera_frame_start": 291,
+      "camera_frame_end": 668,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 377,
+      "out_end": 518,
+      "frames": 141,
+      "source_frame_start": 1860,
+      "camera_frame_start": 1860,
+      "camera_frame_end": 2001,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "Destaque proposto; bordas em junção ou pausa detectada e contexto aproximado da transcrição; pendente de escuta."
+    },
+    {
+      "out_start": 518,
+      "out_end": 721,
+      "frames": 203,
+      "source_frame_start": 4625,
+      "camera_frame_start": 4625,
+      "camera_frame_end": 4828,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 721,
+      "out_end": 919,
+      "frames": 198,
+      "source_frame_start": 4828,
+      "camera_frame_start": 4828,
+      "camera_frame_end": 5026,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "Destaque proposto; bordas em junção ou pausa detectada e contexto aproximado da transcrição; pendente de escuta."
+    }
+  ],
+  "ocorrencias_audio": [
+    {
+      "id": 1,
+      "origem_inicio": 9.7,
+      "origem_fim": 22.266666666666666,
+      "saida_inicio": 0,
+      "saida_fim": 12.566666666666666,
+      "quadros": [
+        291,
+        668
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 62.0,
+      "origem_fim": 66.7,
+      "saida_inicio": 12.566666666666666,
+      "saida_fim": 17.266666666666666,
+      "quadros": [
+        1860,
+        2001
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 154.16666666666666,
+      "origem_fim": 167.53333333333333,
+      "saida_inicio": 17.266666666666666,
+      "saida_fim": 30.633333333333333,
+      "quadros": [
+        4625,
+        5026
+      ]
+    }
+  ],
+  "arquivo_resultado": "Joao - clean cut multicamera - 1080p - originais.mp4",
+  "sha256_resultado": "315d703af77a7b33786bebcbd33cbdcfbca9e13e06e0e03e71baa082f5f9425d",
+  "caminho_anterior_downloads": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente - Joao/Joao - clean cut multicamera - original.mp4",
+  "caminho_armazenamento_2026-11-28": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente - Joao/Joao - clean cut multicamera - original.mp4",
+  "caminho_anterior_pasta_projeto": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Cliente - Joao/Render 02 - revisão CapCut/Multicâmera 1080p - originais/Joao - clean cut multicamera - 1080p - originais.mp4",
+  "arquivo_resultado_no_projeto": "removido a pedido do usuário; cópia de Downloads verificada por SHA-256"
+}

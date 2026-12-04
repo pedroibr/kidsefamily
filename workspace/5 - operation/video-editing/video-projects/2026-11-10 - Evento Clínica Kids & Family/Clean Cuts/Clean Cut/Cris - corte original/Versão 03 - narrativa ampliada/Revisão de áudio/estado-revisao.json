@@ -1,0 +1,16 @@
+{
+  "data": "2026-11-11",
+  "modelo_solicitado": "gpt-audio-1.5",
+  "estado": "analise_realizada_com_limitacoes_de_localizacao",
+  "modelo_ouviu_arquivo": true,
+  "video": "../cris-narrativa-ampliada.mp4",
+  "audio_preparado": "montagem-analise.wav",
+  "duracao_segundos": 426.5,
+  "normalizacao_analise": "-18 LUFS, mono 16kHz",
+  "normalizacao_video": "loudnorm -16 LUFS, pico alvo -1.5 dBTP; vídeo copiado sem recodificar",
+  "origem_loudness_lufs": -32.63,
+  "sha256_video": "a86405d0f775c9f95fc05fb8c62f202ce518bf1ce8bb3636b305bf20c2bfca43",
+  "proximo_passo": "Usuário revisa as faixas no clean cut integral; montagem e cortes dependem de pedido específico.",
+  "escopo": "Montagem experimental v03; não é o clean cut integral de revisão.",
+  "resultado": "Arco considerado coerente na análise integral. Diagnósticos de amostras apresentam referências imprecisas e falsos alertas nas bordas externas; não constituem validação fonética."
+}

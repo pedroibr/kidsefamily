@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7TLxRHwnnQTeXZZqgBYpeP3KNKS",
+  "object": "chat.completion",
+  "created": 1794422191,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N02_N03-contexto\", \"palavras_antes\": \"que saíssem a sorrir sem medo, feliz por essa conquista. O meu primeiro espaço foi dentro de uma\", \"palavras_depois\": \"um outro espaço, um espaço muito pequenininho. Foi aí que tudo começou.\", \"diagnostico\": \"ok\", \"motivo\": \"A transição entre as frases soa natural e completa, sem cortes fonéticos ou incoerência gramatical.\", \"confianca\": \"alta\", \"acao_sugerida\": \"nenhuma ação necessária\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 508,
+    "completion_tokens": 123,
+    "total_tokens": 631,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 200,
+      "text_tokens": 308,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 123
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_ce9e81a808"
+}

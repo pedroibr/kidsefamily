@@ -1,0 +1,211 @@
+{
+  "job": "Cliente - Marta",
+  "render": "cliente---marta-multicamera-01.mp4",
+  "created_local_time": "2026-11-16T09:34:02-0300",
+  "plan_file": "plano-de-enquadramentos.json",
+  "plan_sha256": "1a40e0e2d0881b1696a899c4d32c62e625f251de7b9ac7f6191152d4b3cda468",
+  "selection_srt": "selecao-ocorrencias-mapa.srt",
+  "selection_srt_sha256": "d8774ac618d1be0a3318812e3179cbdb678d30e357ae7c7941ce8c52d031ad0c",
+  "temporal_map": "mapa-temporal.json",
+  "temporal_map_sha256": "2921d57ed0f5cca3e903ca03a1f8d6450e6cf688d91079077d9c4076d3da2ce0",
+  "source_video": "clean-cut-marta.mp4",
+  "source_video_sha256": "ebc19b1507c2f9f4bf59c0225af6592fac8034bd030ad930213fadf4f610fd14",
+  "fps": 30,
+  "output_width": 1280,
+  "output_height": 720,
+  "total_frames": 2366,
+  "default_camera": "camera-1",
+  "used_cameras": [
+    "camera-1",
+    "camera-2"
+  ],
+  "camera_sources": {
+    "camera-1": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/03 - Clientes/arq3 - v6 - Marta/1_CAMERA 1.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "duration": 206.133333,
+      "frames": 6184,
+      "sha256": "714820278cac1b520b1a71bd6966c9dcdbd411eb1a2e523400e219764f0a55df",
+      "offset_seconds": 0.0,
+      "offset_frames": 0
+    },
+    "camera-2": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/03 - Clientes/arq3 - v6 - Marta/2_CAMERA 2.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "duration": 206.133333,
+      "frames": 6184,
+      "sha256": "4ce914b4c31895239f25de0f16cee7c7dd8898c0e703241deb58d9e0739da536",
+      "offset_seconds": 0.0,
+      "offset_frames": 0
+    }
+  },
+  "camera_source_excluded": [],
+  "camera_offset_interpretation": "mapeamento de câmera arredondado ao quadro mais próximo; offsets < 1/2 quadro não alteram índice de quadro",
+  "mapa_continuo_sem_gaps": true,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 546,
+      "frames": 546,
+      "source_frame_start": 917,
+      "camera_frame_start": 917,
+      "camera_frame_end": 1463,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 546,
+      "out_end": 614,
+      "frames": 68,
+      "source_frame_start": 1516,
+      "camera_frame_start": 1516,
+      "camera_frame_end": 1584,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "Introduzir o cuidado destacado."
+    },
+    {
+      "out_start": 614,
+      "out_end": 698,
+      "frames": 84,
+      "source_frame_start": 1691,
+      "camera_frame_start": 1691,
+      "camera_frame_end": 1775,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "Continuar a ideia do cuidado com o paciente."
+    },
+    {
+      "out_start": 698,
+      "out_end": 737,
+      "frames": 39,
+      "source_frame_start": 1795,
+      "camera_frame_start": 1795,
+      "camera_frame_end": 1834,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 4,
+      "reason": "Manter continuidade da ideia."
+    },
+    {
+      "out_start": 737,
+      "out_end": 1091,
+      "frames": 354,
+      "source_frame_start": 1853,
+      "camera_frame_start": 1853,
+      "camera_frame_end": 2207,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 5,
+      "reason": "Destacar a explicação paciente e acessível."
+    },
+    {
+      "out_start": 1091,
+      "out_end": 1509,
+      "frames": 418,
+      "source_frame_start": 2329,
+      "camera_frame_start": 2329,
+      "camera_frame_end": 2747,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 6,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1509,
+      "out_end": 1814,
+      "frames": 305,
+      "source_frame_start": 2747,
+      "camera_frame_start": 2747,
+      "camera_frame_end": 3052,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 6,
+      "reason": "Aproximar a lembrança da gaveta mágica e o carinho da conclusão."
+    },
+    {
+      "out_start": 1814,
+      "out_end": 1834,
+      "frames": 20,
+      "source_frame_start": 3052,
+      "camera_frame_start": 3052,
+      "camera_frame_end": 3072,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 6,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1834,
+      "out_end": 2366,
+      "frames": 532,
+      "source_frame_start": 3332,
+      "camera_frame_start": 3332,
+      "camera_frame_end": 3864,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 7,
+      "reason": "Aproximar a mensagem final de tranquilidade."
+    }
+  ],
+  "evidencias": {
+    "camera-1": {
+      "file": "evidencias/camera-1.jpg",
+      "output_frame": 273,
+      "time_seconds": 9.1,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 0,
+        "end_frame_exclusive": 546
+      }
+    },
+    "camera-2": {
+      "file": "evidencias/camera-2.jpg",
+      "output_frame": 580,
+      "time_seconds": 19.333333333333332,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 546,
+        "end_frame_exclusive": 614
+      }
+    }
+  },
+  "validacao": {
+    "input_video_frames": 2366,
+    "output_video_frames": 2366,
+    "input_video_duration": 78.866667,
+    "output_video_duration": 78.866667,
+    "input_audio_codec": "aac",
+    "output_audio_codec": "aac",
+    "input_audio_packets": 3698,
+    "output_audio_packets": 3698,
+    "input_audio_duration": 78.866667,
+    "output_audio_duration": 78.866667,
+    "output_video_fps": "30/1",
+    "output_dimensions": [
+      1280,
+      720
+    ],
+    "input_aac_adts_sha256": "008b7ddcc5c00550d1faa4f35fe188b8ed37b81ec4391e7c19a5e4f794dee10e",
+    "output_aac_adts_sha256": "008b7ddcc5c00550d1faa4f35fe188b8ed37b81ec4391e7c19a5e4f794dee10e",
+    "aac_adts_sha256_identical": true,
+    "input_aac_adts_bytes": 1921929,
+    "output_aac_adts_bytes": 1921929,
+    "audio_exactly_preserved": true,
+    "frame_count_exact": true,
+    "duration_exact_to_frame": true,
+    "one_image_per_used_camera": true,
+    "all_passed": true
+  },
+  "ffmpeg_video_codec": "libx264 CRF 18, preset fast",
+  "audio": "AAC copiado do clean cut; sem recodificação; validado por SHA-256 do fluxo ADTS extraído",
+  "plan_sha256_antes_da_migracao": "c1ce962f83078fbffb2d8c398517e057f8c5ac6bf19a943e53710b67dc5c331e"
+}

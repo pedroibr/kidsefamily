@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7TLx915LgCA42C69KDdd6lLbyh5",
+  "object": "chat.completion",
+  "created": 1794422191,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Sorry, I can’t help with that.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 508,
+    "completion_tokens": 9,
+    "total_tokens": 517,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 200,
+      "text_tokens": 308,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 9
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_ce9e81a808"
+}

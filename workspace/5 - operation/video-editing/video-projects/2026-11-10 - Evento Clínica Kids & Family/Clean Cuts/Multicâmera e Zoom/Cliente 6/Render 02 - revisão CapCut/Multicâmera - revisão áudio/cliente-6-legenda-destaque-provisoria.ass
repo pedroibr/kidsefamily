@@ -1,0 +1,588 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,44,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,3,1,2,40,40,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.24,Default,,0,0,0,,{\1c&H00FFFF&}Na{\1c&HFFFFFF&} altura a minha
+Dialogue: 0,0:00:00.24,0:00:00.72,Default,,0,0,0,,Na {\1c&H00FFFF&}altura{\1c&HFFFFFF&} a minha
+Dialogue: 0,0:00:00.72,0:00:00.88,Default,,0,0,0,,Na altura a minha
+Dialogue: 0,0:00:00.88,0:00:01.04,Default,,0,0,0,,Na altura {\1c&H00FFFF&}a{\1c&HFFFFFF&} minha
+Dialogue: 0,0:00:01.04,0:00:01.20,Default,,0,0,0,,Na altura a {\1c&H00FFFF&}minha{\1c&HFFFFFF&}
+Dialogue: 0,0:00:01.20,0:00:01.52,Default,,0,0,0,,{\1c&H00FFFF&}filha{\1c&HFFFFFF&} era muito\Npequenina
+Dialogue: 0,0:00:01.52,0:00:01.76,Default,,0,0,0,,filha {\1c&H00FFFF&}era{\1c&HFFFFFF&} muito\Npequenina
+Dialogue: 0,0:00:01.76,0:00:01.92,Default,,0,0,0,,filha era {\1c&H00FFFF&}muito{\1c&HFFFFFF&}\Npequenina
+Dialogue: 0,0:00:01.92,0:00:02.72,Default,,0,0,0,,filha era muito\N{\1c&H00FFFF&}pequenina{\1c&HFFFFFF&}
+Dialogue: 0,0:00:02.72,0:00:03.04,Default,,0,0,0,,{\1c&H00FFFF&}e{\1c&HFFFFFF&} eu já tinha
+Dialogue: 0,0:00:03.04,0:00:03.36,Default,,0,0,0,,e {\1c&H00FFFF&}eu{\1c&HFFFFFF&} já tinha
+Dialogue: 0,0:00:03.36,0:00:03.52,Default,,0,0,0,,e eu {\1c&H00FFFF&}já{\1c&HFFFFFF&} tinha
+Dialogue: 0,0:00:03.52,0:00:03.84,Default,,0,0,0,,e eu já {\1c&H00FFFF&}tinha{\1c&HFFFFFF&}
+Dialogue: 0,0:00:03.84,0:00:04.08,Default,,0,0,0,,{\1c&H00FFFF&}tido{\1c&HFFFFFF&} uma experiência\Ncom
+Dialogue: 0,0:00:04.08,0:00:04.24,Default,,0,0,0,,tido {\1c&H00FFFF&}uma{\1c&HFFFFFF&} experiência\Ncom
+Dialogue: 0,0:00:04.24,0:00:04.96,Default,,0,0,0,,tido uma {\1c&H00FFFF&}experiência{\1c&HFFFFFF&}\Ncom
+Dialogue: 0,0:00:04.96,0:00:05.28,Default,,0,0,0,,tido uma experiência\N{\1c&H00FFFF&}com{\1c&HFFFFFF&}
+Dialogue: 0,0:00:05.28,0:00:06.24,Default,,0,0,0,,{\1c&H00FFFF&}ela.{\1c&HFFFFFF&} num consultório\Ndiferente
+Dialogue: 0,0:00:06.24,0:00:06.48,Default,,0,0,0,,ela. {\1c&H00FFFF&}num{\1c&HFFFFFF&} consultório\Ndiferente
+Dialogue: 0,0:00:06.48,0:00:06.80,Default,,0,0,0,,ela. num consultório\Ndiferente
+Dialogue: 0,0:00:06.80,0:00:07.68,Default,,0,0,0,,ela. num {\1c&H00FFFF&}consultório{\1c&HFFFFFF&}\Ndiferente
+Dialogue: 0,0:00:07.68,0:00:08.32,Default,,0,0,0,,ela. num consultório\N{\1c&H00FFFF&}diferente{\1c&HFFFFFF&}
+Dialogue: 0,0:00:08.64,0:00:08.96,Default,,0,0,0,,{\1c&H00FFFF&}que{\1c&HFFFFFF&} não tinha corrido
+Dialogue: 0,0:00:08.96,0:00:09.28,Default,,0,0,0,,que não tinha corrido
+Dialogue: 0,0:00:09.28,0:00:09.44,Default,,0,0,0,,que {\1c&H00FFFF&}não{\1c&HFFFFFF&} tinha corrido
+Dialogue: 0,0:00:09.44,0:00:09.76,Default,,0,0,0,,que não {\1c&H00FFFF&}tinha{\1c&HFFFFFF&} corrido
+Dialogue: 0,0:00:09.76,0:00:10.16,Default,,0,0,0,,que não tinha {\1c&H00FFFF&}corrido{\1c&HFFFFFF&}
+Dialogue: 0,0:00:10.16,0:00:10.32,Default,,0,0,0,,{\1c&H00FFFF&}muito{\1c&HFFFFFF&} bem, então\Nestava
+Dialogue: 0,0:00:10.32,0:00:10.56,Default,,0,0,0,,muito {\1c&H00FFFF&}bem,{\1c&HFFFFFF&} então\Nestava
+Dialogue: 0,0:00:10.56,0:00:10.80,Default,,0,0,0,,muito bem, {\1c&H00FFFF&}então{\1c&HFFFFFF&}\Nestava
+Dialogue: 0,0:00:10.80,0:00:11.12,Default,,0,0,0,,muito bem, então\N{\1c&H00FFFF&}estava{\1c&HFFFFFF&}
+Dialogue: 0,0:00:11.12,0:00:11.28,Default,,0,0,0,,{\1c&H00FFFF&}à{\1c&HFFFFFF&} procura de um
+Dialogue: 0,0:00:11.28,0:00:11.76,Default,,0,0,0,,à {\1c&H00FFFF&}procura{\1c&HFFFFFF&} de um
+Dialogue: 0,0:00:11.76,0:00:11.92,Default,,0,0,0,,à procura {\1c&H00FFFF&}de{\1c&HFFFFFF&} um
+Dialogue: 0,0:00:11.92,0:00:12.16,Default,,0,0,0,,à procura de {\1c&H00FFFF&}um{\1c&HFFFFFF&}
+Dialogue: 0,0:00:12.16,0:00:12.72,Default,,0,0,0,,{\1c&H00FFFF&}sítio{\1c&HFFFFFF&} diferenciado. E\Nfiz
+Dialogue: 0,0:00:12.72,0:00:13.83,Default,,0,0,0,,sítio {\1c&H00FFFF&}diferenciado.{\1c&HFFFFFF&} E\Nfiz
+Dialogue: 0,0:00:13.83,0:00:14.15,Default,,0,0,0,,sítio diferenciado. {\1c&H00FFFF&}E{\1c&HFFFFFF&}\Nfiz
+Dialogue: 0,0:00:14.15,0:00:14.79,Default,,0,0,0,,sítio diferenciado. E\Nfiz
+Dialogue: 0,0:00:14.79,0:00:15.03,Default,,0,0,0,,sítio diferenciado. E\N{\1c&H00FFFF&}fiz{\1c&HFFFFFF&}
+Dialogue: 0,0:00:15.51,0:00:15.75,Default,,0,0,0,,{\1c&H00FFFF&}uma{\1c&HFFFFFF&} pergunta no\NFacebook
+Dialogue: 0,0:00:15.75,0:00:16.23,Default,,0,0,0,,uma {\1c&H00FFFF&}pergunta{\1c&HFFFFFF&} no\NFacebook
+Dialogue: 0,0:00:16.23,0:00:16.47,Default,,0,0,0,,uma pergunta {\1c&H00FFFF&}no{\1c&HFFFFFF&}\NFacebook
+Dialogue: 0,0:00:16.47,0:00:17.11,Default,,0,0,0,,uma pergunta no\N{\1c&H00FFFF&}Facebook{\1c&HFFFFFF&}
+Dialogue: 0,0:00:17.11,0:00:17.35,Default,,0,0,0,,{\1c&H00FFFF&}e{\1c&HFFFFFF&} responderam -me com
+Dialogue: 0,0:00:17.35,0:00:17.99,Default,,0,0,0,,e {\1c&H00FFFF&}responderam{\1c&HFFFFFF&} -me com
+Dialogue: 0,0:00:17.99,0:00:18.15,Default,,0,0,0,,e responderam {\1c&H00FFFF&}-me{\1c&HFFFFFF&} com
+Dialogue: 0,0:00:18.15,0:00:18.23,Default,,0,0,0,,e responderam -me com
+Dialogue: 0,0:00:18.23,0:00:18.39,Default,,0,0,0,,e responderam -me {\1c&H00FFFF&}com{\1c&HFFFFFF&}
+Dialogue: 0,0:00:18.39,0:00:18.71,Default,,0,0,0,,{\1c&H00FFFF&}várias{\1c&HFFFFFF&} recomendações.\NE foi
+Dialogue: 0,0:00:18.71,0:00:20.30,Default,,0,0,0,,várias {\1c&H00FFFF&}recomendações.{\1c&HFFFFFF&}\NE foi
+Dialogue: 0,0:00:20.30,0:00:20.46,Default,,0,0,0,,várias recomendações.\N{\1c&H00FFFF&}E{\1c&HFFFFFF&} foi
+Dialogue: 0,0:00:20.46,0:00:20.70,Default,,0,0,0,,várias recomendações.\NE {\1c&H00FFFF&}foi{\1c&HFFFFFF&}
+Dialogue: 0,0:00:20.70,0:00:20.94,Default,,0,0,0,,{\1c&H00FFFF&}mesmo{\1c&HFFFFFF&} por instinto que
+Dialogue: 0,0:00:20.94,0:00:21.18,Default,,0,0,0,,mesmo {\1c&H00FFFF&}por{\1c&HFFFFFF&} instinto que
+Dialogue: 0,0:00:21.18,0:00:21.90,Default,,0,0,0,,mesmo por {\1c&H00FFFF&}instinto{\1c&HFFFFFF&} que
+Dialogue: 0,0:00:21.90,0:00:22.22,Default,,0,0,0,,mesmo por instinto {\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:00:22.22,0:00:22.94,Default,,0,0,0,,{\1c&H00FFFF&}acabei{\1c&HFFFFFF&} por escolher a
+Dialogue: 0,0:00:22.94,0:00:23.26,Default,,0,0,0,,acabei {\1c&H00FFFF&}por{\1c&HFFFFFF&} escolher a
+Dialogue: 0,0:00:23.26,0:00:24.06,Default,,0,0,0,,acabei por {\1c&H00FFFF&}escolher{\1c&HFFFFFF&} a
+Dialogue: 0,0:00:24.06,0:00:24.54,Default,,0,0,0,,acabei por escolher a
+Dialogue: 0,0:00:24.54,0:00:24.78,Default,,0,0,0,,acabei por escolher {\1c&H00FFFF&}a{\1c&HFFFFFF&}
+Dialogue: 0,0:00:24.78,0:00:25.26,Default,,0,0,0,,{\1c&H00FFFF&}clínica{\1c&HFFFFFF&} da doutora\NCristiane.
+Dialogue: 0,0:00:25.26,0:00:25.42,Default,,0,0,0,,clínica {\1c&H00FFFF&}da{\1c&HFFFFFF&} doutora\NCristiane.
+Dialogue: 0,0:00:25.42,0:00:25.82,Default,,0,0,0,,clínica da {\1c&H00FFFF&}doutora{\1c&HFFFFFF&}\NCristiane.
+Dialogue: 0,0:00:25.82,0:00:26.70,Default,,0,0,0,,clínica da doutora\N{\1c&H00FFFF&}Cristiane.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:26.70,0:00:27.32,Default,,0,0,0,,{\1c&H00FFFF&}Eu,{\1c&HFFFFFF&} na verdade, não
+Dialogue: 0,0:00:27.32,0:00:27.56,Default,,0,0,0,,Eu, {\1c&H00FFFF&}na{\1c&HFFFFFF&} verdade, não
+Dialogue: 0,0:00:27.56,0:00:28.04,Default,,0,0,0,,Eu, na {\1c&H00FFFF&}verdade,{\1c&HFFFFFF&} não
+Dialogue: 0,0:00:28.04,0:00:28.36,Default,,0,0,0,,Eu, na verdade, {\1c&H00FFFF&}não{\1c&HFFFFFF&}
+Dialogue: 0,0:00:28.36,0:00:29.48,Default,,0,0,0,,{\1c&H00FFFF&}reparei{\1c&HFFFFFF&} em nada de
+Dialogue: 0,0:00:29.48,0:00:29.80,Default,,0,0,0,,reparei {\1c&H00FFFF&}em{\1c&HFFFFFF&} nada de
+Dialogue: 0,0:00:29.80,0:00:30.12,Default,,0,0,0,,reparei em {\1c&H00FFFF&}nada{\1c&HFFFFFF&} de
+Dialogue: 0,0:00:30.12,0:00:30.44,Default,,0,0,0,,reparei em nada de
+Dialogue: 0,0:00:30.44,0:00:30.76,Default,,0,0,0,,reparei em nada {\1c&H00FFFF&}de{\1c&HFFFFFF&}
+Dialogue: 0,0:00:30.76,0:00:31.72,Default,,0,0,0,,{\1c&H00FFFF&}diferente{\1c&HFFFFFF&} ao nível do
+Dialogue: 0,0:00:31.72,0:00:32.04,Default,,0,0,0,,diferente {\1c&H00FFFF&}ao{\1c&HFFFFFF&} nível do
+Dialogue: 0,0:00:32.04,0:00:32.36,Default,,0,0,0,,diferente ao {\1c&H00FFFF&}nível{\1c&HFFFFFF&} do
+Dialogue: 0,0:00:32.36,0:00:32.60,Default,,0,0,0,,diferente ao nível {\1c&H00FFFF&}do{\1c&HFFFFFF&}
+Dialogue: 0,0:00:32.60,0:00:33.48,Default,,0,0,0,,{\1c&H00FFFF&}crescimento,{\1c&HFFFFFF&} do rosto,\Nda
+Dialogue: 0,0:00:33.48,0:00:33.72,Default,,0,0,0,,crescimento, {\1c&H00FFFF&}do{\1c&HFFFFFF&} rosto,\Nda
+Dialogue: 0,0:00:33.72,0:00:34.36,Default,,0,0,0,,crescimento, do {\1c&H00FFFF&}rosto,{\1c&HFFFFFF&}\Nda
+Dialogue: 0,0:00:34.36,0:00:34.60,Default,,0,0,0,,crescimento, do rosto,\N{\1c&H00FFFF&}da{\1c&HFFFFFF&}
+Dialogue: 0,0:00:34.60,0:00:35.72,Default,,0,0,0,,{\1c&H00FFFF&}respiração{\1c&HFFFFFF&} não estava\Nde
+Dialogue: 0,0:00:35.72,0:00:35.92,Default,,0,0,0,,respiração não estava\Nde
+Dialogue: 0,0:00:35.92,0:00:36.24,Default,,0,0,0,,respiração {\1c&H00FFFF&}não{\1c&HFFFFFF&} estava\Nde
+Dialogue: 0,0:00:36.24,0:00:36.48,Default,,0,0,0,,respiração não estava\Nde
+Dialogue: 0,0:00:36.48,0:00:36.80,Default,,0,0,0,,respiração não {\1c&H00FFFF&}estava{\1c&HFFFFFF&}\Nde
+Dialogue: 0,0:00:36.80,0:00:37.04,Default,,0,0,0,,respiração não estava\Nde
+Dialogue: 0,0:00:37.04,0:00:37.36,Default,,0,0,0,,respiração não estava\N{\1c&H00FFFF&}de{\1c&HFFFFFF&}
+Dialogue: 0,0:00:37.36,0:00:37.68,Default,,0,0,0,,{\1c&H00FFFF&}todo{\1c&HFFFFFF&} consciente de que
+Dialogue: 0,0:00:37.68,0:00:38.64,Default,,0,0,0,,todo {\1c&H00FFFF&}consciente{\1c&HFFFFFF&} de que
+Dialogue: 0,0:00:38.64,0:00:38.96,Default,,0,0,0,,todo consciente de que
+Dialogue: 0,0:00:38.96,0:00:39.28,Default,,0,0,0,,todo consciente {\1c&H00FFFF&}de{\1c&HFFFFFF&} que
+Dialogue: 0,0:00:39.28,0:00:39.60,Default,,0,0,0,,todo consciente de {\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:00:40.24,0:00:40.56,Default,,0,0,0,,{\1c&H00FFFF&}era{\1c&HFFFFFF&} algo que eu
+Dialogue: 0,0:00:40.56,0:00:40.80,Default,,0,0,0,,era algo que eu
+Dialogue: 0,0:00:40.80,0:00:41.12,Default,,0,0,0,,era {\1c&H00FFFF&}algo{\1c&HFFFFFF&} que eu
+Dialogue: 0,0:00:41.12,0:00:41.28,Default,,0,0,0,,era algo {\1c&H00FFFF&}que{\1c&HFFFFFF&} eu
+Dialogue: 0,0:00:41.28,0:00:41.52,Default,,0,0,0,,era algo que {\1c&H00FFFF&}eu{\1c&HFFFFFF&}
+Dialogue: 0,0:00:41.52,0:00:41.92,Default,,0,0,0,,{\1c&H00FFFF&}tinha{\1c&HFFFFFF&} que prestar\Natenção.
+Dialogue: 0,0:00:41.92,0:00:42.16,Default,,0,0,0,,tinha {\1c&H00FFFF&}que{\1c&HFFFFFF&} prestar\Natenção.
+Dialogue: 0,0:00:42.16,0:00:42.56,Default,,0,0,0,,tinha que {\1c&H00FFFF&}prestar{\1c&HFFFFFF&}\Natenção.
+Dialogue: 0,0:00:42.56,0:00:43.84,Default,,0,0,0,,tinha que prestar\N{\1c&H00FFFF&}atenção.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:43.84,0:00:44.48,Default,,0,0,0,,{\1c&H00FFFF&}Portanto,{\1c&HFFFFFF&} isso foi\Nalgo
+Dialogue: 0,0:00:44.48,0:00:44.72,Default,,0,0,0,,Portanto, {\1c&H00FFFF&}isso{\1c&HFFFFFF&} foi\Nalgo
+Dialogue: 0,0:00:44.72,0:00:45.04,Default,,0,0,0,,Portanto, isso {\1c&H00FFFF&}foi{\1c&HFFFFFF&}\Nalgo
+Dialogue: 0,0:00:45.04,0:00:45.36,Default,,0,0,0,,Portanto, isso foi\N{\1c&H00FFFF&}algo{\1c&HFFFFFF&}
+Dialogue: 0,0:00:45.36,0:00:45.68,Default,,0,0,0,,{\1c&H00FFFF&}que{\1c&HFFFFFF&} me foi trazido
+Dialogue: 0,0:00:45.68,0:00:46.00,Default,,0,0,0,,que {\1c&H00FFFF&}me{\1c&HFFFFFF&} foi trazido
+Dialogue: 0,0:00:46.00,0:00:46.32,Default,,0,0,0,,que me {\1c&H00FFFF&}foi{\1c&HFFFFFF&} trazido
+Dialogue: 0,0:00:46.32,0:00:47.28,Default,,0,0,0,,que me foi {\1c&H00FFFF&}trazido{\1c&HFFFFFF&}
+Dialogue: 0,0:00:47.28,0:00:47.52,Default,,0,0,0,,{\1c&H00FFFF&}à{\1c&HFFFFFF&} consciência quando\Neu
+Dialogue: 0,0:00:47.52,0:00:48.32,Default,,0,0,0,,à {\1c&H00FFFF&}consciência{\1c&HFFFFFF&} quando\Neu
+Dialogue: 0,0:00:48.32,0:00:48.64,Default,,0,0,0,,à consciência quando\Neu
+Dialogue: 0,0:00:48.64,0:00:48.96,Default,,0,0,0,,à consciência {\1c&H00FFFF&}quando{\1c&HFFFFFF&}\Neu
+Dialogue: 0,0:00:48.96,0:00:49.04,Default,,0,0,0,,à consciência quando\Neu
+Dialogue: 0,0:00:49.04,0:00:49.28,Default,,0,0,0,,à consciência quando\N{\1c&H00FFFF&}eu{\1c&HFFFFFF&}
+Dialogue: 0,0:00:49.28,0:00:49.84,Default,,0,0,0,,{\1c&H00FFFF&}comecei{\1c&HFFFFFF&} a vir aqui
+Dialogue: 0,0:00:49.84,0:00:50.08,Default,,0,0,0,,comecei {\1c&H00FFFF&}a{\1c&HFFFFFF&} vir aqui
+Dialogue: 0,0:00:50.08,0:00:50.24,Default,,0,0,0,,comecei a {\1c&H00FFFF&}vir{\1c&HFFFFFF&} aqui
+Dialogue: 0,0:00:50.24,0:00:50.56,Default,,0,0,0,,comecei a vir {\1c&H00FFFF&}aqui{\1c&HFFFFFF&}
+Dialogue: 0,0:00:50.56,0:00:50.72,Default,,0,0,0,,{\1c&H00FFFF&}à{\1c&HFFFFFF&} clínica com ela.
+Dialogue: 0,0:00:50.72,0:00:51.28,Default,,0,0,0,,à {\1c&H00FFFF&}clínica{\1c&HFFFFFF&} com ela.
+Dialogue: 0,0:00:51.28,0:00:51.52,Default,,0,0,0,,à clínica {\1c&H00FFFF&}com{\1c&HFFFFFF&} ela.
+Dialogue: 0,0:00:51.52,0:00:51.92,Default,,0,0,0,,à clínica com {\1c&H00FFFF&}ela.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:51.93,0:00:52.23,Default,,0,0,0,,{\1c&H00FFFF&}A{\1c&HFFFFFF&} primeira consulta\Naqui
+Dialogue: 0,0:00:52.23,0:00:52.79,Default,,0,0,0,,A {\1c&H00FFFF&}primeira{\1c&HFFFFFF&} consulta\Naqui
+Dialogue: 0,0:00:52.79,0:00:53.43,Default,,0,0,0,,A primeira {\1c&H00FFFF&}consulta{\1c&HFFFFFF&}\Naqui
+Dialogue: 0,0:00:53.43,0:00:53.59,Default,,0,0,0,,A primeira consulta\Naqui
+Dialogue: 0,0:00:53.59,0:00:53.91,Default,,0,0,0,,A primeira consulta\N{\1c&H00FFFF&}aqui{\1c&HFFFFFF&}
+Dialogue: 0,0:00:53.91,0:00:54.15,Default,,0,0,0,,{\1c&H00FFFF&}na{\1c&HFFFFFF&} clínica foi já
+Dialogue: 0,0:00:54.15,0:00:55.03,Default,,0,0,0,,na {\1c&H00FFFF&}clínica{\1c&HFFFFFF&} foi já
+Dialogue: 0,0:00:55.03,0:00:55.27,Default,,0,0,0,,na clínica foi já
+Dialogue: 0,0:00:55.27,0:00:55.59,Default,,0,0,0,,na clínica {\1c&H00FFFF&}foi{\1c&HFFFFFF&} já
+Dialogue: 0,0:00:55.59,0:00:56.23,Default,,0,0,0,,na clínica foi já
+Dialogue: 0,0:00:56.23,0:00:56.47,Default,,0,0,0,,na clínica foi {\1c&H00FFFF&}já{\1c&HFFFFFF&}
+Dialogue: 0,0:00:56.63,0:00:56.87,Default,,0,0,0,,{\1c&H00FFFF&}de{\1c&HFFFFFF&} si muito diferente.
+Dialogue: 0,0:00:56.87,0:00:57.11,Default,,0,0,0,,de {\1c&H00FFFF&}si{\1c&HFFFFFF&} muito diferente.
+Dialogue: 0,0:00:57.11,0:00:57.43,Default,,0,0,0,,de si {\1c&H00FFFF&}muito{\1c&HFFFFFF&} diferente.
+Dialogue: 0,0:00:57.43,0:00:58.57,Default,,0,0,0,,de si muito {\1c&H00FFFF&}diferente.{\1c&HFFFFFF&}
+Dialogue: 0,0:00:58.57,0:00:59.05,Default,,0,0,0,,{\1c&H00FFFF&}daquilo{\1c&HFFFFFF&} que eu estava
+Dialogue: 0,0:00:59.05,0:00:59.21,Default,,0,0,0,,daquilo {\1c&H00FFFF&}que{\1c&HFFFFFF&} eu estava
+Dialogue: 0,0:00:59.21,0:00:59.37,Default,,0,0,0,,daquilo que {\1c&H00FFFF&}eu{\1c&HFFFFFF&} estava
+Dialogue: 0,0:00:59.37,0:00:59.61,Default,,0,0,0,,daquilo que eu {\1c&H00FFFF&}estava{\1c&HFFFFFF&}
+Dialogue: 0,0:00:59.61,0:00:59.85,Default,,0,0,0,,{\1c&H00FFFF&}à{\1c&HFFFFFF&} espera. Apesar de
+Dialogue: 0,0:00:59.85,0:01:00.33,Default,,0,0,0,,à {\1c&H00FFFF&}espera.{\1c&HFFFFFF&} Apesar de
+Dialogue: 0,0:01:00.33,0:01:00.73,Default,,0,0,0,,à espera. {\1c&H00FFFF&}Apesar{\1c&HFFFFFF&} de
+Dialogue: 0,0:01:00.73,0:01:00.89,Default,,0,0,0,,à espera. Apesar {\1c&H00FFFF&}de{\1c&HFFFFFF&}
+Dialogue: 0,0:01:00.89,0:01:01.05,Default,,0,0,0,,{\1c&H00FFFF&}eu{\1c&HFFFFFF&} querer um sítio
+Dialogue: 0,0:01:01.05,0:01:01.45,Default,,0,0,0,,eu {\1c&H00FFFF&}querer{\1c&HFFFFFF&} um sítio
+Dialogue: 0,0:01:01.45,0:01:01.69,Default,,0,0,0,,eu querer {\1c&H00FFFF&}um{\1c&HFFFFFF&} sítio
+Dialogue: 0,0:01:01.69,0:01:02.41,Default,,0,0,0,,eu querer um {\1c&H00FFFF&}sítio{\1c&HFFFFFF&}
+Dialogue: 0,0:01:02.41,0:01:02.65,Default,,0,0,0,,{\1c&H00FFFF&}e{\1c&HFFFFFF&} de procurar um
+Dialogue: 0,0:01:02.65,0:01:02.89,Default,,0,0,0,,e {\1c&H00FFFF&}de{\1c&HFFFFFF&} procurar um
+Dialogue: 0,0:01:02.89,0:01:03.77,Default,,0,0,0,,e de {\1c&H00FFFF&}procurar{\1c&HFFFFFF&} um
+Dialogue: 0,0:01:03.77,0:01:04.09,Default,,0,0,0,,e de procurar um
+Dialogue: 0,0:01:04.09,0:01:04.41,Default,,0,0,0,,e de procurar {\1c&H00FFFF&}um{\1c&HFFFFFF&}
+Dialogue: 0,0:01:04.57,0:01:05.61,Default,,0,0,0,,{\1c&H00FFFF&}dentista,{\1c&HFFFFFF&} que era o
+Dialogue: 0,0:01:05.61,0:01:05.77,Default,,0,0,0,,dentista, {\1c&H00FFFF&}que{\1c&HFFFFFF&} era o
+Dialogue: 0,0:01:05.77,0:01:05.93,Default,,0,0,0,,dentista, que {\1c&H00FFFF&}era{\1c&HFFFFFF&} o
+Dialogue: 0,0:01:05.93,0:01:06.01,Default,,0,0,0,,dentista, que era {\1c&H00FFFF&}o{\1c&HFFFFFF&}
+Dialogue: 0,0:01:06.01,0:01:06.17,Default,,0,0,0,,{\1c&H00FFFF&}que{\1c&HFFFFFF&} eu procurava, um
+Dialogue: 0,0:01:06.17,0:01:06.25,Default,,0,0,0,,que {\1c&H00FFFF&}eu{\1c&HFFFFFF&} procurava, um
+Dialogue: 0,0:01:06.25,0:01:06.73,Default,,0,0,0,,que eu {\1c&H00FFFF&}procurava,{\1c&HFFFFFF&} um
+Dialogue: 0,0:01:06.73,0:01:06.81,Default,,0,0,0,,que eu procurava, {\1c&H00FFFF&}um{\1c&HFFFFFF&}
+Dialogue: 0,0:01:06.81,0:01:07.37,Default,,0,0,0,,{\1c&H00FFFF&}dentista{\1c&HFFFFFF&} para a minha
+Dialogue: 0,0:01:07.37,0:01:07.45,Default,,0,0,0,,dentista {\1c&H00FFFF&}para{\1c&HFFFFFF&} a minha
+Dialogue: 0,0:01:07.45,0:01:07.61,Default,,0,0,0,,dentista para {\1c&H00FFFF&}a{\1c&HFFFFFF&} minha
+Dialogue: 0,0:01:07.61,0:01:07.93,Default,,0,0,0,,dentista para a {\1c&H00FFFF&}minha{\1c&HFFFFFF&}
+Dialogue: 0,0:01:07.93,0:01:08.49,Default,,0,0,0,,{\1c&H00FFFF&}filha.{\1c&HFFFFFF&} que a soubesse
+Dialogue: 0,0:01:08.49,0:01:08.57,Default,,0,0,0,,filha. {\1c&H00FFFF&}que{\1c&HFFFFFF&} a soubesse
+Dialogue: 0,0:01:08.57,0:01:08.65,Default,,0,0,0,,filha. que a soubesse
+Dialogue: 0,0:01:08.65,0:01:08.73,Default,,0,0,0,,filha. que {\1c&H00FFFF&}a{\1c&HFFFFFF&} soubesse
+Dialogue: 0,0:01:08.73,0:01:08.89,Default,,0,0,0,,filha. que a soubesse
+Dialogue: 0,0:01:08.89,0:01:09.45,Default,,0,0,0,,filha. que a {\1c&H00FFFF&}soubesse{\1c&HFFFFFF&}
+Dialogue: 0,0:01:09.45,0:01:10.17,Default,,0,0,0,,{\1c&H00FFFF&}acolher,{\1c&HFFFFFF&} que soubesse\Nlidar
+Dialogue: 0,0:01:10.17,0:01:10.33,Default,,0,0,0,,acolher, {\1c&H00FFFF&}que{\1c&HFFFFFF&} soubesse\Nlidar
+Dialogue: 0,0:01:10.33,0:01:10.41,Default,,0,0,0,,acolher, que soubesse\Nlidar
+Dialogue: 0,0:01:10.41,0:01:11.29,Default,,0,0,0,,acolher, que {\1c&H00FFFF&}soubesse{\1c&HFFFFFF&}\Nlidar
+Dialogue: 0,0:01:11.29,0:01:11.85,Default,,0,0,0,,acolher, que soubesse\Nlidar
+Dialogue: 0,0:01:11.85,0:01:12.41,Default,,0,0,0,,acolher, que soubesse\N{\1c&H00FFFF&}lidar{\1c&HFFFFFF&}
+Dialogue: 0,0:01:12.41,0:01:12.65,Default,,0,0,0,,{\1c&H00FFFF&}com{\1c&HFFFFFF&} ela com carinho,
+Dialogue: 0,0:01:12.65,0:01:12.97,Default,,0,0,0,,com {\1c&H00FFFF&}ela{\1c&HFFFFFF&} com carinho,
+Dialogue: 0,0:01:12.97,0:01:13.21,Default,,0,0,0,,com ela {\1c&H00FFFF&}com{\1c&HFFFFFF&} carinho,
+Dialogue: 0,0:01:13.21,0:01:14.01,Default,,0,0,0,,com ela com {\1c&H00FFFF&}carinho,{\1c&HFFFFFF&}
+Dialogue: 0,0:01:14.01,0:01:14.25,Default,,0,0,0,,{\1c&H00FFFF&}com{\1c&HFFFFFF&} paciência. Eu não
+Dialogue: 0,0:01:14.25,0:01:15.69,Default,,0,0,0,,com {\1c&H00FFFF&}paciência.{\1c&HFFFFFF&} Eu não
+Dialogue: 0,0:01:15.69,0:01:15.70,Default,,0,0,0,,com paciência. Eu não
+Dialogue: 0,0:01:15.70,0:01:15.93,Default,,0,0,0,,com paciência. {\1c&H00FFFF&}Eu{\1c&HFFFFFF&} não
+Dialogue: 0,0:01:15.93,0:01:16.25,Default,,0,0,0,,com paciência. Eu {\1c&H00FFFF&}não{\1c&HFFFFFF&}
+Dialogue: 0,0:01:16.25,0:01:16.57,Default,,0,0,0,,{\1c&H00FFFF&}estava{\1c&HFFFFFF&} de todo à
+Dialogue: 0,0:01:16.57,0:01:16.89,Default,,0,0,0,,estava {\1c&H00FFFF&}de{\1c&HFFFFFF&} todo à
+Dialogue: 0,0:01:16.89,0:01:17.21,Default,,0,0,0,,estava de {\1c&H00FFFF&}todo{\1c&HFFFFFF&} à
+Dialogue: 0,0:01:17.21,0:01:17.53,Default,,0,0,0,,estava de todo {\1c&H00FFFF&}à{\1c&HFFFFFF&}
+Dialogue: 0,0:01:17.53,0:01:18.09,Default,,0,0,0,,{\1c&H00FFFF&}espera{\1c&HFFFFFF&} do tipo
+Dialogue: 0,0:01:18.09,0:01:18.41,Default,,0,0,0,,espera {\1c&H00FFFF&}do{\1c&HFFFFFF&} tipo
+Dialogue: 0,0:01:18.41,0:01:18.73,Default,,0,0,0,,espera do {\1c&H00FFFF&}tipo{\1c&HFFFFFF&}
+Dialogue: 0,0:01:19.61,0:01:19.93,Default,,0,0,0,,{\1c&H00FFFF&}de{\1c&HFFFFFF&} tratamento que\Nencontrei.
+Dialogue: 0,0:01:19.93,0:01:20.57,Default,,0,0,0,,de {\1c&H00FFFF&}tratamento{\1c&HFFFFFF&} que\Nencontrei.
+Dialogue: 0,0:01:20.57,0:01:20.81,Default,,0,0,0,,de tratamento {\1c&H00FFFF&}que{\1c&HFFFFFF&}\Nencontrei.
+Dialogue: 0,0:01:20.81,0:01:21.63,Default,,0,0,0,,de tratamento que\N{\1c&H00FFFF&}encontrei.{\1c&HFFFFFF&}
+Dialogue: 0,0:01:21.63,0:01:21.95,Default,,0,0,0,,{\1c&H00FFFF&}E{\1c&HFFFFFF&} logo na primeira
+Dialogue: 0,0:01:21.95,0:01:22.27,Default,,0,0,0,,E {\1c&H00FFFF&}logo{\1c&HFFFFFF&} na primeira
+Dialogue: 0,0:01:22.27,0:01:22.43,Default,,0,0,0,,E logo {\1c&H00FFFF&}na{\1c&HFFFFFF&} primeira
+Dialogue: 0,0:01:22.43,0:01:22.67,Default,,0,0,0,,E logo na {\1c&H00FFFF&}primeira{\1c&HFFFFFF&}
+Dialogue: 0,0:01:22.67,0:01:23.07,Default,,0,0,0,,{\1c&H00FFFF&}consulta{\1c&HFFFFFF&} eu percebi\Nque
+Dialogue: 0,0:01:23.07,0:01:23.15,Default,,0,0,0,,consulta eu percebi\Nque
+Dialogue: 0,0:01:23.15,0:01:23.23,Default,,0,0,0,,consulta {\1c&H00FFFF&}eu{\1c&HFFFFFF&} percebi\Nque
+Dialogue: 0,0:01:23.23,0:01:23.55,Default,,0,0,0,,consulta eu {\1c&H00FFFF&}percebi{\1c&HFFFFFF&}\Nque
+Dialogue: 0,0:01:23.55,0:01:23.71,Default,,0,0,0,,consulta eu percebi\N{\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:01:23.71,0:01:24.03,Default,,0,0,0,,{\1c&H00FFFF&}realmente{\1c&HFFFFFF&} este era um
+Dialogue: 0,0:01:24.03,0:01:24.35,Default,,0,0,0,,realmente {\1c&H00FFFF&}este{\1c&HFFFFFF&} era um
+Dialogue: 0,0:01:24.35,0:01:24.51,Default,,0,0,0,,realmente este {\1c&H00FFFF&}era{\1c&HFFFFFF&} um
+Dialogue: 0,0:01:24.51,0:01:24.67,Default,,0,0,0,,realmente este era {\1c&H00FFFF&}um{\1c&HFFFFFF&}
+Dialogue: 0,0:01:24.67,0:01:25.07,Default,,0,0,0,,{\1c&H00FFFF&}sítio{\1c&HFFFFFF&} muito diferente\Nde
+Dialogue: 0,0:01:25.07,0:01:25.31,Default,,0,0,0,,sítio {\1c&H00FFFF&}muito{\1c&HFFFFFF&} diferente\Nde
+Dialogue: 0,0:01:25.31,0:01:25.87,Default,,0,0,0,,sítio muito {\1c&H00FFFF&}diferente{\1c&HFFFFFF&}\Nde
+Dialogue: 0,0:01:25.87,0:01:26.11,Default,,0,0,0,,sítio muito diferente\N{\1c&H00FFFF&}de{\1c&HFFFFFF&}
+Dialogue: 0,0:01:26.11,0:01:26.43,Default,,0,0,0,,{\1c&H00FFFF&}todos{\1c&HFFFFFF&} os outros. O
+Dialogue: 0,0:01:26.43,0:01:26.67,Default,,0,0,0,,todos {\1c&H00FFFF&}os{\1c&HFFFFFF&} outros. O
+Dialogue: 0,0:01:26.67,0:01:27.63,Default,,0,0,0,,todos os {\1c&H00FFFF&}outros.{\1c&HFFFFFF&} O
+Dialogue: 0,0:01:27.63,0:01:27.87,Default,,0,0,0,,todos os outros. {\1c&H00FFFF&}O{\1c&HFFFFFF&}
+Dialogue: 0,0:01:27.87,0:01:28.11,Default,,0,0,0,,{\1c&H00FFFF&}que{\1c&HFFFFFF&} me chamou mais
+Dialogue: 0,0:01:28.11,0:01:28.35,Default,,0,0,0,,que {\1c&H00FFFF&}me{\1c&HFFFFFF&} chamou mais
+Dialogue: 0,0:01:28.35,0:01:28.99,Default,,0,0,0,,que me {\1c&H00FFFF&}chamou{\1c&HFFFFFF&} mais
+Dialogue: 0,0:01:28.99,0:01:29.23,Default,,0,0,0,,que me chamou {\1c&H00FFFF&}mais{\1c&HFFFFFF&}
+Dialogue: 0,0:01:29.23,0:01:29.39,Default,,0,0,0,,{\1c&H00FFFF&}a{\1c&HFFFFFF&} atenção na altura
+Dialogue: 0,0:01:29.39,0:01:30.03,Default,,0,0,0,,a {\1c&H00FFFF&}atenção{\1c&HFFFFFF&} na altura
+Dialogue: 0,0:01:30.03,0:01:30.35,Default,,0,0,0,,a atenção {\1c&H00FFFF&}na{\1c&HFFFFFF&} altura
+Dialogue: 0,0:01:30.35,0:01:30.99,Default,,0,0,0,,a atenção na {\1c&H00FFFF&}altura{\1c&HFFFFFF&}
+Dialogue: 0,0:01:30.99,0:01:31.31,Default,,0,0,0,,{\1c&H00FFFF&}foi{\1c&HFFFFFF&} realmente
+Dialogue: 0,0:01:31.31,0:01:31.55,Default,,0,0,0,,foi realmente
+Dialogue: 0,0:01:31.55,0:01:31.87,Default,,0,0,0,,foi {\1c&H00FFFF&}realmente{\1c&HFFFFFF&}
+Dialogue: 0,0:01:33.07,0:01:33.39,Default,,0,0,0,,{\1c&H00FFFF&}o{\1c&HFFFFFF&} carinho e o
+Dialogue: 0,0:01:33.39,0:01:34.35,Default,,0,0,0,,o {\1c&H00FFFF&}carinho{\1c&HFFFFFF&} e o
+Dialogue: 0,0:01:34.35,0:01:34.59,Default,,0,0,0,,o carinho {\1c&H00FFFF&}e{\1c&HFFFFFF&} o
+Dialogue: 0,0:01:34.59,0:01:34.83,Default,,0,0,0,,o carinho e {\1c&H00FFFF&}o{\1c&HFFFFFF&}
+Dialogue: 0,0:01:34.83,0:01:35.63,Default,,0,0,0,,{\1c&H00FFFF&}cuidado{\1c&HFFFFFF&} para com a
+Dialogue: 0,0:01:35.63,0:01:35.87,Default,,0,0,0,,cuidado {\1c&H00FFFF&}para{\1c&HFFFFFF&} com a
+Dialogue: 0,0:01:35.87,0:01:36.11,Default,,0,0,0,,cuidado para {\1c&H00FFFF&}com{\1c&HFFFFFF&} a
+Dialogue: 0,0:01:36.11,0:01:36.19,Default,,0,0,0,,cuidado para com {\1c&H00FFFF&}a{\1c&HFFFFFF&}
+Dialogue: 0,0:01:36.19,0:01:36.43,Default,,0,0,0,,{\1c&H00FFFF&}minha{\1c&HFFFFFF&} filha, a forma
+Dialogue: 0,0:01:36.43,0:01:36.83,Default,,0,0,0,,minha {\1c&H00FFFF&}filha,{\1c&HFFFFFF&} a forma
+Dialogue: 0,0:01:36.83,0:01:37.07,Default,,0,0,0,,minha filha, {\1c&H00FFFF&}a{\1c&HFFFFFF&} forma
+Dialogue: 0,0:01:37.07,0:01:37.39,Default,,0,0,0,,minha filha, a {\1c&H00FFFF&}forma{\1c&HFFFFFF&}
+Dialogue: 0,0:01:37.39,0:01:37.71,Default,,0,0,0,,{\1c&H00FFFF&}como{\1c&HFFFFFF&} tudo lhe era
+Dialogue: 0,0:01:37.71,0:01:38.03,Default,,0,0,0,,como {\1c&H00FFFF&}tudo{\1c&HFFFFFF&} lhe era
+Dialogue: 0,0:01:38.03,0:01:38.19,Default,,0,0,0,,como tudo {\1c&H00FFFF&}lhe{\1c&HFFFFFF&} era
+Dialogue: 0,0:01:38.19,0:01:38.35,Default,,0,0,0,,como tudo lhe era
+Dialogue: 0,0:01:38.35,0:01:38.67,Default,,0,0,0,,como tudo lhe {\1c&H00FFFF&}era{\1c&HFFFFFF&}
+Dialogue: 0,0:01:38.67,0:01:39.87,Default,,0,0,0,,{\1c&H00FFFF&}explicado,{\1c&HFFFFFF&} a forma\Ncomo
+Dialogue: 0,0:01:39.87,0:01:40.19,Default,,0,0,0,,explicado, {\1c&H00FFFF&}a{\1c&HFFFFFF&} forma\Ncomo
+Dialogue: 0,0:01:40.19,0:01:40.51,Default,,0,0,0,,explicado, a {\1c&H00FFFF&}forma{\1c&HFFFFFF&}\Ncomo
+Dialogue: 0,0:01:40.51,0:01:40.75,Default,,0,0,0,,explicado, a forma\N{\1c&H00FFFF&}como{\1c&HFFFFFF&}
+Dialogue: 0,0:01:40.75,0:01:40.99,Default,,0,0,0,,{\1c&H00FFFF&}o{\1c&HFFFFFF&} tempo dela era
+Dialogue: 0,0:01:40.99,0:01:41.23,Default,,0,0,0,,o {\1c&H00FFFF&}tempo{\1c&HFFFFFF&} dela era
+Dialogue: 0,0:01:41.23,0:01:41.63,Default,,0,0,0,,o tempo {\1c&H00FFFF&}dela{\1c&HFFFFFF&} era
+Dialogue: 0,0:01:41.63,0:01:41.87,Default,,0,0,0,,o tempo dela {\1c&H00FFFF&}era{\1c&HFFFFFF&}
+Dialogue: 0,0:01:41.87,0:01:43.55,Default,,0,0,0,,{\1c&H00FFFF&}respeitado.{\1c&HFFFFFF&} A vinda da
+Dialogue: 0,0:01:43.55,0:01:43.57,Default,,0,0,0,,respeitado. A vinda da
+Dialogue: 0,0:01:43.57,0:01:43.86,Default,,0,0,0,,respeitado. {\1c&H00FFFF&}A{\1c&HFFFFFF&} vinda da
+Dialogue: 0,0:01:43.86,0:01:44.18,Default,,0,0,0,,respeitado. A {\1c&H00FFFF&}vinda{\1c&HFFFFFF&} da
+Dialogue: 0,0:01:44.18,0:01:44.42,Default,,0,0,0,,respeitado. A vinda {\1c&H00FFFF&}da{\1c&HFFFFFF&}
+Dialogue: 0,0:01:44.42,0:01:44.74,Default,,0,0,0,,{\1c&H00FFFF&}íris{\1c&HFFFFFF&} aqui à clínica
+Dialogue: 0,0:01:44.74,0:01:44.90,Default,,0,0,0,,íris aqui à clínica
+Dialogue: 0,0:01:44.90,0:01:45.14,Default,,0,0,0,,íris {\1c&H00FFFF&}aqui{\1c&HFFFFFF&} à clínica
+Dialogue: 0,0:01:45.14,0:01:45.30,Default,,0,0,0,,íris aqui {\1c&H00FFFF&}à{\1c&HFFFFFF&} clínica
+Dialogue: 0,0:01:45.30,0:01:45.78,Default,,0,0,0,,íris aqui à {\1c&H00FFFF&}clínica{\1c&HFFFFFF&}
+Dialogue: 0,0:01:45.78,0:01:46.10,Default,,0,0,0,,{\1c&H00FFFF&}é{\1c&HFFFFFF&} muito normal,\Ntranquila,
+Dialogue: 0,0:01:46.10,0:01:46.42,Default,,0,0,0,,é {\1c&H00FFFF&}muito{\1c&HFFFFFF&} normal,\Ntranquila,
+Dialogue: 0,0:01:46.42,0:01:46.98,Default,,0,0,0,,é muito normal,\Ntranquila,
+Dialogue: 0,0:01:46.98,0:01:47.78,Default,,0,0,0,,é muito {\1c&H00FFFF&}normal,{\1c&HFFFFFF&}\Ntranquila,
+Dialogue: 0,0:01:47.78,0:01:48.90,Default,,0,0,0,,é muito normal,\N{\1c&H00FFFF&}tranquila,{\1c&HFFFFFF&}
+Dialogue: 0,0:01:48.90,0:01:49.14,Default,,0,0,0,,{\1c&H00FFFF&}sem{\1c&HFFFFFF&} qualquer tipo de
+Dialogue: 0,0:01:49.14,0:01:49.54,Default,,0,0,0,,sem {\1c&H00FFFF&}qualquer{\1c&HFFFFFF&} tipo de
+Dialogue: 0,0:01:49.54,0:01:49.78,Default,,0,0,0,,sem qualquer {\1c&H00FFFF&}tipo{\1c&HFFFFFF&} de
+Dialogue: 0,0:01:49.78,0:01:50.02,Default,,0,0,0,,sem qualquer tipo {\1c&H00FFFF&}de{\1c&HFFFFFF&}
+Dialogue: 0,0:01:50.02,0:01:50.98,Default,,0,0,0,,{\1c&H00FFFF&}receios,{\1c&HFFFFFF&} ao contrário\Nde
+Dialogue: 0,0:01:50.98,0:01:51.14,Default,,0,0,0,,receios, {\1c&H00FFFF&}ao{\1c&HFFFFFF&} contrário\Nde
+Dialogue: 0,0:01:51.14,0:01:51.62,Default,,0,0,0,,receios, ao {\1c&H00FFFF&}contrário{\1c&HFFFFFF&}\Nde
+Dialogue: 0,0:01:51.62,0:01:51.78,Default,,0,0,0,,receios, ao contrário\N{\1c&H00FFFF&}de{\1c&HFFFFFF&}
+Dialogue: 0,0:01:51.78,0:01:52.10,Default,,0,0,0,,{\1c&H00FFFF&}mim,{\1c&HFFFFFF&} que cresci. a
+Dialogue: 0,0:01:52.10,0:01:52.26,Default,,0,0,0,,mim, {\1c&H00FFFF&}que{\1c&HFFFFFF&} cresci. a
+Dialogue: 0,0:01:52.26,0:01:53.38,Default,,0,0,0,,mim, que {\1c&H00FFFF&}cresci.{\1c&HFFFFFF&} a
+Dialogue: 0,0:01:53.38,0:01:53.42,Default,,0,0,0,,mim, que cresci. a
+Dialogue: 0,0:01:53.42,0:01:53.74,Default,,0,0,0,,mim, que cresci. {\1c&H00FFFF&}a{\1c&HFFFFFF&}
+Dialogue: 0,0:01:53.74,0:01:54.06,Default,,0,0,0,,{\1c&H00FFFF&}ter{\1c&HFFFFFF&} um bocadinho de
+Dialogue: 0,0:01:54.06,0:01:54.30,Default,,0,0,0,,ter {\1c&H00FFFF&}um{\1c&HFFFFFF&} bocadinho de
+Dialogue: 0,0:01:54.30,0:01:54.78,Default,,0,0,0,,ter um {\1c&H00FFFF&}bocadinho{\1c&HFFFFFF&} de
+Dialogue: 0,0:01:54.78,0:01:54.94,Default,,0,0,0,,ter um bocadinho {\1c&H00FFFF&}de{\1c&HFFFFFF&}
+Dialogue: 0,0:01:54.94,0:01:55.26,Default,,0,0,0,,{\1c&H00FFFF&}medo{\1c&HFFFFFF&} de vir ao
+Dialogue: 0,0:01:55.26,0:01:55.50,Default,,0,0,0,,medo {\1c&H00FFFF&}de{\1c&HFFFFFF&} vir ao
+Dialogue: 0,0:01:55.50,0:01:55.74,Default,,0,0,0,,medo de {\1c&H00FFFF&}vir{\1c&HFFFFFF&} ao
+Dialogue: 0,0:01:55.74,0:01:55.98,Default,,0,0,0,,medo de vir {\1c&H00FFFF&}ao{\1c&HFFFFFF&}
+Dialogue: 0,0:01:55.98,0:01:56.86,Default,,0,0,0,,{\1c&H00FFFF&}dentista,{\1c&HFFFFFF&} a íris não
+Dialogue: 0,0:01:56.86,0:01:57.10,Default,,0,0,0,,dentista, {\1c&H00FFFF&}a{\1c&HFFFFFF&} íris não
+Dialogue: 0,0:01:57.10,0:01:57.42,Default,,0,0,0,,dentista, a {\1c&H00FFFF&}íris{\1c&HFFFFFF&} não
+Dialogue: 0,0:01:57.42,0:01:57.74,Default,,0,0,0,,dentista, a íris não
+Dialogue: 0,0:01:57.74,0:01:57.98,Default,,0,0,0,,dentista, a íris {\1c&H00FFFF&}não{\1c&HFFFFFF&}
+Dialogue: 0,0:01:57.98,0:01:58.30,Default,,0,0,0,,{\1c&H00FFFF&}tem{\1c&HFFFFFF&} medo nenhum, vem
+Dialogue: 0,0:01:58.30,0:01:58.78,Default,,0,0,0,,tem {\1c&H00FFFF&}medo{\1c&HFFFFFF&} nenhum, vem
+Dialogue: 0,0:01:58.78,0:01:59.58,Default,,0,0,0,,tem medo {\1c&H00FFFF&}nenhum,{\1c&HFFFFFF&} vem
+Dialogue: 0,0:01:59.58,0:01:59.98,Default,,0,0,0,,tem medo nenhum, {\1c&H00FFFF&}vem{\1c&HFFFFFF&}
+Dialogue: 0,0:01:59.98,0:02:00.30,Default,,0,0,0,,{\1c&H00FFFF&}super{\1c&HFFFFFF&} tranquila
+Dialogue: 0,0:02:00.30,0:02:00.38,Default,,0,0,0,,super tranquila
+Dialogue: 0,0:02:00.38,0:02:01.26,Default,,0,0,0,,super {\1c&H00FFFF&}tranquila{\1c&HFFFFFF&}
+Dialogue: 0,0:02:02.46,0:02:03.02,Default,,0,0,0,,{\1c&H00FFFF&}Fica{\1c&HFFFFFF&} sempre um\Nbocadinho
+Dialogue: 0,0:02:03.02,0:02:03.34,Default,,0,0,0,,Fica {\1c&H00FFFF&}sempre{\1c&HFFFFFF&} um\Nbocadinho
+Dialogue: 0,0:02:03.34,0:02:03.42,Default,,0,0,0,,Fica sempre {\1c&H00FFFF&}um{\1c&HFFFFFF&}\Nbocadinho
+Dialogue: 0,0:02:03.42,0:02:03.82,Default,,0,0,0,,Fica sempre um\N{\1c&H00FFFF&}bocadinho{\1c&HFFFFFF&}
+Dialogue: 0,0:02:03.90,0:02:04.46,Default,,0,0,0,,{\1c&H00FFFF&}nervosa{\1c&HFFFFFF&} quando não\Nsabe
+Dialogue: 0,0:02:04.46,0:02:04.70,Default,,0,0,0,,nervosa {\1c&H00FFFF&}quando{\1c&HFFFFFF&} não\Nsabe
+Dialogue: 0,0:02:04.70,0:02:04.86,Default,,0,0,0,,nervosa quando {\1c&H00FFFF&}não{\1c&HFFFFFF&}\Nsabe
+Dialogue: 0,0:02:04.86,0:02:05.10,Default,,0,0,0,,nervosa quando não\N{\1c&H00FFFF&}sabe{\1c&HFFFFFF&}
+Dialogue: 0,0:02:05.10,0:02:05.18,Default,,0,0,0,,{\1c&H00FFFF&}o{\1c&HFFFFFF&} que é que
+Dialogue: 0,0:02:05.18,0:02:05.26,Default,,0,0,0,,o {\1c&H00FFFF&}que{\1c&HFFFFFF&} é que
+Dialogue: 0,0:02:05.26,0:02:05.34,Default,,0,0,0,,o que {\1c&H00FFFF&}é{\1c&HFFFFFF&} que
+Dialogue: 0,0:02:05.34,0:02:05.42,Default,,0,0,0,,o que é que
+Dialogue: 0,0:02:05.42,0:02:05.58,Default,,0,0,0,,o que é {\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:02:05.58,0:02:05.82,Default,,0,0,0,,{\1c&H00FFFF&}vai{\1c&HFFFFFF&} acontecer, mas\Nisso
+Dialogue: 0,0:02:05.82,0:02:06.70,Default,,0,0,0,,vai {\1c&H00FFFF&}acontecer,{\1c&HFFFFFF&} mas\Nisso
+Dialogue: 0,0:02:06.70,0:02:06.94,Default,,0,0,0,,vai acontecer, {\1c&H00FFFF&}mas{\1c&HFFFFFF&}\Nisso
+Dialogue: 0,0:02:06.94,0:02:07.26,Default,,0,0,0,,vai acontecer, mas\N{\1c&H00FFFF&}isso{\1c&HFFFFFF&}
+Dialogue: 0,0:02:07.26,0:02:07.50,Default,,0,0,0,,{\1c&H00FFFF&}é{\1c&HFFFFFF&} rapidamente\Ndissipado com
+Dialogue: 0,0:02:07.50,0:02:08.14,Default,,0,0,0,,é {\1c&H00FFFF&}rapidamente{\1c&HFFFFFF&}\Ndissipado com
+Dialogue: 0,0:02:08.14,0:02:08.38,Default,,0,0,0,,é rapidamente\Ndissipado com
+Dialogue: 0,0:02:08.38,0:02:09.42,Default,,0,0,0,,é rapidamente\N{\1c&H00FFFF&}dissipado{\1c&HFFFFFF&} com
+Dialogue: 0,0:02:09.42,0:02:09.66,Default,,0,0,0,,é rapidamente\Ndissipado com
+Dialogue: 0,0:02:09.66,0:02:09.98,Default,,0,0,0,,é rapidamente\Ndissipado {\1c&H00FFFF&}com{\1c&HFFFFFF&}
+Dialogue: 0,0:02:11.18,0:02:11.34,Default,,0,0,0,,{\1c&H00FFFF&}toda{\1c&HFFFFFF&} a atenção e
+Dialogue: 0,0:02:11.34,0:02:11.42,Default,,0,0,0,,toda {\1c&H00FFFF&}a{\1c&HFFFFFF&} atenção e
+Dialogue: 0,0:02:11.42,0:02:11.50,Default,,0,0,0,,toda a atenção e
+Dialogue: 0,0:02:11.50,0:02:11.90,Default,,0,0,0,,toda a {\1c&H00FFFF&}atenção{\1c&HFFFFFF&} e
+Dialogue: 0,0:02:11.90,0:02:12.06,Default,,0,0,0,,toda a atenção {\1c&H00FFFF&}e{\1c&HFFFFFF&}
+Dialogue: 0,0:02:12.06,0:02:12.62,Default,,0,0,0,,{\1c&H00FFFF&}cuidado{\1c&HFFFFFF&} que lhe são
+Dialogue: 0,0:02:12.62,0:02:12.78,Default,,0,0,0,,cuidado {\1c&H00FFFF&}que{\1c&HFFFFFF&} lhe são
+Dialogue: 0,0:02:12.78,0:02:13.10,Default,,0,0,0,,cuidado que {\1c&H00FFFF&}lhe{\1c&HFFFFFF&} são
+Dialogue: 0,0:02:13.10,0:02:13.26,Default,,0,0,0,,cuidado que lhe {\1c&H00FFFF&}são{\1c&HFFFFFF&}
+Dialogue: 0,0:02:13.26,0:02:14.06,Default,,0,0,0,,{\1c&H00FFFF&}dedicados,{\1c&HFFFFFF&} e tudo lhe
+Dialogue: 0,0:02:14.06,0:02:14.38,Default,,0,0,0,,dedicados, {\1c&H00FFFF&}e{\1c&HFFFFFF&} tudo lhe
+Dialogue: 0,0:02:14.38,0:02:14.54,Default,,0,0,0,,dedicados, e {\1c&H00FFFF&}tudo{\1c&HFFFFFF&} lhe
+Dialogue: 0,0:02:14.54,0:02:14.70,Default,,0,0,0,,dedicados, e tudo {\1c&H00FFFF&}lhe{\1c&HFFFFFF&}
+Dialogue: 0,0:02:14.78,0:02:14.94,Default,,0,0,0,,{\1c&H00FFFF&}é{\1c&HFFFFFF&} explicado, e ela
+Dialogue: 0,0:02:14.94,0:02:15.34,Default,,0,0,0,,é {\1c&H00FFFF&}explicado,{\1c&HFFFFFF&} e ela
+Dialogue: 0,0:02:15.34,0:02:15.50,Default,,0,0,0,,é explicado, {\1c&H00FFFF&}e{\1c&HFFFFFF&} ela
+Dialogue: 0,0:02:15.50,0:02:15.74,Default,,0,0,0,,é explicado, e {\1c&H00FFFF&}ela{\1c&HFFFFFF&}
+Dialogue: 0,0:02:15.74,0:02:15.98,Default,,0,0,0,,{\1c&H00FFFF&}precisa{\1c&HFFFFFF&} mesmo disso.\NIsso
+Dialogue: 0,0:02:15.98,0:02:16.06,Default,,0,0,0,,precisa mesmo disso.\NIsso
+Dialogue: 0,0:02:16.06,0:02:16.14,Default,,0,0,0,,precisa {\1c&H00FFFF&}mesmo{\1c&HFFFFFF&} disso.\NIsso
+Dialogue: 0,0:02:16.14,0:02:16.22,Default,,0,0,0,,precisa mesmo disso.\NIsso
+Dialogue: 0,0:02:16.22,0:02:16.40,Default,,0,0,0,,precisa mesmo {\1c&H00FFFF&}disso.{\1c&HFFFFFF&}\NIsso
+Dialogue: 0,0:02:16.40,0:02:16.56,Default,,0,0,0,,precisa mesmo disso.\N{\1c&H00FFFF&}Isso{\1c&HFFFFFF&}
+Dialogue: 0,0:02:16.56,0:02:16.64,Default,,0,0,0,,{\1c&H00FFFF&}é{\1c&HFFFFFF&} uma criança que
+Dialogue: 0,0:02:16.64,0:02:16.72,Default,,0,0,0,,é uma criança que
+Dialogue: 0,0:02:16.72,0:02:16.88,Default,,0,0,0,,é {\1c&H00FFFF&}uma{\1c&HFFFFFF&} criança que
+Dialogue: 0,0:02:16.88,0:02:17.20,Default,,0,0,0,,é uma {\1c&H00FFFF&}criança{\1c&HFFFFFF&} que
+Dialogue: 0,0:02:17.20,0:02:17.44,Default,,0,0,0,,é uma criança {\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:02:17.44,0:02:18.08,Default,,0,0,0,,{\1c&H00FFFF&}precisa{\1c&HFFFFFF&} saber tudo e
+Dialogue: 0,0:02:18.08,0:02:18.72,Default,,0,0,0,,precisa {\1c&H00FFFF&}saber{\1c&HFFFFFF&} tudo e
+Dialogue: 0,0:02:18.72,0:02:18.88,Default,,0,0,0,,precisa saber {\1c&H00FFFF&}tudo{\1c&HFFFFFF&} e
+Dialogue: 0,0:02:18.88,0:02:19.04,Default,,0,0,0,,precisa saber tudo {\1c&H00FFFF&}e{\1c&HFFFFFF&}
+Dialogue: 0,0:02:19.04,0:02:19.20,Default,,0,0,0,,{\1c&H00FFFF&}que{\1c&HFFFFFF&} tudo lhe seja
+Dialogue: 0,0:02:19.20,0:02:19.44,Default,,0,0,0,,que {\1c&H00FFFF&}tudo{\1c&HFFFFFF&} lhe seja
+Dialogue: 0,0:02:19.44,0:02:19.52,Default,,0,0,0,,que tudo {\1c&H00FFFF&}lhe{\1c&HFFFFFF&} seja
+Dialogue: 0,0:02:19.52,0:02:19.60,Default,,0,0,0,,que tudo lhe seja
+Dialogue: 0,0:02:19.60,0:02:19.92,Default,,0,0,0,,que tudo lhe {\1c&H00FFFF&}seja{\1c&HFFFFFF&}
+Dialogue: 0,0:02:19.92,0:02:20.48,Default,,0,0,0,,{\1c&H00FFFF&}explicado{\1c&HFFFFFF&} e isso\Nacontece
+Dialogue: 0,0:02:20.48,0:02:20.56,Default,,0,0,0,,explicado e isso\Nacontece
+Dialogue: 0,0:02:20.56,0:02:20.80,Default,,0,0,0,,explicado {\1c&H00FFFF&}e{\1c&HFFFFFF&} isso\Nacontece
+Dialogue: 0,0:02:20.80,0:02:20.96,Default,,0,0,0,,explicado e {\1c&H00FFFF&}isso{\1c&HFFFFFF&}\Nacontece
+Dialogue: 0,0:02:20.96,0:02:21.52,Default,,0,0,0,,explicado e isso\N{\1c&H00FFFF&}acontece{\1c&HFFFFFF&}
+Dialogue: 0,0:02:21.52,0:02:21.84,Default,,0,0,0,,{\1c&H00FFFF&}aqui,{\1c&HFFFFFF&} portanto ela\Nsente
+Dialogue: 0,0:02:21.84,0:02:22.08,Default,,0,0,0,,aqui, {\1c&H00FFFF&}portanto{\1c&HFFFFFF&} ela\Nsente
+Dialogue: 0,0:02:22.08,0:02:22.24,Default,,0,0,0,,aqui, portanto ela\Nsente
+Dialogue: 0,0:02:22.24,0:02:22.40,Default,,0,0,0,,aqui, portanto {\1c&H00FFFF&}ela{\1c&HFFFFFF&}\Nsente
+Dialogue: 0,0:02:22.40,0:02:22.72,Default,,0,0,0,,aqui, portanto ela\N{\1c&H00FFFF&}sente{\1c&HFFFFFF&}
+Dialogue: 0,0:02:22.72,0:02:22.88,Default,,0,0,0,,{\1c&H00FFFF&}-se{\1c&HFFFFFF&} muito confortável.\NO
+Dialogue: 0,0:02:22.88,0:02:23.04,Default,,0,0,0,,-se muito confortável.\NO
+Dialogue: 0,0:02:23.04,0:02:23.28,Default,,0,0,0,,-se {\1c&H00FFFF&}muito{\1c&HFFFFFF&} confortável.\NO
+Dialogue: 0,0:02:23.28,0:02:23.93,Default,,0,0,0,,-se muito {\1c&H00FFFF&}confortável.{\1c&HFFFFFF&}\NO
+Dialogue: 0,0:02:23.93,0:02:24.25,Default,,0,0,0,,-se muito confortável.\N{\1c&H00FFFF&}O{\1c&HFFFFFF&}
+Dialogue: 0,0:02:24.25,0:02:24.73,Default,,0,0,0,,{\1c&H00FFFF&}maior{\1c&HFFFFFF&} conselho que eu
+Dialogue: 0,0:02:24.73,0:02:25.53,Default,,0,0,0,,maior {\1c&H00FFFF&}conselho{\1c&HFFFFFF&} que eu
+Dialogue: 0,0:02:25.53,0:02:25.77,Default,,0,0,0,,maior conselho {\1c&H00FFFF&}que{\1c&HFFFFFF&} eu
+Dialogue: 0,0:02:25.77,0:02:26.01,Default,,0,0,0,,maior conselho que {\1c&H00FFFF&}eu{\1c&HFFFFFF&}
+Dialogue: 0,0:02:26.01,0:02:26.65,Default,,0,0,0,,{\1c&H00FFFF&}daria{\1c&HFFFFFF&} aos pais é
+Dialogue: 0,0:02:26.65,0:02:27.13,Default,,0,0,0,,daria {\1c&H00FFFF&}aos{\1c&HFFFFFF&} pais é
+Dialogue: 0,0:02:27.13,0:02:27.77,Default,,0,0,0,,daria aos {\1c&H00FFFF&}pais{\1c&HFFFFFF&} é
+Dialogue: 0,0:02:27.77,0:02:28.27,Default,,0,0,0,,daria aos pais é
+Dialogue: 0,0:02:28.27,0:02:28.59,Default,,0,0,0,,daria aos pais {\1c&H00FFFF&}é{\1c&HFFFFFF&}
+Dialogue: 0,0:02:28.59,0:02:28.91,Default,,0,0,0,,{\1c&H00FFFF&}que{\1c&HFFFFFF&} realmente
+Dialogue: 0,0:02:28.91,0:02:29.23,Default,,0,0,0,,que {\1c&H00FFFF&}realmente{\1c&HFFFFFF&}
+Dialogue: 0,0:02:30.75,0:02:31.23,Default,,0,0,0,,{\1c&H00FFFF&}estarmos{\1c&HFFFFFF&} atentos ao\Nnosso
+Dialogue: 0,0:02:31.23,0:02:31.47,Default,,0,0,0,,estarmos atentos ao\Nnosso
+Dialogue: 0,0:02:31.47,0:02:32.43,Default,,0,0,0,,estarmos {\1c&H00FFFF&}atentos{\1c&HFFFFFF&} ao\Nnosso
+Dialogue: 0,0:02:32.43,0:02:32.75,Default,,0,0,0,,estarmos atentos {\1c&H00FFFF&}ao{\1c&HFFFFFF&}\Nnosso
+Dialogue: 0,0:02:32.75,0:02:33.23,Default,,0,0,0,,estarmos atentos ao\N{\1c&H00FFFF&}nosso{\1c&HFFFFFF&}
+Dialogue: 0,0:02:33.23,0:02:33.55,Default,,0,0,0,,{\1c&H00FFFF&}filho{\1c&HFFFFFF&} ou à nossa
+Dialogue: 0,0:02:33.55,0:02:33.71,Default,,0,0,0,,filho {\1c&H00FFFF&}ou{\1c&HFFFFFF&} à nossa
+Dialogue: 0,0:02:33.71,0:02:33.87,Default,,0,0,0,,filho ou à nossa
+Dialogue: 0,0:02:33.87,0:02:34.03,Default,,0,0,0,,filho ou {\1c&H00FFFF&}à{\1c&HFFFFFF&} nossa
+Dialogue: 0,0:02:34.03,0:02:34.43,Default,,0,0,0,,filho ou à {\1c&H00FFFF&}nossa{\1c&HFFFFFF&}
+Dialogue: 0,0:02:34.43,0:02:34.83,Default,,0,0,0,,{\1c&H00FFFF&}filha{\1c&HFFFFFF&} de uma forma
+Dialogue: 0,0:02:34.83,0:02:34.99,Default,,0,0,0,,filha de uma forma
+Dialogue: 0,0:02:34.99,0:02:35.31,Default,,0,0,0,,filha {\1c&H00FFFF&}de{\1c&HFFFFFF&} uma forma
+Dialogue: 0,0:02:35.31,0:02:35.63,Default,,0,0,0,,filha de {\1c&H00FFFF&}uma{\1c&HFFFFFF&} forma
+Dialogue: 0,0:02:35.63,0:02:35.95,Default,,0,0,0,,filha de uma {\1c&H00FFFF&}forma{\1c&HFFFFFF&}
+Dialogue: 0,0:02:37.53,0:02:37.77,Default,,0,0,0,,{\1c&H00FFFF&}Eu{\1c&HFFFFFF&} sinto que ninguém
+Dialogue: 0,0:02:37.77,0:02:38.17,Default,,0,0,0,,Eu {\1c&H00FFFF&}sinto{\1c&HFFFFFF&} que ninguém
+Dialogue: 0,0:02:38.17,0:02:38.33,Default,,0,0,0,,Eu sinto {\1c&H00FFFF&}que{\1c&HFFFFFF&} ninguém
+Dialogue: 0,0:02:38.33,0:02:38.73,Default,,0,0,0,,Eu sinto que {\1c&H00FFFF&}ninguém{\1c&HFFFFFF&}
+Dialogue: 0,0:02:38.73,0:02:39.05,Default,,0,0,0,,{\1c&H00FFFF&}nos{\1c&HFFFFFF&} ensina a estar,
+Dialogue: 0,0:02:39.05,0:02:39.69,Default,,0,0,0,,nos {\1c&H00FFFF&}ensina{\1c&HFFFFFF&} a estar,
+Dialogue: 0,0:02:39.69,0:02:40.01,Default,,0,0,0,,nos ensina a estar,
+Dialogue: 0,0:02:40.01,0:02:40.33,Default,,0,0,0,,nos ensina {\1c&H00FFFF&}a{\1c&HFFFFFF&} estar,
+Dialogue: 0,0:02:40.33,0:02:40.49,Default,,0,0,0,,nos ensina a estar,
+Dialogue: 0,0:02:40.49,0:02:41.53,Default,,0,0,0,,nos ensina a {\1c&H00FFFF&}estar,{\1c&HFFFFFF&}
+Dialogue: 0,0:02:41.53,0:02:41.85,Default,,0,0,0,,{\1c&H00FFFF&}realmente{\1c&HFFFFFF&} a olhar para
+Dialogue: 0,0:02:41.85,0:02:42.01,Default,,0,0,0,,realmente a olhar para
+Dialogue: 0,0:02:42.01,0:02:42.09,Default,,0,0,0,,realmente {\1c&H00FFFF&}a{\1c&HFFFFFF&} olhar para
+Dialogue: 0,0:02:42.09,0:02:42.49,Default,,0,0,0,,realmente a {\1c&H00FFFF&}olhar{\1c&HFFFFFF&} para
+Dialogue: 0,0:02:42.49,0:02:42.73,Default,,0,0,0,,realmente a olhar {\1c&H00FFFF&}para{\1c&HFFFFFF&}
+Dialogue: 0,0:02:42.73,0:02:42.81,Default,,0,0,0,,{\1c&H00FFFF&}a{\1c&HFFFFFF&} forma como eles
+Dialogue: 0,0:02:42.81,0:02:43.13,Default,,0,0,0,,a {\1c&H00FFFF&}forma{\1c&HFFFFFF&} como eles
+Dialogue: 0,0:02:43.13,0:02:43.37,Default,,0,0,0,,a forma {\1c&H00FFFF&}como{\1c&HFFFFFF&} eles
+Dialogue: 0,0:02:43.37,0:02:43.61,Default,,0,0,0,,a forma como {\1c&H00FFFF&}eles{\1c&HFFFFFF&}
+Dialogue: 0,0:02:43.61,0:02:44.25,Default,,0,0,0,,{\1c&H00FFFF&}respiram,{\1c&HFFFFFF&} à forma como
+Dialogue: 0,0:02:44.25,0:02:44.33,Default,,0,0,0,,respiram, {\1c&H00FFFF&}à{\1c&HFFFFFF&} forma como
+Dialogue: 0,0:02:44.33,0:02:44.41,Default,,0,0,0,,respiram, à forma como
+Dialogue: 0,0:02:44.41,0:02:44.73,Default,,0,0,0,,respiram, à {\1c&H00FFFF&}forma{\1c&HFFFFFF&} como
+Dialogue: 0,0:02:44.73,0:02:44.97,Default,,0,0,0,,respiram, à forma {\1c&H00FFFF&}como{\1c&HFFFFFF&}
+Dialogue: 0,0:02:44.97,0:02:45.21,Default,,0,0,0,,{\1c&H00FFFF&}eles{\1c&HFFFFFF&} dormem. E eu
+Dialogue: 0,0:02:45.21,0:02:45.93,Default,,0,0,0,,eles {\1c&H00FFFF&}dormem.{\1c&HFFFFFF&} E eu
+Dialogue: 0,0:02:45.93,0:02:46.09,Default,,0,0,0,,eles dormem. {\1c&H00FFFF&}E{\1c&HFFFFFF&} eu
+Dialogue: 0,0:02:46.09,0:02:46.33,Default,,0,0,0,,eles dormem. E {\1c&H00FFFF&}eu{\1c&HFFFFFF&}
+Dialogue: 0,0:02:46.33,0:02:46.65,Default,,0,0,0,,{\1c&H00FFFF&}sabia{\1c&HFFFFFF&} que a minha
+Dialogue: 0,0:02:46.65,0:02:46.81,Default,,0,0,0,,sabia {\1c&H00FFFF&}que{\1c&HFFFFFF&} a minha
+Dialogue: 0,0:02:46.81,0:02:46.89,Default,,0,0,0,,sabia que {\1c&H00FFFF&}a{\1c&HFFFFFF&} minha
+Dialogue: 0,0:02:46.89,0:02:47.05,Default,,0,0,0,,sabia que a {\1c&H00FFFF&}minha{\1c&HFFFFFF&}
+Dialogue: 0,0:02:47.05,0:02:47.37,Default,,0,0,0,,{\1c&H00FFFF&}filha{\1c&HFFFFFF&} não dormia bem.
+Dialogue: 0,0:02:47.37,0:02:47.53,Default,,0,0,0,,filha {\1c&H00FFFF&}não{\1c&HFFFFFF&} dormia bem.
+Dialogue: 0,0:02:47.53,0:02:48.25,Default,,0,0,0,,filha não {\1c&H00FFFF&}dormia{\1c&HFFFFFF&} bem.
+Dialogue: 0,0:02:48.25,0:02:48.75,Default,,0,0,0,,filha não dormia {\1c&H00FFFF&}bem.{\1c&HFFFFFF&}
+Dialogue: 0,0:02:48.75,0:02:48.99,Default,,0,0,0,,{\1c&H00FFFF&}Eu{\1c&HFFFFFF&} só não sabia
+Dialogue: 0,0:02:48.99,0:02:49.31,Default,,0,0,0,,Eu {\1c&H00FFFF&}só{\1c&HFFFFFF&} não sabia
+Dialogue: 0,0:02:49.31,0:02:49.55,Default,,0,0,0,,Eu só {\1c&H00FFFF&}não{\1c&HFFFFFF&} sabia
+Dialogue: 0,0:02:49.55,0:02:50.19,Default,,0,0,0,,Eu só não {\1c&H00FFFF&}sabia{\1c&HFFFFFF&}
+Dialogue: 0,0:02:50.19,0:02:50.43,Default,,0,0,0,,{\1c&H00FFFF&}que{\1c&HFFFFFF&} a saúde oral
+Dialogue: 0,0:02:50.43,0:02:50.67,Default,,0,0,0,,que {\1c&H00FFFF&}a{\1c&HFFFFFF&} saúde oral
+Dialogue: 0,0:02:50.67,0:02:51.23,Default,,0,0,0,,que a {\1c&H00FFFF&}saúde{\1c&HFFFFFF&} oral
+Dialogue: 0,0:02:51.23,0:02:51.63,Default,,0,0,0,,que a saúde {\1c&H00FFFF&}oral{\1c&HFFFFFF&}
+Dialogue: 0,0:02:51.63,0:02:52.19,Default,,0,0,0,,{\1c&H00FFFF&}dela{\1c&HFFFFFF&} estava\Nrelacionada com
+Dialogue: 0,0:02:52.19,0:02:52.51,Default,,0,0,0,,dela {\1c&H00FFFF&}estava{\1c&HFFFFFF&}\Nrelacionada com
+Dialogue: 0,0:02:52.51,0:02:53.47,Default,,0,0,0,,dela estava\N{\1c&H00FFFF&}relacionada{\1c&HFFFFFF&} com
+Dialogue: 0,0:02:53.47,0:02:54.11,Default,,0,0,0,,dela estava\Nrelacionada com
+Dialogue: 0,0:02:54.11,0:02:54.43,Default,,0,0,0,,dela estava\Nrelacionada {\1c&H00FFFF&}com{\1c&HFFFFFF&}
+Dialogue: 0,0:02:54.43,0:02:55.95,Default,,0,0,0,,{\1c&H00FFFF&}isso.{\1c&HFFFFFF&} O conselho mais
+Dialogue: 0,0:02:55.95,0:02:55.97,Default,,0,0,0,,isso. O conselho mais
+Dialogue: 0,0:02:55.97,0:02:56.12,Default,,0,0,0,,isso. {\1c&H00FFFF&}O{\1c&HFFFFFF&} conselho mais
+Dialogue: 0,0:02:56.12,0:02:56.60,Default,,0,0,0,,isso. O {\1c&H00FFFF&}conselho{\1c&HFFFFFF&} mais
+Dialogue: 0,0:02:56.60,0:02:56.84,Default,,0,0,0,,isso. O conselho {\1c&H00FFFF&}mais{\1c&HFFFFFF&}
+Dialogue: 0,0:02:56.84,0:02:57.08,Default,,0,0,0,,{\1c&H00FFFF&}importante{\1c&HFFFFFF&} que eu\Npoderia
+Dialogue: 0,0:02:57.08,0:02:57.24,Default,,0,0,0,,importante {\1c&H00FFFF&}que{\1c&HFFFFFF&} eu\Npoderia
+Dialogue: 0,0:02:57.24,0:02:57.40,Default,,0,0,0,,importante que {\1c&H00FFFF&}eu{\1c&HFFFFFF&}\Npoderia
+Dialogue: 0,0:02:57.40,0:02:57.72,Default,,0,0,0,,importante que eu\N{\1c&H00FFFF&}poderia{\1c&HFFFFFF&}
+Dialogue: 0,0:02:57.72,0:02:57.96,Default,,0,0,0,,{\1c&H00FFFF&}dar{\1c&HFFFFFF&} é realmente\Nestarem
+Dialogue: 0,0:02:57.96,0:02:58.12,Default,,0,0,0,,dar {\1c&H00FFFF&}é{\1c&HFFFFFF&} realmente\Nestarem
+Dialogue: 0,0:02:58.12,0:02:58.44,Default,,0,0,0,,dar é {\1c&H00FFFF&}realmente{\1c&HFFFFFF&}\Nestarem
+Dialogue: 0,0:02:58.44,0:02:58.60,Default,,0,0,0,,dar é realmente\Nestarem
+Dialogue: 0,0:02:58.60,0:02:59.08,Default,,0,0,0,,dar é realmente\N{\1c&H00FFFF&}estarem{\1c&HFFFFFF&}
+Dialogue: 0,0:02:59.08,0:02:59.64,Default,,0,0,0,,{\1c&H00FFFF&}atentos{\1c&HFFFFFF&} a esses\Npequenos
+Dialogue: 0,0:02:59.64,0:02:59.80,Default,,0,0,0,,atentos {\1c&H00FFFF&}a{\1c&HFFFFFF&} esses\Npequenos
+Dialogue: 0,0:02:59.80,0:03:00.12,Default,,0,0,0,,atentos a {\1c&H00FFFF&}esses{\1c&HFFFFFF&}\Npequenos
+Dialogue: 0,0:03:00.12,0:03:00.60,Default,,0,0,0,,atentos a esses\N{\1c&H00FFFF&}pequenos{\1c&HFFFFFF&}
+Dialogue: 0,0:03:00.60,0:03:01.16,Default,,0,0,0,,{\1c&H00FFFF&}sinais,{\1c&HFFFFFF&} que parece que
+Dialogue: 0,0:03:01.16,0:03:01.40,Default,,0,0,0,,sinais, {\1c&H00FFFF&}que{\1c&HFFFFFF&} parece que
+Dialogue: 0,0:03:01.40,0:03:01.80,Default,,0,0,0,,sinais, que {\1c&H00FFFF&}parece{\1c&HFFFFFF&} que
+Dialogue: 0,0:03:01.80,0:03:01.96,Default,,0,0,0,,sinais, que parece {\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:03:01.96,0:03:02.12,Default,,0,0,0,,{\1c&H00FFFF&}não{\1c&HFFFFFF&} são importantes,\Nmas
+Dialogue: 0,0:03:02.12,0:03:02.44,Default,,0,0,0,,não {\1c&H00FFFF&}são{\1c&HFFFFFF&} importantes,\Nmas
+Dialogue: 0,0:03:02.44,0:03:02.84,Default,,0,0,0,,não são {\1c&H00FFFF&}importantes,{\1c&HFFFFFF&}\Nmas
+Dialogue: 0,0:03:02.84,0:03:03.00,Default,,0,0,0,,não são importantes,\N{\1c&H00FFFF&}mas{\1c&HFFFFFF&}
+Dialogue: 0,0:03:03.00,0:03:03.16,Default,,0,0,0,,{\1c&H00FFFF&}são{\1c&HFFFFFF&} mesmo muito\Nimportantes.
+Dialogue: 0,0:03:03.16,0:03:03.40,Default,,0,0,0,,são {\1c&H00FFFF&}mesmo{\1c&HFFFFFF&} muito\Nimportantes.
+Dialogue: 0,0:03:03.40,0:03:03.72,Default,,0,0,0,,são mesmo {\1c&H00FFFF&}muito{\1c&HFFFFFF&}\Nimportantes.
+Dialogue: 0,0:03:03.72,0:03:04.20,Default,,0,0,0,,são mesmo muito\N{\1c&H00FFFF&}importantes.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:04.20,0:03:04.60,Default,,0,0,0,,{\1c&H00FFFF&}Realmente,{\1c&HFFFFFF&} como é que.
+Dialogue: 0,0:03:04.60,0:03:04.84,Default,,0,0,0,,Realmente, {\1c&H00FFFF&}como{\1c&HFFFFFF&} é que.
+Dialogue: 0,0:03:04.84,0:03:05.00,Default,,0,0,0,,Realmente, como {\1c&H00FFFF&}é{\1c&HFFFFFF&} que.
+Dialogue: 0,0:03:05.00,0:03:05.46,Default,,0,0,0,,Realmente, como é {\1c&H00FFFF&}que.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:05.46,0:03:05.62,Default,,0,0,0,,{\1c&H00FFFF&}A{\1c&HFFFFFF&} criança dorme se
+Dialogue: 0,0:03:05.62,0:03:06.18,Default,,0,0,0,,A {\1c&H00FFFF&}criança{\1c&HFFFFFF&} dorme se
+Dialogue: 0,0:03:06.18,0:03:06.58,Default,,0,0,0,,A criança {\1c&H00FFFF&}dorme{\1c&HFFFFFF&} se
+Dialogue: 0,0:03:06.58,0:03:06.74,Default,,0,0,0,,A criança dorme se
+Dialogue: 0,0:03:06.74,0:03:06.90,Default,,0,0,0,,A criança dorme {\1c&H00FFFF&}se{\1c&HFFFFFF&}
+Dialogue: 0,0:03:06.90,0:03:07.06,Default,,0,0,0,,{\1c&H00FFFF&}se{\1c&HFFFFFF&} mexe muito, se
+Dialogue: 0,0:03:07.06,0:03:07.70,Default,,0,0,0,,se {\1c&H00FFFF&}mexe{\1c&HFFFFFF&} muito, se
+Dialogue: 0,0:03:07.70,0:03:08.18,Default,,0,0,0,,se mexe {\1c&H00FFFF&}muito,{\1c&HFFFFFF&} se
+Dialogue: 0,0:03:08.18,0:03:08.42,Default,,0,0,0,,se mexe muito, {\1c&H00FFFF&}se{\1c&HFFFFFF&}
+Dialogue: 0,0:03:08.42,0:03:08.98,Default,,0,0,0,,{\1c&H00FFFF&}acorda{\1c&HFFFFFF&} muitas vezes,\Nque
+Dialogue: 0,0:03:08.98,0:03:09.38,Default,,0,0,0,,acorda {\1c&H00FFFF&}muitas{\1c&HFFFFFF&} vezes,\Nque
+Dialogue: 0,0:03:09.38,0:03:09.86,Default,,0,0,0,,acorda muitas {\1c&H00FFFF&}vezes,{\1c&HFFFFFF&}\Nque
+Dialogue: 0,0:03:09.86,0:03:10.10,Default,,0,0,0,,acorda muitas vezes,\N{\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:03:10.10,0:03:10.26,Default,,0,0,0,,{\1c&H00FFFF&}era{\1c&HFFFFFF&} o caso da
+Dialogue: 0,0:03:10.26,0:03:10.34,Default,,0,0,0,,era {\1c&H00FFFF&}o{\1c&HFFFFFF&} caso da
+Dialogue: 0,0:03:10.34,0:03:10.58,Default,,0,0,0,,era o {\1c&H00FFFF&}caso{\1c&HFFFFFF&} da
+Dialogue: 0,0:03:10.58,0:03:10.74,Default,,0,0,0,,era o caso {\1c&H00FFFF&}da{\1c&HFFFFFF&}
+Dialogue: 0,0:03:10.74,0:03:11.14,Default,,0,0,0,,{\1c&H00FFFF&}minha{\1c&HFFFFFF&} filha. Como é
+Dialogue: 0,0:03:11.14,0:03:11.40,Default,,0,0,0,,minha {\1c&H00FFFF&}filha.{\1c&HFFFFFF&} Como é
+Dialogue: 0,0:03:11.40,0:03:11.64,Default,,0,0,0,,minha filha. Como é
+Dialogue: 0,0:03:11.64,0:03:11.88,Default,,0,0,0,,minha filha. {\1c&H00FFFF&}Como{\1c&HFFFFFF&} é
+Dialogue: 0,0:03:11.88,0:03:12.04,Default,,0,0,0,,minha filha. Como {\1c&H00FFFF&}é{\1c&HFFFFFF&}
+Dialogue: 0,0:03:12.04,0:03:12.20,Default,,0,0,0,,{\1c&H00FFFF&}que{\1c&HFFFFFF&} anda durante o
+Dialogue: 0,0:03:12.20,0:03:12.52,Default,,0,0,0,,que {\1c&H00FFFF&}anda{\1c&HFFFFFF&} durante o
+Dialogue: 0,0:03:12.52,0:03:12.76,Default,,0,0,0,,que anda {\1c&H00FFFF&}durante{\1c&HFFFFFF&} o
+Dialogue: 0,0:03:12.76,0:03:12.84,Default,,0,0,0,,que anda durante {\1c&H00FFFF&}o{\1c&HFFFFFF&}
+Dialogue: 0,0:03:12.84,0:03:13.08,Default,,0,0,0,,{\1c&H00FFFF&}dia,{\1c&HFFFFFF&} se está muito
+Dialogue: 0,0:03:13.08,0:03:13.32,Default,,0,0,0,,dia, {\1c&H00FFFF&}se{\1c&HFFFFFF&} está muito
+Dialogue: 0,0:03:13.32,0:03:13.48,Default,,0,0,0,,dia, se {\1c&H00FFFF&}está{\1c&HFFFFFF&} muito
+Dialogue: 0,0:03:13.48,0:03:13.80,Default,,0,0,0,,dia, se está {\1c&H00FFFF&}muito{\1c&HFFFFFF&}
+Dialogue: 0,0:03:13.80,0:03:14.52,Default,,0,0,0,,{\1c&H00FFFF&}cansada{\1c&HFFFFFF&} ou não? Como
+Dialogue: 0,0:03:14.52,0:03:14.76,Default,,0,0,0,,cansada {\1c&H00FFFF&}ou{\1c&HFFFFFF&} não? Como
+Dialogue: 0,0:03:14.76,0:03:15.24,Default,,0,0,0,,cansada ou {\1c&H00FFFF&}não?{\1c&HFFFFFF&} Como
+Dialogue: 0,0:03:15.24,0:03:15.48,Default,,0,0,0,,cansada ou não? {\1c&H00FFFF&}Como{\1c&HFFFFFF&}
+Dialogue: 0,0:03:15.48,0:03:15.64,Default,,0,0,0,,{\1c&H00FFFF&}é{\1c&HFFFFFF&} que respira -se
+Dialogue: 0,0:03:15.64,0:03:15.80,Default,,0,0,0,,é {\1c&H00FFFF&}que{\1c&HFFFFFF&} respira -se
+Dialogue: 0,0:03:15.80,0:03:16.28,Default,,0,0,0,,é que {\1c&H00FFFF&}respira{\1c&HFFFFFF&} -se
+Dialogue: 0,0:03:16.28,0:03:16.60,Default,,0,0,0,,é que respira {\1c&H00FFFF&}-se{\1c&HFFFFFF&}
+Dialogue: 0,0:03:16.60,0:03:16.68,Default,,0,0,0,,{\1c&H00FFFF&}de{\1c&HFFFFFF&} boca aberta ,
+Dialogue: 0,0:03:16.68,0:03:17.08,Default,,0,0,0,,de {\1c&H00FFFF&}boca{\1c&HFFFFFF&} aberta ,
+Dialogue: 0,0:03:17.08,0:03:17.40,Default,,0,0,0,,de boca {\1c&H00FFFF&}aberta{\1c&HFFFFFF&} ,
+Dialogue: 0,0:03:17.40,0:03:17.48,Default,,0,0,0,,de boca aberta {\1c&H00FFFF&},{\1c&HFFFFFF&}
+Dialogue: 0,0:03:17.64,0:03:17.80,Default,,0,0,0,,{\1c&H00FFFF&}se{\1c&HFFFFFF&} respira pelo nariz,
+Dialogue: 0,0:03:17.80,0:03:18.20,Default,,0,0,0,,se {\1c&H00FFFF&}respira{\1c&HFFFFFF&} pelo nariz,
+Dialogue: 0,0:03:18.20,0:03:18.44,Default,,0,0,0,,se respira {\1c&H00FFFF&}pelo{\1c&HFFFFFF&} nariz,
+Dialogue: 0,0:03:18.44,0:03:19.00,Default,,0,0,0,,se respira pelo {\1c&H00FFFF&}nariz,{\1c&HFFFFFF&}
+Dialogue: 0,0:03:19.00,0:03:19.24,Default,,0,0,0,,{\1c&H00FFFF&}porque{\1c&HFFFFFF&} era também um
+Dialogue: 0,0:03:19.24,0:03:19.48,Default,,0,0,0,,porque {\1c&H00FFFF&}era{\1c&HFFFFFF&} também um
+Dialogue: 0,0:03:19.48,0:03:19.72,Default,,0,0,0,,porque era {\1c&H00FFFF&}também{\1c&HFFFFFF&} um
+Dialogue: 0,0:03:19.72,0:03:19.80,Default,,0,0,0,,porque era também {\1c&H00FFFF&}um{\1c&HFFFFFF&}
+Dialogue: 0,0:03:19.80,0:03:20.12,Default,,0,0,0,,{\1c&H00FFFF&}problema{\1c&HFFFFFF&} na minha\Nfilha
+Dialogue: 0,0:03:20.12,0:03:20.28,Default,,0,0,0,,problema {\1c&H00FFFF&}na{\1c&HFFFFFF&} minha\Nfilha
+Dialogue: 0,0:03:20.28,0:03:20.52,Default,,0,0,0,,problema na {\1c&H00FFFF&}minha{\1c&HFFFFFF&}\Nfilha
+Dialogue: 0,0:03:20.52,0:03:20.84,Default,,0,0,0,,problema na minha\N{\1c&H00FFFF&}filha{\1c&HFFFFFF&}
+Dialogue: 0,0:03:20.84,0:03:21.00,Default,,0,0,0,,{\1c&H00FFFF&}e{\1c&HFFFFFF&} que eu não
+Dialogue: 0,0:03:21.00,0:03:21.16,Default,,0,0,0,,e {\1c&H00FFFF&}que{\1c&HFFFFFF&} eu não
+Dialogue: 0,0:03:21.16,0:03:21.32,Default,,0,0,0,,e que {\1c&H00FFFF&}eu{\1c&HFFFFFF&} não
+Dialogue: 0,0:03:21.32,0:03:21.48,Default,,0,0,0,,e que eu {\1c&H00FFFF&}não{\1c&HFFFFFF&}
+Dialogue: 0,0:03:21.48,0:03:21.96,Default,,0,0,0,,{\1c&H00FFFF&}percebia{\1c&HFFFFFF&} tempadamente.\Ne que
+Dialogue: 0,0:03:21.96,0:03:22.04,Default,,0,0,0,,percebia tempadamente.\Ne que
+Dialogue: 0,0:03:22.04,0:03:23.10,Default,,0,0,0,,percebia {\1c&H00FFFF&}tempadamente.{\1c&HFFFFFF&}\Ne que
+Dialogue: 0,0:03:23.10,0:03:23.34,Default,,0,0,0,,percebia tempadamente.\N{\1c&H00FFFF&}e{\1c&HFFFFFF&} que
+Dialogue: 0,0:03:23.34,0:03:23.50,Default,,0,0,0,,percebia tempadamente.\Ne {\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:03:23.50,0:03:23.82,Default,,0,0,0,,{\1c&H00FFFF&}trouxe{\1c&HFFFFFF&} outros\Nproblemas que
+Dialogue: 0,0:03:23.82,0:03:24.14,Default,,0,0,0,,trouxe {\1c&H00FFFF&}outros{\1c&HFFFFFF&}\Nproblemas que
+Dialogue: 0,0:03:24.14,0:03:24.54,Default,,0,0,0,,trouxe outros\N{\1c&H00FFFF&}problemas{\1c&HFFFFFF&} que
+Dialogue: 0,0:03:24.54,0:03:24.78,Default,,0,0,0,,trouxe outros\Nproblemas {\1c&H00FFFF&}que{\1c&HFFFFFF&}
+Dialogue: 0,0:03:24.78,0:03:25.10,Default,,0,0,0,,{\1c&H00FFFF&}estamos{\1c&HFFFFFF&} agora a\Nresolver.
+Dialogue: 0,0:03:25.10,0:03:25.34,Default,,0,0,0,,estamos {\1c&H00FFFF&}agora{\1c&HFFFFFF&} a\Nresolver.
+Dialogue: 0,0:03:25.34,0:03:25.50,Default,,0,0,0,,estamos agora {\1c&H00FFFF&}a{\1c&HFFFFFF&}\Nresolver.
+Dialogue: 0,0:03:25.50,0:03:26.62,Default,,0,0,0,,estamos agora a\N{\1c&H00FFFF&}resolver.{\1c&HFFFFFF&}
+Dialogue: 0,0:03:26.62,0:03:26.94,Default,,0,0,0,,{\1c&H00FFFF&}E{\1c&HFFFFFF&} isso é muito
+Dialogue: 0,0:03:26.94,0:03:27.26,Default,,0,0,0,,E {\1c&H00FFFF&}isso{\1c&HFFFFFF&} é muito
+Dialogue: 0,0:03:27.26,0:03:27.58,Default,,0,0,0,,E isso {\1c&H00FFFF&}é{\1c&HFFFFFF&} muito
+Dialogue: 0,0:03:27.58,0:03:27.90,Default,,0,0,0,,E isso é {\1c&H00FFFF&}muito{\1c&HFFFFFF&}
+Dialogue: 0,0:03:27.90,0:03:28.22,Default,,0,0,0,,{\1c&H00FFFF&}importante{\1c&HFFFFFF&} de se fazer
+Dialogue: 0,0:03:28.22,0:03:28.46,Default,,0,0,0,,importante {\1c&H00FFFF&}de{\1c&HFFFFFF&} se fazer
+Dialogue: 0,0:03:28.46,0:03:28.62,Default,,0,0,0,,importante de {\1c&H00FFFF&}se{\1c&HFFFFFF&} fazer
+Dialogue: 0,0:03:28.62,0:03:28.78,Default,,0,0,0,,importante de se {\1c&H00FFFF&}fazer{\1c&HFFFFFF&}
+Dialogue: 0,0:03:28.86,0:03:29.10,Default,,0,0,0,,{\1c&H00FFFF&}e{\1c&HFFFFFF&} quanto mais cedo,
+Dialogue: 0,0:03:29.10,0:03:29.34,Default,,0,0,0,,e {\1c&H00FFFF&}quanto{\1c&HFFFFFF&} mais cedo,
+Dialogue: 0,0:03:29.34,0:03:29.58,Default,,0,0,0,,e quanto {\1c&H00FFFF&}mais{\1c&HFFFFFF&} cedo,
+Dialogue: 0,0:03:29.58,0:03:30.14,Default,,0,0,0,,e quanto mais {\1c&H00FFFF&}cedo,{\1c&HFFFFFF&}
+Dialogue: 0,0:03:30.14,0:03:30.40,Default,,0,0,0,,{\1c&H00FFFF&}melhor.{\1c&HFFFFFF&}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7SWj0UlmEIxeN5GlRB1K9GCaPTQ",
+  "object": "chat.completion",
+  "created": 1794422140,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\":\"N06_N07\",\"palavras_antes\":\"é antes de tudo ganhar confiança da sua família\",\"palavras_depois\":\"ver crescer as crianças que acompanho é um privilégio é muito\",\"diagnostico\":\"ok\",\"motivo\":\"A junção entre a frase anterior e a seguinte soa natural, sem corte fonético ou gramatical comprometido.\",\"confianca\":\"alta\",\"acao_sugerida\":\"manter\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 89,
+    "total_tokens": 424,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 89
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

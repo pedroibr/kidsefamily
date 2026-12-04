@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7STi2eyJomY2WtDLiMZSV0nzp26",
+  "object": "chat.completion",
+  "created": 1794422137,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N01_N02\", \"palavras_antes\": \"as crianças e os adultos tivessem um clima bom. eu queria que a pessoa entrasse bem\", \"palavras_depois\": \"e\", \"diagnostico\": \"incerto\", \"motivo\": \"a amostra termina logo após a junção sem contexto suficiente para avaliar se houve corte fonético ou gramatical\", \"confianca\": \"baixa\", \"acao_sugerida\": \"revisar com trecho mais longo após a junção para avaliação\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 114,
+    "total_tokens": 449,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 114
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

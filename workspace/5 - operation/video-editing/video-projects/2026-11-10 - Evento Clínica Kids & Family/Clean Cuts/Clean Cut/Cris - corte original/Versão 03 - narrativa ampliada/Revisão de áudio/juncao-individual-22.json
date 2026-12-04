@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7Sf3VcyxCAMR0umuyiJ0hfMTnfd",
+  "object": "chat.completion",
+  "created": 1794422149,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N21_N22\", \"palavras_antes\": \"dedicação, porque cada pessoa dessa equipa trata\", \"palavras_depois\": \"as crianças\", \"diagnostico\": \"ok\", \"motivo\": \"A transição na junção soa fluida e compreensível, sem cortes abruptos ou ruídos estranhos.\", \"confianca\": \"alta\", \"acao_sugerida\": \"Nenhuma ação necessária.\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 95,
+    "total_tokens": 430,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 95
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

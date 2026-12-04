@@ -1,0 +1,58 @@
+{
+  "audio": "Clean Cuts/Clean Cut/Cliente - Joao/Render 02 - revisão CapCut/clean-cut-joao.mp4",
+  "audio_sha256_arquivo": "c95290e708476fbdef2f975f96d0746b176467ce23fe1ae056f92266ba128a95",
+  "intervalos_inicio_inclusivo_fim_exclusivo": true,
+  "fps": 30,
+  "metodo_audio": "fluxo AAC copiado do corte revisado, sem recodificação",
+  "sincronia": "audio PCM mono 8kHz comparado em todos os três intervalos: amostras idênticas em câmera 1, câmera 2 e combinado",
+  "cortes": [
+    {
+      "id": 1,
+      "camera": 1,
+      "fonte_inicio": 9.7,
+      "fonte_fim": 22.266666666666666,
+      "saida_inicio": 0,
+      "saida_fim": 12.566666666666666,
+      "quadros": [
+        291,
+        668
+      ]
+    },
+    {
+      "id": 2,
+      "camera": 2,
+      "fonte_inicio": 62.0,
+      "fonte_fim": 66.7,
+      "saida_inicio": 12.566666666666666,
+      "saida_fim": 17.266666666666666,
+      "quadros": [
+        1860,
+        2001
+      ]
+    },
+    {
+      "id": 3,
+      "camera": 1,
+      "fonte_inicio": 154.16666666666666,
+      "fonte_fim": 160.93333333333334,
+      "saida_inicio": 17.266666666666666,
+      "saida_fim": 24.03333333333333,
+      "quadros": [
+        4625,
+        4828
+      ]
+    },
+    {
+      "id": 4,
+      "camera": 2,
+      "fonte_inicio": 160.93333333333334,
+      "fonte_fim": 167.53333333333333,
+      "saida_inicio": 24.03333333333333,
+      "saida_fim": 30.633333333333333,
+      "quadros": [
+        4828,
+        5026
+      ]
+    }
+  ]
+}

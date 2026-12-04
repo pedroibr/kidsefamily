@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7SZ4NjJcaAP6cmx1WmOjRUfQhnZ",
+  "object": "chat.completion",
+  "created": 1794422143,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\":\"N11_N12\",\"palavras_antes\":\"outra coisa e aí fomos crescendo aos pouquinhos e\",\"palavras_depois\":\"eu pensei de criar outras valências\",\"diagnostico\":\"ok\",\"motivo\":\"A transição entre as frases está fluida e sem indícios de corte fonético ou incompreensibilidade.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 85,
+    "total_tokens": 420,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 85
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

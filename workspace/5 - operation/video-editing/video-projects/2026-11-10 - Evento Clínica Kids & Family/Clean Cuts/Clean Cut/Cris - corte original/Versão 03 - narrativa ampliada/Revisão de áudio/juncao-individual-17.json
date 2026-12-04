@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7ScU2seSkczLEJ3roK4Rj9ITqnZ",
+  "object": "chat.completion",
+  "created": 1794422146,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N16_N17\", \"palavras_antes\": \"de cada família\", \"palavras_depois\": \"Eu não chamo esse momento de difícil\", \"diagnostico\": \"ok\", \"motivo\": \"A transição entre as falas parece natural, sem corte fonético ou silábico perceptível.\", \"confianca\": \"alta\", \"acao_sugerida\": \"Nenhuma ação necessária, junção aceitável.\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 96,
+    "total_tokens": 431,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 96
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

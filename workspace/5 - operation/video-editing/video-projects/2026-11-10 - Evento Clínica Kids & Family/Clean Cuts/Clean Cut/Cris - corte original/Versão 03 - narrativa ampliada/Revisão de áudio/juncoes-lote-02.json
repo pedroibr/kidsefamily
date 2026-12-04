@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7Rt9G8kRZbGWAawUvFFHN0Lf44E",
+  "object": "chat.completion",
+  "created": 1794422101,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\":\"N06_N07\",\"palavras_antes\":\"é antes de tudo, ganhar a confiança da sua família.\",\"palavras_depois\":\"ver crescer as crianças que eu acompanho é um privilégio.\",\"diagnostico\":\"ok\",\"motivo\":\"A transição entre as frases soa natural, sem corte abrupto ou palavra incompleta.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"} \n\n{\"id\":\"N07_N08\",\"palavras_antes\":\"bom. Há crianças que eu conheci mesmo antes do nascimento\",\"palavras_depois\":\"e que hoje já estão na universidade já casadas\",\"diagnostico\":\"problema\",\"motivo\":\"Há um corte perceptível interrompendo a ligação entre 'nascimento' e o restante da frase, sugerindo uma emenda abrupta.\",\"confianca\":\"alta\",\"acao_sugerida\":\"reavaliar junção ou obter gravação contínua\"} \n\n{\"id\":\"N08_N09\",\"palavras_antes\":\"já casadas e já trazem os seus filhos\",\"palavras_depois\":\"fiz parte da história daquela família e isso não tem preço\",\"diagnostico\":\"ok\",\"motivo\":\"A junção mantém a fluidez entre as ideias, sem corte fonético perceptível.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"} \n\n{\"id\":\"N09_N10\",\"palavras_antes\":\"isso não tem preço. Muitas vezes eu\",\"palavras_depois\":\"começava a atender a\",\"diagnostico\":\"ok\",\"motivo\":\"A emenda soa natural e a frase é compreensível sem interrupções audíveis.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"} \n\n{\"id\":\"N10_N11\",\"palavras_antes\":\"começava a atender a\",\"palavras_depois\":\"o pai me perguntava se também podia atendê-los.\",\"diagnostico\":\"ok\",\"motivo\":\"A junção parece clara com continuidade sem cortes fonéticos.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"} \n\n{\"id\":\"N11_N12\",\"palavras_antes\":\"doutora,\",\"palavras_depois\":\"outra coisa e aí fomos crescendo aos pouquinhos\",\"diagnostico\":\"incerto\",\"motivo\":\"Há uma pausa ou mudança de assunto que pode ser natural ou um corte; o áudio não permite avaliação clara.\",\"confianca\":\"média\",\"acao_sugerida\":\"revisar junção ou verificar contexto adicional\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 890,
+    "completion_tokens": 512,
+    "total_tokens": 1402,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 480,
+      "text_tokens": 410,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 512
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

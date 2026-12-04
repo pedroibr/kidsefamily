@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7SfmCLBABv7VUuY3PxZk50b8MTD",
+  "object": "chat.completion",
+  "created": 1794422149,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N19_N20\", \"palavras_antes\": \"era mesmo muito, muito cansativo e muito desafiador\", \"palavras_depois\": \"a clínica ia crescer e passar para um espa\", \"diagnostico\": \"problema\", \"motivo\": \"a palavra 'espaço' parece cortada e interrompida na sílaba final, sugerindo emenda incompleta\", \"confianca\": \"alta\", \"acao_sugerida\": \"revisar a emenda para incluir a palavra completa e garantir fluidez\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 118,
+    "total_tokens": 453,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 118
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

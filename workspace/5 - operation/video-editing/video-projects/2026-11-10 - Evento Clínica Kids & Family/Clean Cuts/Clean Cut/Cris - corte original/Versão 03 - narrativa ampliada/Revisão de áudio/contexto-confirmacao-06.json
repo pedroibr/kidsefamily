@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7TOOVmItOw6DzMzSEMjMy1r7BAQ",
+  "object": "chat.completion",
+  "created": 1794422194,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[\n  {\n    \"id\": \"N19_N20-contexto\",\n    \"palavras_antes\": \"dormia, pensava, chorava, repensava, porque era mesmo muito muito cansativo e muito desafiador.\",\n    \"palavras_depois\": \"A clínica ia crescer e passar para um espaço maior. A equipe toda tinha que crescer também, mais salas, mais lugares específicos para as crianças, colegas com experiência\",\n    \"diagnostico\": \"ok\",\n    \"motivo\": \"A junção parece fluida, sem corte fonético ou interrupção gramatical perceptível.\",\n    \"confianca\": \"alta\",\n    \"acao_sugerida\": \"nenhuma\"\n  }\n]",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 508,
+    "completion_tokens": 149,
+    "total_tokens": 657,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 200,
+      "text_tokens": 308,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 149
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_ce9e81a808"
+}

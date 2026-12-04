@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7RsBq5fbTosAoT4DT9apcUzVvJo",
+  "object": "chat.completion",
+  "created": 1794422100,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\":\"INICIO\",\"palavras_antes\":\"\",\"palavras_depois\":\"Quando comecei em Portugal, há 26 anos, eu queria uma coisa simples. Queria que a ida...\",\"diagnostico\":\"ok\",\"motivo\":\"Início natural sem corte abrupto ou falha perceptível.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"}\n\n{\"id\":\"N01_N02\",\"palavras_antes\":\"...os adultos tivessem um clima bom. Eu queria que a pessoa entrasse bem\",\"palavras_depois\":\"e...\",\"diagnostico\":\"ok\",\"motivo\":\"A transição entre as frases é coerente e sem falhas fonéticas.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"}\n\n{\"id\":\"N02_N03\",\"palavras_antes\":\"...sorrir, sem medo, feliz por essa conquista. O meu primeiro espaço foi dentro de uma\",\"palavras_depois\":\"um outro espaço.\",\"diagnostico\":\"problema\",\"motivo\":\"Há uma repetição ligeiramente truncada em 'de uma um outro espaço', causando quebra gramatical.\",\"confianca\":\"alta\",\"acao_sugerida\":\"revisar emenda para remover repetição/fragmento\"}\n\n{\"id\":\"N03_N04\",\"palavras_antes\":\"...ao final, estávamos com três salas. Aí tentamos colocar lá o nosso amigo dinossauro, mas ele não\",\"palavras_depois\":\"cabia. Agora aqui temos a sala de adulto pediatria...\",\"diagnostico\":\"ok\",\"motivo\":\"A emenda soa natural e gramaticalmente correta.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"}\n\n{\"id\":\"N04_N05\",\"palavras_antes\":\"...mas ele não cabia. Agora aqui temos a sala de adulto pediatria\",\"palavras_depois\":\"eu tinha muitas ideias que não cabiam naquele espaço.\",\"diagnostico\":\"ok\",\"motivo\":\"Transição fluida, não há sinais de corte abrupto ou falha.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"}\n\n{\"id\":\"N05_N06\",\"palavras_antes\":\"...eu tinha muitas ideias que não cabiam naquele espaço. Tratar uma criança é\",\"palavras_depois\":\"antes de tudo, ganhar confiança\",\"diagnostico\":\"ok\",\"motivo\":\"Frases se conectam sem interrupções ou cortes perceptíveis.\",\"confianca\":\"alta\",\"acao_sugerida\":\"nenhuma\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 878,
+    "completion_tokens": 512,
+    "total_tokens": 1390,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 470,
+      "text_tokens": 408,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 512
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7Txxbu0nQHBa5xtH4TJu778FrKJ",
+  "object": "chat.completion",
+  "created": 1794422229,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"prompt\": \"Transcreva literalmente o seguinte texto em português: \\\"É um privilégio. É mesmo muito bom. Há crianças que eu conheci mesmo antes do nascimento e que hoje já estão na universidade, já casadas, e já trazem os seus filhos. Fiz parte da história daquela família e isso não tem preço.\\\"\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 305,
+    "completion_tokens": 68,
+    "total_tokens": 373,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 200,
+      "text_tokens": 105,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 68
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_ce9e81a808"
+}

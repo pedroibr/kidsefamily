@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7SYE4aFxi5KfutFXBCt0dVn33JX",
+  "object": "chat.completion",
+  "created": 1794422142,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N08_N09\", \"palavras_antes\": \"já casadas, e já trazem os seus filhos,\", \"palavras_depois\": \"fiz parte da história daquela família, e isso não deixa\", \"diagnostico\": \"ok\", \"motivo\": \"A transição entre as frases mantém sentido e não há corte fonético perceptível. A frase é compreensível e gramaticalmente correta.\", \"confianca\": \"alta\", \"acao_sugerida\": \"nenhuma\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 109,
+    "total_tokens": 444,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 109
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

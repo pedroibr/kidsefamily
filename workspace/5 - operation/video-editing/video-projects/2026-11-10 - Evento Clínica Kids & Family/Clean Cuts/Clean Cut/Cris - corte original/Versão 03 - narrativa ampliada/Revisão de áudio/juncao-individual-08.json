@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7SWbfBUoZc9yc6G5tF1T40dDM9V",
+  "object": "chat.completion",
+  "created": 1794422140,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N07_N08\", \"palavras_antes\": \"há crianças que eu conheci mesmo antes do nascimento\", \"palavras_depois\": \"e que hoje já estão na universidade, já casa\", \"diagnostico\": \"problema\", \"motivo\": \"a palavra 'casadas' parece ser abruptamente cortada, resultando em 'casa' incompleto\", \"confianca\": \"alta\", \"acao_sugerida\": \"reescutar e regravar o trecho final para completar a palavra\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 112,
+    "total_tokens": 447,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 112
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

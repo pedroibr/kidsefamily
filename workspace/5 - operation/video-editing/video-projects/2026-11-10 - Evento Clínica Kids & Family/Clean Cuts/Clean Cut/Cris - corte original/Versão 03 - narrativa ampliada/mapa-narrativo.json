@@ -1,0 +1,328 @@
+{
+  "fonte": "Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+  "transcricao_sha256": "49ddb16e50c70cb6962258f32f581c4660a7672cd18ab55c0854f3831b3b597d",
+  "fps": 30,
+  "duracao": 426.5,
+  "ocorrencias": [
+    {
+      "id": "N01",
+      "capitulo": "Origem",
+      "origem_inicio": 277.6666666666667,
+      "origem_fim": 292.26666666666665,
+      "saida_inicio": 0.0,
+      "saida_fim": 14.6,
+      "motivo": "A chegada a Portugal e a intenção de reduzir o medo; usa a primeira tomada completa, antes da interrupção.",
+      "texto_transcricao": "Quando comecei em Portugal há 26 anos, eu queria uma coisa simples. Queria que a ida ao dentista deixasse de ser com medo para que as crianças e os adultos tivessem um clima bom."
+    },
+    {
+      "id": "N02",
+      "capitulo": "Origem",
+      "origem_inicio": 347.23333333333335,
+      "origem_fim": 360.03333333333336,
+      "saida_inicio": 14.6,
+      "saida_fim": 27.4,
+      "motivo": "Retoma o desejo de uma experiência boa, sem a passagem mal reconhecida da segunda tomada.",
+      "texto_transcricao": "Eu queria que a pessoa entrasse bem e, às vezes, até perdesse o medo por aqui e que saíssem a sorrir, sem medo, feliz por essa conquista."
+    },
+    {
+      "id": "N03",
+      "capitulo": "Primeiro espaço",
+      "origem_inicio": 360.03333333333336,
+      "origem_fim": 379.76666666666665,
+      "saida_inicio": 27.4,
+      "saida_fim": 47.13333333333333,
+      "motivo": "Do espaço pequenino às três salas; preserva a cronologia narrada.",
+      "texto_transcricao": "O meu primeiro espaço foi dentro de um outro espaço, um espaço muito pequenininho. Foi aí que tudo começou. Dois anos e meio ou três depois, passei para a clínica anterior. Comecei com uma sala, depois com outra, e ao final estávamos com três salas."
+    },
+    {
+      "id": "N04",
+      "capitulo": "Primeiro espaço",
+      "origem_inicio": 379.76666666666665,
+      "origem_fim": 384.73333333333335,
+      "saida_inicio": 47.13333333333333,
+      "saida_fim": 52.1,
+      "motivo": "A imagem concreta do dinossauro que não cabia dá personalidade à história.",
+      "texto_transcricao": "Aí tentamos colocar lá o nosso amigo dinossauro, mas ele não cabia."
+    },
+    {
+      "id": "N05",
+      "capitulo": "Crescimento",
+      "origem_inicio": 399.03333333333336,
+      "origem_fim": 427.6666666666667,
+      "saida_inicio": 52.1,
+      "saida_fim": 80.73333333333333,
+      "motivo": "Sala lúdica, acolhimento e ideias que já não cabiam no espaço.",
+      "texto_transcricao": "Agora aqui, temos a sala de odontopediatria completa, com tudo o que a criança precisa, com muita parte lúdica envolvida. Desde o primeiro espaço, Tudo foi pensado ao detalhe para que o bem -estar e o acolhimento das crianças e das suas famílias fossem exemplar. Lá era pequeno, mas sempre muito muito acolhedor. Eu tinha muitas ideias que não cabiam naquele espaço."
+    },
+    {
+      "id": "N06",
+      "capitulo": "Confiança",
+      "origem_inicio": 441.26666666666665,
+      "origem_fim": 446.8666666666667,
+      "saida_inicio": 80.73333333333333,
+      "saida_fim": 86.33333333333333,
+      "motivo": "Frase completa sobre ganhar a confiança da família.",
+      "texto_transcricao": "Tratar uma criança é, antes de tudo, ganhar a confiança da sua família."
+    },
+    {
+      "id": "N07",
+      "capitulo": "Vínculo",
+      "origem_inicio": 113.33333333333333,
+      "origem_fim": 122.36666666666666,
+      "saida_inicio": 86.33333333333333,
+      "saida_fim": 95.36666666666666,
+      "motivo": "Vínculo com as crianças desde antes do nascimento; corta a autocorreção posterior.",
+      "texto_transcricao": "Ver crescer as crianças que eu acompanho é um privilégio. É mesmo muito bom. Há crianças que eu conheci mesmo antes do nascimento"
+    },
+    {
+      "id": "N08",
+      "capitulo": "Vínculo",
+      "origem_inicio": 125.53333333333333,
+      "origem_fim": 132.83333333333334,
+      "saida_inicio": 95.36666666666666,
+      "saida_fim": 102.66666666666666,
+      "motivo": "Liga ao presente das crianças já adultas, sem a repetição sobre o nascimento.",
+      "texto_transcricao": "E que hoje já estão na universidade, já casadas, e já trazem os seus filhos."
+    },
+    {
+      "id": "N09",
+      "capitulo": "Vínculo",
+      "origem_inicio": 136.83333333333334,
+      "origem_fim": 141.96666666666667,
+      "saida_inicio": 102.66666666666667,
+      "saida_fim": 107.80000000000001,
+      "motivo": "Conclusão sobre fazer parte da história da família; corta reconhecimento incerto anterior.",
+      "texto_transcricao": "Fiz parte da história daquela família e isso não tem preço."
+    },
+    {
+      "id": "N10",
+      "capitulo": "Demanda das famílias",
+      "origem_inicio": 148.93333333333334,
+      "origem_fim": 157.16666666666666,
+      "saida_inicio": 107.8,
+      "saida_fim": 116.03333333333333,
+      "motivo": "Os pais perguntavam se também podiam ser atendidos.",
+      "texto_transcricao": "Muitas vezes eu. Começava a atender a criança, o pai me perguntava se também podia atendê -los."
+    },
+    {
+      "id": "N11",
+      "capitulo": "Demanda das famílias",
+      "origem_inicio": 564.6666666666666,
+      "origem_fim": 577.2333333333333,
+      "saida_inicio": 116.03333333333333,
+      "saida_fim": 128.6,
+      "motivo": "Pedidos por mais espaço e crescimento aos poucos.",
+      "texto_transcricao": "Várias vezes, muitos pacientes diziam, doutora, precisava de mais um espaço, podia ter aqui mais aquilo, mais aquela outra coisa, e aí fomos crescendo aos pouquinhos."
+    },
+    {
+      "id": "N12",
+      "capitulo": "Decisão de crescer",
+      "origem_inicio": 601.9333333333333,
+      "origem_fim": 611.4666666666667,
+      "saida_inicio": 128.6,
+      "saida_fim": 138.13333333333333,
+      "motivo": "Outras valências e colegas para o público que crescia; corta reinícios posteriores.",
+      "texto_transcricao": "E eu pensei de criar outras valências e de ter outros colegas para atender esse público que estava a ficar mais velho."
+    },
+    {
+      "id": "N13",
+      "capitulo": "Decisão de crescer",
+      "origem_inicio": 635.0333333333333,
+      "origem_fim": 652.7333333333333,
+      "saida_inicio": 138.13333333333333,
+      "saida_fim": 155.83333333333331,
+      "motivo": "Por que continuar a cuidar da criança depois de crescer; a escuta como razão da decisão.",
+      "texto_transcricao": "Não fazia sentido cuidar de uma criança durante anos e depois deixá -la à porta quando crescesse. E isso nunca aconteceu. A decisão de crescer nasceu daí - da escuta da famílias."
+    },
+    {
+      "id": "N14",
+      "capitulo": "Preservar a essência",
+      "origem_inicio": 216.0,
+      "origem_fim": 235.8,
+      "saida_inicio": 155.83333333333334,
+      "saida_fim": 175.63333333333335,
+      "motivo": "Preocupação com a essência e contraste entre espaço pequeno e clínica maior.",
+      "texto_transcricao": "A minha maior preocupação era não perder a minha essência. Esse sempre foi um sítio pensado para que as crianças se sentissem em casa e as suas famílias também. Só que antes de uma forma muito pequena. Agora é uma clínica muito maior."
+    },
+    {
+      "id": "N15",
+      "capitulo": "Preservar a essência",
+      "origem_inicio": 235.8,
+      "origem_fim": 246.96666666666667,
+      "saida_inicio": 175.63333333333333,
+      "saida_fim": 186.79999999999998,
+      "motivo": "Receio de uma clínica igual às outras e a regra para crescer.",
+      "texto_transcricao": "Sempre tive receio de que, ao crescer, ficássemos com uma clínica igual às outras. Sem diferencial. Por isso, a regra sempre foi a mesma."
+    },
+    {
+      "id": "N16",
+      "capitulo": "Preservar a essência",
+      "origem_inicio": 246.96666666666667,
+      "origem_fim": 260.73333333333335,
+      "saida_inicio": 186.8,
+      "saida_fim": 200.5666666666667,
+      "motivo": "Carinho e atendimento humano como fio condutor.",
+      "texto_transcricao": "Podemos crescer em tudo, menos no carinho com o que recebemos cada pessoa. na forma humana de atender cada um dos meus pequeninos, cada família."
+    },
+    {
+      "id": "N17",
+      "capitulo": "Desafios",
+      "origem_inicio": 692.1666666666666,
+      "origem_fim": 699.4333333333333,
+      "saida_inicio": 200.56666666666666,
+      "saida_fim": 207.83333333333334,
+      "motivo": "Obras desafiadoras; encerra antes da explicação interrompida.",
+      "texto_transcricao": "Eu não chamo esse momento difícil, chamo ele desafiador. As obras foram muito, mas muito desafiadoras."
+    },
+    {
+      "id": "N18",
+      "capitulo": "Desafios",
+      "origem_inicio": 711.1666666666666,
+      "origem_fim": 713.9666666666667,
+      "saida_inicio": 207.83333333333334,
+      "saida_fim": 210.63333333333335,
+      "motivo": "Investimento; mantém a borda indicada anteriormente pelo usuário.",
+      "texto_transcricao": "O investimento também foi um desafio bem grande."
+    },
+    {
+      "id": "N19",
+      "capitulo": "Desafios",
+      "origem_inicio": 722.0333333333333,
+      "origem_fim": 729.8333333333334,
+      "saida_inicio": 210.63333333333333,
+      "saida_fim": 218.43333333333334,
+      "motivo": "Peso emocional da mudança; mantém a borda anteriormente indicada.",
+      "texto_transcricao": "Dormia, pensava, chorava, repensava, porque era mesmo muito, muito cansativo e muito desafiador."
+    },
+    {
+      "id": "N20",
+      "capitulo": "Preparar a clínica",
+      "origem_inicio": 730.2333333333333,
+      "origem_fim": 747.0666666666667,
+      "saida_inicio": 218.43333333333334,
+      "saida_fim": 235.26666666666668,
+      "motivo": "Crescimento da equipa, salas, colegas e equipamentos.",
+      "texto_transcricao": "A clínica ia crescer e passar para um espaço maior. A equipe toda tinha que crescer também. Mais salas, mais lugares específicos para as crianças, colegas com experiência em adultos. Equipamentos novos para tratar com mais conforto"
+    },
+    {
+      "id": "N21",
+      "capitulo": "Equipa",
+      "origem_inicio": 771.7666666666667,
+      "origem_fim": 779.5,
+      "saida_inicio": 235.26666666666668,
+      "saida_fim": 243.0,
+      "motivo": "Reconhecer a equipa e que sozinha não teria chegado; borda do usuário.",
+      "texto_transcricao": "E hoje estamos aqui todos. Sozinha eu não tinha chegado aqui. Com eles cheguei."
+    },
+    {
+      "id": "N22",
+      "capitulo": "Equipa",
+      "origem_inicio": 1128.1666666666667,
+      "origem_fim": 1140.8333333333333,
+      "saida_inicio": 243.0,
+      "saida_fim": 255.66666666666666,
+      "motivo": "Dedicação de quem cuida das crianças e dos adultos; resposta completa contextualiza a palavra inicial.",
+      "texto_transcricao": "Dedicação, porque cada pessoa dessa equipa trata as crianças e os adultos como se fossem seus. E isso não se ensina, foi isso que me trouxe até aqui."
+    },
+    {
+      "id": "N23",
+      "capitulo": "Novo espaço",
+      "origem_inicio": 506.73333333333335,
+      "origem_fim": 525.5333333333333,
+      "saida_inicio": 255.66666666666666,
+      "saida_fim": 274.46666666666664,
+      "motivo": "Cultura antimedo e espaços acolhedores; omite tentativas interrompidas anteriores.",
+      "texto_transcricao": "Na clínica anterior já tínhamos esse cuidado, mas aqui tivemos um cuidado muito maior com esse. Com essa cultura antimedo. Criamos vários espaços para que as pessoas não sentissem medo, muito menos uma criança. e para que todos se sentissem acolhidos como num hotel."
+    },
+    {
+      "id": "N24",
+      "capitulo": "Integração",
+      "origem_inicio": 170.83333333333334,
+      "origem_fim": 189.1,
+      "saida_inicio": 274.46666666666664,
+      "saida_fim": 292.7333333333333,
+      "motivo": "O que passou a ser possível integrar com outras especialidades.",
+      "texto_transcricao": "Na clínica anterior, já atendimos crianças e adultos, mas nesse novo espaço temos um lugar muito mais direcionado. e conseguimos trabalhar de uma forma muito mais integrada com outras especialidades que antes eu não conseguia juntar."
+    },
+    {
+      "id": "N25",
+      "capitulo": "Integração",
+      "origem_inicio": 955.6666666666666,
+      "origem_fim": 972.5666666666667,
+      "saida_inicio": 292.73333333333335,
+      "saida_fim": 309.6333333333333,
+      "motivo": "Desenvolve o significado prático da atenção integrada.",
+      "texto_transcricao": "Essa mesma atenção é agora muito mais integrada. Consigo juntar a minha especialidade com outras, com tranquilidade, no mesmo espaço e ter. uma relação melhor com cada família."
+    },
+    {
+      "id": "N26",
+      "capitulo": "Cena da família",
+      "origem_inicio": 875.2,
+      "origem_fim": 908.6,
+      "saida_inicio": 309.6333333333333,
+      "saida_fim": 343.0333333333333,
+      "motivo": "Pais e filhos no mesmo espaço/horário, orgulho e benefício concreto para a rotina.",
+      "texto_transcricao": "Hoje, quando vejo pais e filhos na sala de espera à espera da consulta, a criança entra para mim e o pai ou a mãe entram para um dos meus outros colegas. Eu fico mesmo muito feliz e orgulhosa daquilo que construímos. Às vezes vem para a medicina dentária, às vezes vem para outras especialidades, mas vem os dois. e aproveitam o tempo no mesmo espaço, muitas vezes no mesmo horário. Fazem -se duas consultas, de uma forma muito mais dinâmica para essa família."
+    },
+    {
+      "id": "N27",
+      "capitulo": "Continuidade",
+      "origem_inicio": 976.9666666666667,
+      "origem_fim": 992.8333333333334,
+      "saida_inicio": 343.03333333333336,
+      "saida_fim": 358.90000000000003,
+      "motivo": "Mesma atenção da infância à vida adulta; mantém correção de pais já documentada.",
+      "texto_transcricao": "A mesma atenção agora para toda a família. Quem nos conhece em criança pode continuar conosco e os pais também. Do primeiro dentinho ao sorriso de adulto, no mesmo sítio."
+    },
+    {
+      "id": "N28",
+      "capitulo": "Evolução profissional",
+      "origem_inicio": 1057.6333333333334,
+      "origem_fim": 1070.5,
+      "saida_inicio": 358.9,
+      "saida_fim": 371.76666666666665,
+      "motivo": "Especialização degrau a degrau e método em desenvolvimento; preserva o caráter pessoal do relato.",
+      "texto_transcricao": "Fui me especializando degrau a degrau até chegar a esta vertente que é o método Respira e Cresce e que ainda tem muito para ser desenvolvido."
+    },
+    {
+      "id": "N29",
+      "capitulo": "Nova fase",
+      "origem_inicio": 1148.7666666666667,
+      "origem_fim": 1166.8,
+      "saida_inicio": 371.76666666666665,
+      "saida_fim": 389.8,
+      "motivo": "Continuidade de uma história e crescimento organizado, sem começar do zero.",
+      "texto_transcricao": "Crescimento, porque não começamos do zero. Estamos a dar continuidade a uma história de uma forma muito maior. com muito mais especialidades e agora num espaço todo pensado e organizado para receber as pessoas de forma integrada."
+    },
+    {
+      "id": "N30",
+      "capitulo": "Casa",
+      "origem_inicio": 1094.7666666666667,
+      "origem_fim": 1113.7666666666667,
+      "saida_inicio": 389.8,
+      "saida_fim": 408.8,
+      "motivo": "Casa e acolhimento pelo nome como fecho emocional.",
+      "texto_transcricao": "Casa. É a minha casa porque é aqui que passo a maior parte dos meus dias. É aqui que eu quero que a minha família se sinta ao entrar, que chegou a um sítio onde é conhecida pelo nome, onde é acolhida, entendida e compreendida."
+    },
+    {
+      "id": "N31",
+      "capitulo": "Gratidão",
+      "origem_inicio": 1183.4666666666667,
+      "origem_fim": 1198.0333333333333,
+      "saida_inicio": 408.8,
+      "saida_fim": 423.3666666666667,
+      "motivo": "Agradecimento às famílias; tempo de atuação requer confirmação antes de publicação.",
+      "texto_transcricao": "Gratidão, gratidão total, porque nos confiaram e continuam a confiar os seus filhos há mais de 22 anos. E a confiança é a coisa mais bonita que alguém pode dar."
+    },
+    {
+      "id": "N32",
+      "capitulo": "Gratidão",
+      "origem_inicio": 1234.7333333333333,
+      "origem_fim": 1237.8666666666666,
+      "saida_inicio": 423.3666666666667,
+      "saida_fim": 426.5,
+      "motivo": "Obrigado por crescerem conosco, fecho já pedido pelo usuário.",
+      "texto_transcricao": "Obrigado por crescerem conosco."
+    }
+  ]
+}

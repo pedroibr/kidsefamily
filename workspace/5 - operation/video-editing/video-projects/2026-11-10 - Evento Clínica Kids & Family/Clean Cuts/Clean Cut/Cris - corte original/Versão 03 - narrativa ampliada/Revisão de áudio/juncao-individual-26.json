@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7SiDVy5tRsxTz6G1rjic7QGUPpz",
+  "object": "chat.completion",
+  "created": 1794422152,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N25_N26\", \"palavras_antes\": \"melhor com cada família\", \"palavras_depois\": \"Hoje quando vejo pais e filhos na sala de espera\", \"diagnostico\": \"ok\", \"motivo\": \"A transição soa natural e gramaticalmente fluida, sem corte no meio de palavra ou ruído estranhos.\", \"confianca\": \"alta\", \"acao_sugerida\": \"Nenhuma ação necessária\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 99,
+    "total_tokens": 434,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 99
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

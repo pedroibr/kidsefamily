@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7Sbyrp6pvEZVMk3CmkVVfbeur3c",
+  "object": "chat.completion",
+  "created": 1794422145,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"id\": \"N14_N15\", \"palavras_antes\": \"era, agora é\", \"palavras_depois\": \"uma clínica muito maior, sempre tive receio de que ao crescer ficasse mais\", \"diagnostico\": \"ok\", \"motivo\": \"A transição entre as frases soa natural e sem cortes fonéticos ou gramaticais.\", \"confianca\": \"alta\", \"acao_sugerida\": \"nenhuma ação necessária\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 97,
+    "total_tokens": 432,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 80,
+      "text_tokens": 255,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 97
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

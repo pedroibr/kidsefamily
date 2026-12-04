@@ -1,0 +1,280 @@
+{
+  "name": "Cris - clean cut - revisão ampliada",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "tracks": [
+    {
+      "type": "video",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+          "start": 0,
+          "duration": 1395.366667
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Seleção - ordem narrativa no início de cada texto",
+      "items": [
+        {
+          "text": "N07 · Vínculo\nVer crescer as crianças que eu acompanho é um privilégio. É mesmo muito bom. Há crianças que eu conheci mesmo antes do nascimento",
+          "start": 113.33333333333333,
+          "duration": 9.033333333333331,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N08 · Vínculo\nE que hoje já estão na universidade, já casadas, e já trazem os seus filhos.",
+          "start": 125.53333333333333,
+          "duration": 7.300000000000011,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N09 · Vínculo\nFiz parte da história daquela família e isso não tem preço.",
+          "start": 136.83333333333334,
+          "duration": 5.133333333333326,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N10 · Demanda das famílias\nMuitas vezes eu. Começava a atender a criança, o pai me perguntava se também podia atendê -los.",
+          "start": 148.93333333333334,
+          "duration": 8.23333333333332,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N24 · Integração\nNa clínica anterior, já atendimos crianças e adultos, mas nesse novo espaço temos um lugar muito mais direcionado. e conseguimos trabalhar de uma forma muito mais integrada com outras especialidades que antes eu não conseguia juntar.",
+          "start": 170.83333333333334,
+          "duration": 18.26666666666665,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N14 · Preservar a essência\nA minha maior preocupação era não perder a minha essência. Esse sempre foi um sítio pensado para que as crianças se sentissem em casa e as suas famílias também. Só que antes de uma forma muito pequena. Agora é uma clínica muito maior.",
+          "start": 216.0,
+          "duration": 19.80000000000001,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N15 · Preservar a essência\nSempre tive receio de que, ao crescer, ficássemos com uma clínica igual às outras. Sem diferencial. Por isso, a regra sempre foi a mesma.",
+          "start": 235.8,
+          "duration": 11.166666666666657,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N16 · Preservar a essência\nPodemos crescer em tudo, menos no carinho com o que recebemos cada pessoa. na forma humana de atender cada um dos meus pequeninos, cada família.",
+          "start": 246.96666666666667,
+          "duration": 13.76666666666668,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N01 · Origem\nQuando comecei em Portugal há 26 anos, eu queria uma coisa simples. Queria que a ida ao dentista deixasse de ser com medo para que as crianças e os adultos tivessem um clima bom.",
+          "start": 277.6666666666667,
+          "duration": 14.599999999999966,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N02 · Origem\nEu queria que a pessoa entrasse bem e, às vezes, até perdesse o medo por aqui e que saíssem a sorrir, sem medo, feliz por essa conquista.",
+          "start": 347.23333333333335,
+          "duration": 12.800000000000011,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N03 · Primeiro espaço\nO meu primeiro espaço foi dentro de um outro espaço, um espaço muito pequenininho. Foi aí que tudo começou. Dois anos e meio ou três depois, passei para a clínica anterior. Comecei com uma sala, depois com outra, e ao final estávamos com três salas.",
+          "start": 360.03333333333336,
+          "duration": 19.73333333333329,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N04 · Primeiro espaço\nAí tentamos colocar lá o nosso amigo dinossauro, mas ele não cabia.",
+          "start": 379.76666666666665,
+          "duration": 4.966666666666697,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N05 · Crescimento\nAgora aqui, temos a sala de odontopediatria completa, com tudo o que a criança precisa, com muita parte lúdica envolvida. Desde o primeiro espaço, Tudo foi pensado ao detalhe para que o bem -estar e o acolhimento das crianças e das suas famílias fossem exemplar. Lá era pequeno, mas sempre muito muito acolhedor. Eu tinha muitas ideias que não cabiam naquele espaço.",
+          "start": 399.03333333333336,
+          "duration": 28.633333333333326,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N06 · Confiança\nTratar uma criança é, antes de tudo, ganhar a confiança da sua família.",
+          "start": 441.26666666666665,
+          "duration": 5.600000000000023,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N23 · Novo espaço\nNa clínica anterior já tínhamos esse cuidado, mas aqui tivemos um cuidado muito maior com esse. Com essa cultura antimedo. Criamos vários espaços para que as pessoas não sentissem medo, muito menos uma criança. e para que todos se sentissem acolhidos como num hotel.",
+          "start": 506.73333333333335,
+          "duration": 18.799999999999955,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N11 · Demanda das famílias\nVárias vezes, muitos pacientes diziam, doutora, precisava de mais um espaço, podia ter aqui mais aquilo, mais aquela outra coisa, e aí fomos crescendo aos pouquinhos.",
+          "start": 564.6666666666666,
+          "duration": 12.56666666666672,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N12 · Decisão de crescer\nE eu pensei de criar outras valências e de ter outros colegas para atender esse público que estava a ficar mais velho.",
+          "start": 601.9333333333333,
+          "duration": 9.533333333333417,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N13 · Decisão de crescer\nNão fazia sentido cuidar de uma criança durante anos e depois deixá -la à porta quando crescesse. E isso nunca aconteceu. A decisão de crescer nasceu daí - da escuta da famílias.",
+          "start": 635.0333333333333,
+          "duration": 17.700000000000045,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N17 · Desafios\nEu não chamo esse momento difícil, chamo ele desafiador. As obras foram muito, mas muito desafiadoras.",
+          "start": 692.1666666666666,
+          "duration": 7.2666666666666515,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N18 · Desafios\nO investimento também foi um desafio bem grande.",
+          "start": 711.1666666666666,
+          "duration": 2.800000000000068,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N19 · Desafios\nDormia, pensava, chorava, repensava, porque era mesmo muito, muito cansativo e muito desafiador.",
+          "start": 722.0333333333333,
+          "duration": 7.800000000000068,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N20 · Preparar a clínica\nA clínica ia crescer e passar para um espaço maior. A equipe toda tinha que crescer também. Mais salas, mais lugares específicos para as crianças, colegas com experiência em adultos. Equipamentos novos para tratar com mais conforto",
+          "start": 730.2333333333333,
+          "duration": 16.83333333333337,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N21 · Equipa\nE hoje estamos aqui todos. Sozinha eu não tinha chegado aqui. Com eles cheguei.",
+          "start": 771.7666666666667,
+          "duration": 7.7333333333333485,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N26 · Cena da família\nHoje, quando vejo pais e filhos na sala de espera à espera da consulta, a criança entra para mim e o pai ou a mãe entram para um dos meus outros colegas. Eu fico mesmo muito feliz e orgulhosa daquilo que construímos. Às vezes vem para a medicina dentária, às vezes vem para outras especialidades, mas vem os dois. e aproveitam o tempo no mesmo espaço, muitas vezes no mesmo horário. Fazem -se duas consultas, de uma forma muito mais dinâmica para essa família.",
+          "start": 875.2,
+          "duration": 33.39999999999998,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N25 · Integração\nEssa mesma atenção é agora muito mais integrada. Consigo juntar a minha especialidade com outras, com tranquilidade, no mesmo espaço e ter. uma relação melhor com cada família.",
+          "start": 955.6666666666666,
+          "duration": 16.90000000000009,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N27 · Continuidade\nA mesma atenção agora para toda a família. Quem nos conhece em criança pode continuar conosco e os pais também. Do primeiro dentinho ao sorriso de adulto, no mesmo sítio.",
+          "start": 976.9666666666667,
+          "duration": 15.866666666666674,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N28 · Evolução profissional\nFui me especializando degrau a degrau até chegar a esta vertente que é o método Respira e Cresce e que ainda tem muito para ser desenvolvido.",
+          "start": 1057.6333333333334,
+          "duration": 12.86666666666656,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N30 · Casa\nCasa. É a minha casa porque é aqui que passo a maior parte dos meus dias. É aqui que eu quero que a minha família se sinta ao entrar, que chegou a um sítio onde é conhecida pelo nome, onde é acolhida, entendida e compreendida.",
+          "start": 1094.7666666666667,
+          "duration": 19.0,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N22 · Equipa\nDedicação, porque cada pessoa dessa equipa trata as crianças e os adultos como se fossem seus. E isso não se ensina, foi isso que me trouxe até aqui.",
+          "start": 1128.1666666666667,
+          "duration": 12.666666666666515,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N29 · Nova fase\nCrescimento, porque não começamos do zero. Estamos a dar continuidade a uma história de uma forma muito maior. com muito mais especialidades e agora num espaço todo pensado e organizado para receber as pessoas de forma integrada.",
+          "start": 1148.7666666666667,
+          "duration": 18.033333333333303,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N31 · Gratidão\nGratidão, gratidão total, porque nos confiaram e continuam a confiar os seus filhos há mais de 22 anos. E a confiança é a coisa mais bonita que alguém pode dar.",
+          "start": 1183.4666666666667,
+          "duration": 14.566666666666606,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        },
+        {
+          "text": "N32 · Gratidão\nObrigado por crescerem conosco.",
+          "start": 1234.7333333333333,
+          "duration": 3.133333333333212,
+          "fontSize": 7,
+          "color": "#FFFFFF",
+          "y": -0.65
+        }
+      ]
+    }
+  ]
+}

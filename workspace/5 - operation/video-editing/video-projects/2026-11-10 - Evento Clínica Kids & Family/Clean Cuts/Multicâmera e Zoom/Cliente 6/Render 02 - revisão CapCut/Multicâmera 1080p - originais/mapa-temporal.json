@@ -1,0 +1,419 @@
+{
+  "projeto_original_mapa_multicamera": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Cliente 6/Render 02 - revisão CapCut/Multicâmera - revisão áudio/mapa-execucao.json",
+  "projeto_original_mapa_cortes": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Clean Cut/Cliente 6/Render 02 - revisão CapCut/mapa-temporal.json",
+  "fontes_cameras": {
+    "camera-1": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/03 - Clientes/arq2 - v2 - Cliente/Video/1_CAMERA 1.mp4",
+    "camera-2": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/03 - Clientes/arq2 - v2 - Cliente/Video/2_CAMERA 2.mp4"
+  },
+  "fonte_audio": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6.mp4",
+  "ajustes_audio": {
+    "adiantamento_s": 0,
+    "primeira_ocorrencia_ganho_db": 0
+  },
+  "fps": 30,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 415,
+      "frames": 415,
+      "source_frame_start": 1395,
+      "camera_frame_start": 1395,
+      "camera_frame_end": 1810,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 415,
+      "out_end": 609,
+      "frames": 194,
+      "source_frame_start": 1845,
+      "camera_frame_start": 1845,
+      "camera_frame_end": 2039,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 609,
+      "out_end": 801,
+      "frames": 192,
+      "source_frame_start": 2139,
+      "camera_frame_start": 2139,
+      "camera_frame_end": 2331,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 801,
+      "out_end": 1161,
+      "frames": 360,
+      "source_frame_start": 2727,
+      "camera_frame_start": 2727,
+      "camera_frame_end": 3087,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 4,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1161,
+      "out_end": 1558,
+      "frames": 397,
+      "source_frame_start": 3087,
+      "camera_frame_start": 3087,
+      "camera_frame_end": 3484,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 4,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 1558,
+      "out_end": 1920,
+      "frames": 362,
+      "source_frame_start": 4026,
+      "camera_frame_start": 4026,
+      "camera_frame_end": 4388,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 5,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1920,
+      "out_end": 2271,
+      "frames": 351,
+      "source_frame_start": 4388,
+      "camera_frame_start": 4388,
+      "camera_frame_end": 4739,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 5,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 2271,
+      "out_end": 2629,
+      "frames": 358,
+      "source_frame_start": 4739,
+      "camera_frame_start": 4739,
+      "camera_frame_end": 5097,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 6,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 2629,
+      "out_end": 2893,
+      "frames": 264,
+      "source_frame_start": 5121,
+      "camera_frame_start": 5121,
+      "camera_frame_end": 5385,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 7,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 2893,
+      "out_end": 3107,
+      "frames": 214,
+      "source_frame_start": 5385,
+      "camera_frame_start": 5385,
+      "camera_frame_end": 5599,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 7,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 3107,
+      "out_end": 3883,
+      "frames": 776,
+      "source_frame_start": 6548,
+      "camera_frame_start": 6548,
+      "camera_frame_end": 7324,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 8,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 3883,
+      "out_end": 4318,
+      "frames": 435,
+      "source_frame_start": 7324,
+      "camera_frame_start": 7324,
+      "camera_frame_end": 7759,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 8,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 4318,
+      "out_end": 4704,
+      "frames": 386,
+      "source_frame_start": 8670,
+      "camera_frame_start": 8670,
+      "camera_frame_end": 9056,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 9,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 4704,
+      "out_end": 4978,
+      "frames": 274,
+      "source_frame_start": 9056,
+      "camera_frame_start": 9056,
+      "camera_frame_end": 9330,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 9,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 4978,
+      "out_end": 5279,
+      "frames": 301,
+      "source_frame_start": 9330,
+      "camera_frame_start": 9330,
+      "camera_frame_end": 9631,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 9,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 5279,
+      "out_end": 5742,
+      "frames": 463,
+      "source_frame_start": 10220,
+      "camera_frame_start": 10220,
+      "camera_frame_end": 10683,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 10,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 5742,
+      "out_end": 5923,
+      "frames": 181,
+      "source_frame_start": 10776,
+      "camera_frame_start": 10776,
+      "camera_frame_end": 10957,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 11,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 5923,
+      "out_end": 6312,
+      "frames": 389,
+      "source_frame_start": 10957,
+      "camera_frame_start": 10957,
+      "camera_frame_end": 11346,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 11,
+      "reason": "enquadramento padrão do plano"
+    }
+  ],
+  "ocorrencias_audio": [
+    {
+      "id": 1,
+      "origem_inicio": 46.5,
+      "origem_fim": 60.333333333333336,
+      "saida_inicio": 0,
+      "saida_fim": 13.833333333333336,
+      "quadros": [
+        1395,
+        1810
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 61.5,
+      "origem_fim": 67.96666666666667,
+      "saida_inicio": 13.833333333333334,
+      "saida_fim": 20.299999999999997,
+      "quadros": [
+        1845,
+        2039
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 71.3,
+      "origem_fim": 77.7,
+      "saida_inicio": 20.3,
+      "saida_fim": 26.700000000000003,
+      "quadros": [
+        2139,
+        2331
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 90.9,
+      "origem_fim": 116.13333333333334,
+      "saida_inicio": 26.700000000000003,
+      "saida_fim": 51.93333333333334,
+      "quadros": [
+        2727,
+        3484
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 134.2,
+      "origem_fim": 157.96666666666667,
+      "saida_inicio": 51.93333333333334,
+      "saida_fim": 75.70000000000002,
+      "quadros": [
+        4026,
+        4739
+      ]
+    },
+    {
+      "id": 6,
+      "origem_inicio": 157.96666666666667,
+      "origem_fim": 169.9,
+      "saida_inicio": 75.7,
+      "saida_fim": 87.63333333333335,
+      "quadros": [
+        4739,
+        5097
+      ]
+    },
+    {
+      "id": 7,
+      "origem_inicio": 170.7,
+      "origem_fim": 186.63333333333333,
+      "saida_inicio": 87.63333333333334,
+      "saida_fim": 103.56666666666666,
+      "quadros": [
+        5121,
+        5599
+      ]
+    },
+    {
+      "id": 8,
+      "origem_inicio": 218.26666666666668,
+      "origem_fim": 258.6333333333333,
+      "saida_inicio": 103.56666666666668,
+      "saida_fim": 143.9333333333333,
+      "quadros": [
+        6548,
+        7759
+      ]
+    },
+    {
+      "id": 9,
+      "origem_inicio": 289.0,
+      "origem_fim": 321.03333333333336,
+      "saida_inicio": 143.93333333333334,
+      "saida_fim": 175.9666666666667,
+      "quadros": [
+        8670,
+        9631
+      ]
+    },
+    {
+      "id": 10,
+      "origem_inicio": 340.6666666666667,
+      "origem_fim": 356.1,
+      "saida_inicio": 175.96666666666667,
+      "saida_fim": 191.40000000000003,
+      "quadros": [
+        10220,
+        10683
+      ]
+    },
+    {
+      "id": 11,
+      "origem_inicio": 359.2,
+      "origem_fim": 378.2,
+      "saida_inicio": 191.4,
+      "saida_fim": 210.40000000000003,
+      "quadros": [
+        10776,
+        11346
+      ]
+    }
+  ],
+  "verificacao_ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "duration": "210.400000",
+        "nb_frames": "6312"
+      },
+      {
+        "codec_type": "audio",
+        "duration": "210.400000",
+        "nb_frames": "9864"
+      }
+    ],
+    "format": {
+      "duration": "210.400000"
+    }
+  },
+  "observacao": "Fontes originais 1080p; edição recreada conforme mapa. Revisão audiovisual e sincronia pendentes.",
+  "arquivo_resultado": "Cliente 6 - clean cut multicamera - 1080p - originais.mp4",
+  "sha256_resultado": "4741937b81f9d2244abef6e2b0955ba1472454ed5057c1450b1218a4fec44de5",
+  "caminho_anterior_downloads": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente 6/Cliente 6 - clean cut multicamera - original.mp4",
+  "caminho_armazenamento_2026-11-28": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente 6/Cliente 6 - clean cut multicamera - original.mp4",
+  "caminho_anterior_pasta_projeto": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Cliente 6/Render 02 - revisão CapCut/Multicâmera 1080p - originais/Cliente 6 - clean cut multicamera - 1080p - originais.mp4",
+  "arquivo_resultado_no_projeto": "removido a pedido do usuário; cópia de Downloads verificada por SHA-256"
+}

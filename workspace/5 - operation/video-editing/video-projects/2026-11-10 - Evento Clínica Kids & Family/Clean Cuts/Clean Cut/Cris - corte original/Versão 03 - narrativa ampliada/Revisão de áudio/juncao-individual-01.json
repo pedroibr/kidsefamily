@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7ST1jU22QEl63AITwNeawSgmSwO",
+  "object": "chat.completion",
+  "created": 1794422137,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "json\n[  \n  {  \n    \"id\": \"INICIO\",  \n    \"palavras_antes\": \"\",  \n    \"palavras_depois\": \"Quando comecei em Portugal, há 26 anos, eu queria uma coisa simples. Queria que a ida...\",  \n    \"diagnostico\": \"ok\",  \n    \"motivo\": \"O início está claro e coerente, sem corte fonético ou gramatical aparente.\",  \n    \"confianca\": \"alta\",  \n    \"acao_sugerida\": \"nenhuma\"  \n  }  \n]",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 323,
+    "completion_tokens": 118,
+    "total_tokens": 441,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 70,
+      "text_tokens": 253,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 118
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

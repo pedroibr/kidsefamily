@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7SCNBrmrgPiAlvrkwgbB6k01Src",
+  "object": "chat.completion",
+  "created": 1794422120,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "[ \n  {\n    \"id\": \"N24_N25\",\n    \"palavras_antes\": \"antes eu não conseguia juntar\",\n    \"palavras_depois\": \"Essa mesma tensão é agora muito mais integrada\",\n    \"diagnostico\": \"ok\",\n    \"motivo\": \"A transição parece natural e semanticamente coerente\",\n    \"confianca\": \"alta\",\n    \"acao_sugerida\": \"nenhuma\"\n  },\n  {\n    \"id\": \"N25_N26\",\n    \"palavras_antes\": \"Melhor com cada família\",\n    \"palavras_depois\": \"Hoje quando vejo pais e filhos na sala de espera\",\n    \"diagnostico\": \"ok\",\n    \"motivo\": \"A junção não apresenta corte fonético ou gramatical\",\n    \"confianca\": \"alta\",\n    \"acao_sugerida\": \"nenhuma\"\n  },\n  {\n    \"id\": \"N26_N27\",\n    \"palavras_antes\": \"de uma forma muito mais dinâmica para essa família\",\n    \"palavras_depois\": \"A mesma tensão agora para toda a família\",\n    \"diagnostico\": \"ok\",\n    \"motivo\": \"As frases se encadeiam de forma coerente\",\n    \"confianca\": \"alta\",\n    \"acao_sugerida\": \"nenhuma\"\n  },\n  {\n    \"id\": \"N27_N28\",\n    \"palavras_antes\": \"sorriso de adulto há um no mesmo sítio\",\n    \"palavras_depois\": \"Fui me especializando degrau a degrau até\",\n    \"diagnostico\": \"ok\",\n    \"motivo\": \"Sem indício de corte abrupto, sentido preservado\",\n    \"confianca\": \"alta\",\n    \"acao_sugerida\": \"nenhuma\"\n  },\n  {\n    \"id\": \"N28_N29\",\n    \"palavras_antes\": \"e que ainda tem muito para ser desenvolvido\",\n    \"palavras_depois\": \"Crescimento porque não começamos do zero\",\n    \"diagnostico\": \"ok\",\n    \"motivo\": \"Fluxo discursivo compreensível e fluido\",\n    \"confianca\": \"alta\",\n    \"acao_sugerida\": \"nenhuma\"\n  },\n  {\n    \"id\": \"N29_N30\",\n    \"palavras_antes\": \"para receber as pessoas de forma integrada\",\n    \"palavras_depois\": \"Casa é a minha casa porque aqui que passo\",\n    \"diagnostico\": \"ok\",\n    \"motivo\": \"Transição clara sem corte de palavra ou ruído\",\n    \"confianca\": \"alta\",\n    \"acao_sugerida\": \"nenhuma\"\n  }\n]",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 890,
+    "completion_tokens": 575,
+    "total_tokens": 1465,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 480,
+      "text_tokens": 410,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 575
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_595140b928"
+}

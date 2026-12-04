@@ -1,0 +1,209 @@
+{
+  "metodo": "ASR local whisper.cpp base DTW; texto da transcrição anterior, trechos sem correspondência individual agrupados; necessita revisão auditiva",
+  "alteracoes": [
+    {
+      "op": "unido_sem_tempo_individual",
+      "text": "Na"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "pequenina",
+      "asr": "pequena"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "sítio",
+      "asr": "cítio"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "responderam -me",
+      "asr": "responderam-me"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "Cristiane.",
+      "asr": "cristiana."
+    },
+    {
+      "op": "unido_sem_tempo_individual",
+      "text": "à"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "de si",
+      "asr": "desci"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "espera.",
+      "asr": "esperar."
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "sítio",
+      "asr": "cítio"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "que era o",
+      "asr": "Quero"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "procurava,",
+      "asr": "procrava"
+    },
+    {
+      "op": "ignorado_ASR",
+      "text": "vez"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "soubesse acolher,",
+      "asr": "colher,"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "soubesse",
+      "asr": "sou vez se"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "sítio",
+      "asr": "cítio"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "ter",
+      "asr": "terra,"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "vir",
+      "asr": "ouvir"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "ao",
+      "asr": "a"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "dentista,",
+      "asr": "audiência,"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "nervosa",
+      "asr": "nervoso"
+    },
+    {
+      "op": "unido_sem_tempo_individual",
+      "text": "que é"
+    },
+    {
+      "op": "ignorado_ASR",
+      "text": "ela está com"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "cuidado",
+      "asr": "cuidar de"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "lhe",
+      "asr": "a"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "são",
+      "asr": "ilhação"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "dedicados,",
+      "asr": "dedicada"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "disso. Isso é",
+      "asr": "de ser"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "e",
+      "asr": "de"
+    },
+    {
+      "op": "unido_sem_tempo_individual",
+      "text": "-se"
+    },
+    {
+      "op": "ignorado_ASR",
+      "text": "que"
+    },
+    {
+      "op": "unido_sem_tempo_individual",
+      "text": "a"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "saúde",
+      "asr": "souldora"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "oral",
+      "asr": "al"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "estarem",
+      "asr": "estar em"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "a esses",
+      "asr": "presos"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "muito",
+      "asr": "me"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "cansada",
+      "asr": "descansado"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "respira -se",
+      "asr": "respira-se"
+    },
+    {
+      "op": "unido_sem_tempo_individual",
+      "text": ","
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "percebia tempadamente.",
+      "asr": "percebi a tempadamento"
+    },
+    {
+      "op": "unido_sem_tempo_individual",
+      "text": "a"
+    },
+    {
+      "op": "unido_sem_tempo_individual",
+      "text": "de"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "cedo,",
+      "asr": "seja"
+    }
+  ]
+}

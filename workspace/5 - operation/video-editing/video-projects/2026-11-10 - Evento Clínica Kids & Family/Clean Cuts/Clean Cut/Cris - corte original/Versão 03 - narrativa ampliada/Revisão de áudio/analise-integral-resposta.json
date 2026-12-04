@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-Ej7RTzcyWgHzQhM1K0eKZyZ2bF9q6",
+  "object": "chat.completion",
+  "created": 1794422075,
+  "model": "gpt-audio-1.5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"analysis\":  \n\"1) Arco narrativo em 6-10 tópicos:\\n- Ela inicia relatando que chegou a Portugal há 26 anos, com o desejo de mudar a experiência no consultório para que crianças e adultos se sentissem mais confortáveis.\\n- Fala do primeiro espaço onde trabalhou, que era pequeno, e do crescimento gradual até ocupar um espaço maior.\\n- Menciona como sempre buscou tornar o ambiente acolhedor, envolvendo a família das crianças no processo de tratamento.\\n- Destaca a importância de expandir as especialidades e atender também adultos, mantendo o vínculo com pacientes desde a infância.\\n- Comenta sobre a decisão de crescer a partir das sugestões das famílias e a preocupação de não perder a essência humanizada.\\n- Relata os desafios físicos, emocionais e financeiros da expansão, e a dedicação de toda a equipe.\\n- Fala sobre a integração de especialidades em um espaço maior, e a possibilidade de pais e filhos se atenderem juntos.\\n- Ressalta como se especializou, o método “Respire e Cresce” e o desenvolvimento contínuo.\\n- Finaliza posicionando a nova clínica como sua casa, um lugar de acolhimento para as famílias, e manifesta gratidão pela confiança ao longo de 22 anos.\\n\\n2) Avaliação de coerência e edição:\\nA narrativa é coerente e flui de forma cronológica, do início da carreira até o momento atual. Há pequenas repetições de ideias (acolhimento, importância da família) que parecem intencionais, reforçando o conceito central. As pausas soam naturais. Não notei grandes mudanças bruscas de tema sem transição. Em alguns trechos, a voz parece distorcer ligeiramente o volume, mas não há fala propriamente incompleta ou cortada. A reordenação, caso tenha acontecido, não compromete o entendimento. As partes se conectam bem.\\n\\n3) Problemas concretos:\\n- Próximo de 47-52s: leve variação de volume ao falar “Foi aí que tudo começou... Dois anos e meio”. Não chega a inviabilizar a compreensão, gravidade leve. Correção sugerida: equalizar áudio.\\n- Em torno de 155-176s: a frase sobre “tratar uma criança” e “ver crescer” é repetitiva e há uma respiração mais longa, mas a fala completa faz sentido. Gravidade mínima. Sugestão: não precisa cortar, apenas avaliar se a repetição é intencional.\\n- Por volta de 343-359s: a narração apresenta leve aceleração e respiração audível (na parte sobre “obras foram muito desafiadoras”). A compreensão não é prejudicada. Correção sugerida: normalizar volume e ruído.\\nNo geral, não se observam cortes abruptos ou palavras cortadas. As expressões coloquiais, como “é muito bom”, soam naturais.\\n\\n4) Base de clean cut:\\nO áudio é uma boa base para um clean cut porque mantém coerência narrativa e poucos ruídos. Para a edição final, uma escuta humana ainda é necessária para ajustar volumes, ruídos de respiração mais fortes e verificar se alguma repetição deve ser mantida ou cortada para fluidez.\\n\\n5) Escuta do arquivo completo:\\nOuvi integralmente todos os 7min06,5s. Não houve nenhuma parte não analisada.\\n\\nMarcadores das junções:\\n[ {\\\"apos\\\": \\\"N01\\\", \\\"tempo_segundos\\\": 14.6, \\\"proximo\\\": \\\"N02\\\"}, {\\\"apos\\\": \\\"N02\\\", \\\"tempo_segundos\\\": 27.4, \\\"proximo\\\": \\\"N03\\\"}, {\\\"apos\\\": \\\"N03\\\", \\\"tempo_segundos\\\": 47.13333333333333, \\\"proximo\\\": \\\"N04\\\"}, {\\\"apos\\\": \\\"N04\\\", \\\"tempo_segundos\\\": 52.1, \\\"proximo\\\": \\\"N05\\\"}, {\\\"apos\\\": \\\"N05\\\", \\\"tempo_segundos\\\": 80.73333333333333, \\\"proximo\\\": \\\"N06\\\"}, {\\\"apos\\\": \\\"N06\\\", \\\"tempo_segundos\\\": 86.33333333333333, \\\"proximo\\\": \\\"N07\\\"}, {\\\"apos\\\": \\\"N07\\\", \\\"tempo_segundos\\\": 95.36666666666666, \\\"proximo\\\": \\\"N08\\\"}, {\\\"apos\\\": \\\"N08\\\", \\\"tempo_segundos\\\": 102.66666666666666, \\\"proximo\\\": \\\"N09\\\"}, {\\\"apos\\\": \\\"N09\\\", \\\"tempo_segundos\\\": 107.80000000000001, \\\"proximo\\\": \\\"N10\\\"}, {\\\"apos\\\": \\\"N10\\\", \\\"tempo_segundos\\\": 116.03333333333333, \\\"proximo\\\": \\\"N11\\\"}, {\\\"apos\\\": \\\"N11\\\", \\\"tempo_segundos\\\": 128.6, \\\"proximo\\\": \\\"N12\\\"}, {\\\"apos\\\": \\\"N12\\\", \\\"tempo_segundos\\\": 138.13333333333333, \\\"proximo\\\": \\\"N13\\\"}, {\\\"apos\\\": \\\"N13\\\", \\\"tempo_segundos\\\": 155.83333333333331, \\\"proximo\\\": \\\"N14\\\"}, {\\\"apos\\\": \\\"N14\\\", \\\"tempo_segundos\\\": 175.63333333333335, \\\"proximo\\\": \\\"N15\\\"}, {\\\"apos\\\": \\\"N15\\\", \\\"tempo_segundos\\\": 186.79999999999998, \\\"proximo\\\": \\\"N16\\\"}, {\\\"apos\\\": \\\"N16\\\", \\\"tempo_segundos\\\": 200.5666666666667, \\\"proximo\\\": \\\"N17\\\"}, {\\\"apos\\\": \\\"N17\\\", \\\"tempo_segundos\\\": 207.83333333333334, \\\"proximo\\\": \\\"N18\\\"}, {\\\"apos\\\": \\\"N18\\\", \\\"tempo_segundos\\\": 210.63333333333335, \\\"proximo\\\": \\\"N19\\\"}, {\\\"apos\\\": \\\"N19\\\", \\\"tempo_segundos\\\": 218.43333333333334, \\\"proximo\\\": \\\"N20\\\"}, {\\\"apos\\\": \\\"N20\\\", \\\"tempo_segundos\\\": 235.26666666666668, \\\"proximo\\\": \\\"N21\\\"}, {\\\"apos\\\": \\\"N21\\\", \\\"tempo_segundos\\\": 243.0, \\\"proximo\\\": \\\"N22\\\"}, {\\\"apos\\\": \\\"N22\\\", \\\"tempo_segundos\\\": 255.66666666666666, \\\"proximo\\\": \\\"N23\\\"}, {\\\"apos\\\": \\\"N23\\\", \\\"tempo_segundos\\\": 274.46666666666664, \\\"proximo\\\": \\\"N24\\\"}, {\\\"apos\\\": \\\"N24\\\", \\\"tempo_segundos\\\": 292.7333333333333, \\\"proximo\\\": \\\"N25\\\"}, {\\\"apos\\\": \\\"N25\\\", \\\"tempo_segundos\\\": 309.6333333333333, \\\"proximo\\\": \\\"N26\\\"}, {\\\"apos\\\": \\\"N26\\\", \\\"tempo_segundos\\\": 343.0333333333333, \\\"proximo\\\": \\\"N27\\\"}, {\\\"apos\\\": \\\"N27\\\", \\\"tempo_segundos\\\": 358.90000000000003, \\\"proximo\\\": \\\"N28\\\"}, {\\\"apos\\\": \\\"N28\\\", \\\"tempo_segundos\\\": 371.76666666666665, \\\"proximo\\\": \\\"N29\\\"}, {\\\"apos\\\": \\\"N29\\\", \\\"tempo_segundos\\\": 389.8, \\\"proximo\\\": \\\"N30\\\"}, {\\\"apos\\\": \\\"N30\\\", \\\"tempo_segundos\\\": 408.8, \\\"proximo\\\": \\\"N31\\\"}, {\\\"apos\\\": \\\"N31\\\", \\\"tempo_segundos\\\": 423.3666666666667, \\\"proximo\\\": \\\"N32\\\"} ]\"}",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5365,
+    "completion_tokens": 1668,
+    "total_tokens": 7033,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 4265,
+      "text_tokens": 1100,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": 1668
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": "fp_d86a785d62"
+}

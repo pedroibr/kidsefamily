@@ -1,0 +1,249 @@
+{
+  "projeto_original_mapa_multicamera": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/Multicâmera - revisão áudio/mapa-execucao.json",
+  "projeto_original_mapa_cortes": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/mapa-temporal.json",
+  "fontes_cameras": {
+    "camera-1": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/02 - Colaboradores/Corte - Jaina/Camera 1 - Jaina.mp4",
+    "camera-2": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/02 - Colaboradores/Corte - Jaina/Camera 2 - Jaina.mp4"
+  },
+  "fonte_audio": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/02 - Colaboradores/Corte - Jaina/Combinado - Jaina.mp4",
+  "ajustes_audio": {
+    "adiantamento_s": 0.2,
+    "primeira_ocorrencia_ganho_db": 0
+  },
+  "fps": 30,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 320,
+      "frames": 320,
+      "source_frame_start": 5044,
+      "camera_frame_start": 5044,
+      "camera_frame_end": 5364,
+      "camera_source_time_start": 168.13333333333333,
+      "camera_source_time_end": 178.79999999999998,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 320,
+      "out_end": 994,
+      "frames": 674,
+      "source_frame_start": 5781,
+      "camera_frame_start": 5781,
+      "camera_frame_end": 6455,
+      "camera_source_time_start": 192.7,
+      "camera_source_time_end": 215.16666666666666,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 994,
+      "out_end": 1163,
+      "frames": 169,
+      "source_frame_start": 6724,
+      "camera_frame_start": 6724,
+      "camera_frame_end": 6893,
+      "camera_source_time_start": 224.13333333333333,
+      "camera_source_time_end": 229.76666666666665,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1163,
+      "out_end": 1522,
+      "frames": 359,
+      "source_frame_start": 6945,
+      "camera_frame_start": 6945,
+      "camera_frame_end": 7304,
+      "camera_source_time_start": 231.5,
+      "camera_source_time_end": 243.46666666666667,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 4,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 1522,
+      "out_end": 2249,
+      "frames": 727,
+      "source_frame_start": 8863,
+      "camera_frame_start": 8863,
+      "camera_frame_end": 9590,
+      "camera_source_time_start": 295.43333333333334,
+      "camera_source_time_end": 319.6666666666667,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 5,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 2249,
+      "out_end": 2583,
+      "frames": 334,
+      "source_frame_start": 9590,
+      "camera_frame_start": 9590,
+      "camera_frame_end": 9924,
+      "camera_source_time_start": 319.6666666666667,
+      "camera_source_time_end": 330.8,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 6,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 2583,
+      "out_end": 2845,
+      "frames": 262,
+      "source_frame_start": 10254,
+      "camera_frame_start": 10254,
+      "camera_frame_end": 10516,
+      "camera_source_time_start": 341.8,
+      "camera_source_time_end": 350.53333333333336,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 7,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 2845,
+      "out_end": 3123,
+      "frames": 278,
+      "source_frame_start": 10516,
+      "camera_frame_start": 10516,
+      "camera_frame_end": 10794,
+      "camera_source_time_start": 350.53333333333336,
+      "camera_source_time_end": 359.8,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 7,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 3123,
+      "out_end": 3575,
+      "frames": 452,
+      "source_frame_start": 10794,
+      "camera_frame_start": 10794,
+      "camera_frame_end": 11246,
+      "camera_source_time_start": 359.8,
+      "camera_source_time_end": 374.8666666666667,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 7,
+      "reason": "enquadramento padrão do plano"
+    }
+  ],
+  "ocorrencias_audio": [
+    {
+      "id": 1,
+      "origem_inicio": 168.13333333333333,
+      "origem_fim": 178.8,
+      "saida_inicio": 0,
+      "saida_fim": 10.666666666666686,
+      "quadros": [
+        5044,
+        5364
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 192.7,
+      "origem_fim": 215.16666666666666,
+      "saida_inicio": 10.666666666666666,
+      "saida_fim": 33.133333333333326,
+      "quadros": [
+        5781,
+        6455
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 224.13333333333333,
+      "origem_fim": 229.76666666666668,
+      "saida_inicio": 33.13333333333333,
+      "saida_fim": 38.76666666666671,
+      "quadros": [
+        6724,
+        6893
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 231.5,
+      "origem_fim": 243.46666666666667,
+      "saida_inicio": 38.766666666666666,
+      "saida_fim": 50.73333333333335,
+      "quadros": [
+        6945,
+        7304
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 295.43333333333334,
+      "origem_fim": 319.6666666666667,
+      "saida_inicio": 50.733333333333334,
+      "saida_fim": 74.9666666666667,
+      "quadros": [
+        8863,
+        9590
+      ]
+    },
+    {
+      "id": 6,
+      "origem_inicio": 319.6666666666667,
+      "origem_fim": 330.8,
+      "saida_inicio": 74.96666666666667,
+      "saida_fim": 86.09999999999997,
+      "quadros": [
+        9590,
+        9924
+      ]
+    },
+    {
+      "id": 7,
+      "origem_inicio": 341.8,
+      "origem_fim": 374.8666666666667,
+      "saida_inicio": 86.1,
+      "saida_fim": 119.16666666666669,
+      "quadros": [
+        10254,
+        11246
+      ]
+    }
+  ],
+  "verificacao_ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "duration": "119.166667",
+        "nb_frames": "3575"
+      },
+      {
+        "codec_type": "audio",
+        "duration": "119.166667",
+        "nb_frames": "5587"
+      }
+    ],
+    "format": {
+      "duration": "119.166667"
+    }
+  },
+  "observacao": "Fontes originais 1080p; edição recreada conforme mapa. Revisão audiovisual e sincronia pendentes.",
+  "arquivo_resultado": "Corte - Jaina - clean cut multicamera - 1080p - originais.mp4",
+  "sha256_resultado": "9fdc0246d9d257b11271836335af4435d15ad7a26bc41bbe8772fe7bf611f451",
+  "caminho_anterior_downloads": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Corte - Jaina/Corte - Jaina - clean cut multicamera - original.mp4",
+  "caminho_armazenamento_2026-11-28": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Corte - Jaina/Corte - Jaina - clean cut multicamera - original.mp4",
+  "caminho_anterior_pasta_projeto": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Colaboradora - Jaina/Render 03 - revisão CapCut/Multicâmera 1080p - originais/Corte - Jaina - clean cut multicamera - 1080p - originais.mp4",
+  "arquivo_resultado_no_projeto": "removido a pedido do usuário; cópia de Downloads verificada por SHA-256"
+}

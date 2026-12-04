@@ -1,0 +1,31 @@
+{
+  "input_video_frames": 16891,
+  "output_video_frames": 16891,
+  "input_video_duration": 563.033333,
+  "output_video_duration": 563.033333,
+  "input_audio_codec": "aac",
+  "output_audio_codec": "aac",
+  "input_audio_packets": 26394,
+  "output_audio_packets": 26394,
+  "input_audio_duration": 563.033333,
+  "output_audio_duration": 563.033333,
+  "output_video_fps": "30/1",
+  "output_dimensions": [
+    1280,
+    720
+  ],
+  "input_aac_adts_sha256": "e3e1dce8c380f7dcc8c135bac73866e11df4b502bbd1246e9b680d30ba8134ac",
+  "output_aac_adts_sha256": "e3e1dce8c380f7dcc8c135bac73866e11df4b502bbd1246e9b680d30ba8134ac",
+  "aac_adts_sha256_identical": true,
+  "input_aac_adts_bytes": 13723627,
+  "output_aac_adts_bytes": 13723627,
+  "audio_exactly_preserved": true,
+  "frame_count_exact": true,
+  "duration_exact_to_frame": true,
+  "one_image_per_used_camera": true,
+  "all_passed": true,
+  "timestamp_source_selection": "PTS absoluto do mapa, com start_time dos arquivos de câmera documentado",
+  "source_camera_audio_correlation_documented": true,
+  "lip_sync_independently_verified": false,
+  "lip_sync_limitation": "Correlação de áudio e imagens estáticas não comprovam sincronismo labial."
+}

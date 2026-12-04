@@ -1,0 +1,191 @@
+{
+  "projeto_original_mapa_multicamera": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera - revisão áudio/mapa-execucao.json",
+  "projeto_original_mapa_cortes": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Clean Cut/Colaboradora - Médica dentista/Render 02 - revisão CapCut/mapa-temporal.json",
+  "fontes_cameras": {
+    "camera-1": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/02 - Colaboradores/arq3 - v1 - Medica dentista/Video/1_CAMERA 1.mp4",
+    "camera-2": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/02 - Colaboradores/arq3 - v1 - Medica dentista/Video/2_CAMERA 2.mp4"
+  },
+  "fonte_audio": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/02 - Colaboradores/arq3 - v1 - Medica dentista/Clinica_2026-10-24_11.mp4",
+  "ajustes_audio": {
+    "adiantamento_s": 0,
+    "primeira_ocorrencia_ganho_db": 0
+  },
+  "fps": 30,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 237,
+      "frames": 237,
+      "source_frame_start": 1148,
+      "camera_frame_start": 1148,
+      "camera_frame_end": 1385,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 237,
+      "out_end": 594,
+      "frames": 357,
+      "source_frame_start": 1385,
+      "camera_frame_start": 1385,
+      "camera_frame_end": 1742,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "Destaque proposto; bordas em junção ou pausa detectada e contexto aproximado da transcrição; pendente de escuta."
+    },
+    {
+      "out_start": 594,
+      "out_end": 1615,
+      "frames": 1021,
+      "source_frame_start": 1742,
+      "camera_frame_start": 1742,
+      "camera_frame_end": 2763,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1615,
+      "out_end": 1872,
+      "frames": 257,
+      "source_frame_start": 3518,
+      "camera_frame_start": 3518,
+      "camera_frame_end": 3775,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "Destaque proposto; bordas em junção ou pausa detectada e contexto aproximado da transcrição; pendente de escuta."
+    },
+    {
+      "out_start": 1872,
+      "out_end": 2670,
+      "frames": 798,
+      "source_frame_start": 3775,
+      "camera_frame_start": 3775,
+      "camera_frame_end": 4573,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 2670,
+      "out_end": 3020,
+      "frames": 350,
+      "source_frame_start": 6368,
+      "camera_frame_start": 6368,
+      "camera_frame_end": 6718,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "Destaque proposto; bordas em junção ou pausa detectada e contexto aproximado da transcrição; pendente de escuta."
+    },
+    {
+      "out_start": 3020,
+      "out_end": 3786,
+      "frames": 766,
+      "source_frame_start": 6718,
+      "camera_frame_start": 6718,
+      "camera_frame_end": 7484,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 3786,
+      "out_end": 3984,
+      "frames": 198,
+      "source_frame_start": 7484,
+      "camera_frame_start": 7484,
+      "camera_frame_end": 7682,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "Destaque proposto; bordas em junção ou pausa detectada e contexto aproximado da transcrição; pendente de escuta."
+    }
+  ],
+  "ocorrencias_audio": [
+    {
+      "id": 1,
+      "origem_inicio": 38.266666666666666,
+      "origem_fim": 92.1,
+      "saida_inicio": 0,
+      "saida_fim": 53.833333333333336,
+      "quadros": [
+        1148,
+        2763
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 117.26666666666667,
+      "origem_fim": 152.43333333333334,
+      "saida_inicio": 53.833333333333336,
+      "saida_fim": 89.0,
+      "quadros": [
+        3518,
+        4573
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 212.26666666666668,
+      "origem_fim": 256.06666666666666,
+      "saida_inicio": 89.0,
+      "saida_fim": 132.8,
+      "quadros": [
+        6368,
+        7682
+      ]
+    }
+  ],
+  "verificacao_ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "duration": "132.800000",
+        "nb_frames": "3984"
+      },
+      {
+        "codec_type": "audio",
+        "duration": "132.800000",
+        "nb_frames": "6226"
+      }
+    ],
+    "format": {
+      "duration": "132.800000"
+    }
+  },
+  "observacao": "Fontes originais 1080p; edição recreada conforme mapa. Revisão audiovisual e sincronia pendentes.",
+  "arquivo_resultado": "Colaboradora - Médica dentista - clean cut multicamera - 1080p - originais.mp4",
+  "sha256_resultado": "5ad20825fd0a96d8b986af79f4ad7927ebcaddf0c423999b7ac9c3b3f8c8bdae",
+  "caminho_anterior_downloads": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Colaboradora - Médica dentista/Colaboradora - Médica dentista - clean cut multicamera - original.mp4",
+  "caminho_armazenamento_2026-11-28": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Colaboradora - Médica dentista/Colaboradora - Médica dentista - clean cut multicamera - original.mp4",
+  "caminho_anterior_pasta_projeto": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 1080p - originais/Colaboradora - Médica dentista - clean cut multicamera - 1080p - originais.mp4",
+  "arquivo_resultado_no_projeto": "removido a pedido do usuário; cópia de Downloads verificada por SHA-256"
+}

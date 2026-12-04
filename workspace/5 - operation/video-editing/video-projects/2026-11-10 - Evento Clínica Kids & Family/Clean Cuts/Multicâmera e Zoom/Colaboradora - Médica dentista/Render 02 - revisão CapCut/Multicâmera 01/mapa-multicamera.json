@@ -1,0 +1,350 @@
+{
+  "versao_formato": 1,
+  "tipo": "execucao_multicamera",
+  "render": "Multicâmera 01",
+  "criado_em_utc": "2026-11-16T12:37:02.119995+00:00",
+  "pessoa": "Colaboradora - Médica dentista",
+  "fps": 30,
+  "intervalos_inicio_inclusivo_fim_exclusivo": true,
+  "duracao_planejada_s": 132.8,
+  "duracao_saida_s": 132.8,
+  "quadros_planejados": 3984,
+  "quadros_saida": 3984,
+  "audio": {
+    "arquivo_origem": "Clean Cuts/Clean Cut/Colaboradora - Médica dentista/Render 02 - revisão CapCut/clean-cut-medica-dentista.mp4",
+    "sha256_arquivo_origem": "feb5b4bee38782ebd9e4ec33ff720b4a0e609fbe9e4c1867ae4f04c4da3eb6f5",
+    "arquivo_saida": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 01/medica-dentista-multicamera-01.mp4",
+    "codec": "AAC LC",
+    "sample_rate": 48000,
+    "canais": 2,
+    "metodo": "fluxo AAC copiado do corte ajustado com -c:a copy, sem recodificação",
+    "adts_sha256_origem": "513535df222d022953ac191924bd7b7f90e49447c4d9726f0f523cc90153a2bc",
+    "adts_sha256_saida": "513535df222d022953ac191924bd7b7f90e49447c4d9726f0f523cc90153a2bc",
+    "adts_bytes_origem": 3236674,
+    "adts_bytes_saida": 3236674,
+    "adts_identico": true,
+    "duracao_origem_s": 132.8,
+    "duracao_saida_s": 132.8
+  },
+  "evidencias": {
+    "plano": {
+      "arquivo": "Clean Cuts/Clean Cut/Colaboradora - Médica dentista/Render 02 - revisão CapCut/plano-de-enquadramentos.json",
+      "sha256": "de400387b0c77c8cc19420df13c859a0cc38d5ad9ef4c43344443ac061cf2cfb",
+      "sha256_antes_da_migracao": "0e6365f8f80989b90b78ff1578acedd9632d530b3e289e0f70819d94eefa74aa"
+    },
+    "mapa_temporal": {
+      "arquivo": "Clean Cuts/Clean Cut/Colaboradora - Médica dentista/Render 02 - revisão CapCut/mapa-temporal.json",
+      "sha256": "ea30990336e038dd43e9326d34300fe53da5c3c97843fa6acacbeeafb11b3fad"
+    },
+    "srt_consolidado": {
+      "arquivo": "Clean Cuts/Clean Cut/Colaboradora - Médica dentista/Render 02 - revisão CapCut/selecao-ocorrencias-consolidada.srt",
+      "sha256": "0c7a07312a5fb42be3be07dc054511fa3fd812b5642d20a680286eb772d65406"
+    },
+    "referencia_selecao": {
+      "arquivo": "Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/Clinica_2026-10-24_11 - Colaboradora medica dentista.mp4",
+      "sha256": "27046b4b8f749b3034ed2341f3f806a10c16183b2305ea529d395bf9fd5b8ccb"
+    },
+    "fontes_camera": [
+      {
+        "camera": "camera-1",
+        "arquivo": "Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/1_CAMERA 1.mp4",
+        "sha256": "35153fe4ab92202dd2ff86fe4fa2fb88aa1b350787048fb6fe7fd7472901eb50",
+        "codec": "h264",
+        "fps": "30/1",
+        "start_time_s": 0.0,
+        "dimensoes": [
+          1280,
+          720
+        ]
+      },
+      {
+        "camera": "camera-2",
+        "arquivo": "Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/2_CAMERA 2.mp4",
+        "sha256": "456f7a40b5caf0fdabe1d36acf55c02c77a0b9bc8fe35feb4e21cce101098494",
+        "codec": "h264",
+        "fps": "30/1",
+        "start_time_s": 0.0,
+        "dimensoes": [
+          1280,
+          720
+        ]
+      }
+    ],
+    "saida": {
+      "arquivo": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 01/medica-dentista-multicamera-01.mp4",
+      "sha256": "469b1e96d5b98ceb960738cf00732b2c229c1125e498d0ffe759ad81ad596366",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "profile": "High",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "time_base": "1/30000",
+            "start_time": "0.000000",
+            "duration": "132.800000",
+            "bit_rate": "1018586",
+            "nb_frames": "3984",
+            "nb_read_frames": "3984"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_time": "0.000000",
+            "duration": "132.800000",
+            "bit_rate": "192324",
+            "nb_frames": "6226",
+            "nb_read_frames": "6225"
+          }
+        ],
+        "format": {
+          "duration": "132.800000",
+          "size": "20249209"
+        }
+      }
+    }
+  },
+  "codificacao_video": {
+    "codec": "H.264 / libx264",
+    "preset": "medium",
+    "crf": 18,
+    "pix_fmt": "yuv420p",
+    "fps_mode": "passthrough",
+    "video_track_timescale": 30000
+  },
+  "cortes": [
+    {
+      "ocorrencia": 1,
+      "camera": "camera-1",
+      "origem_inicio": "00:00:38.267",
+      "origem_fim": "00:00:50.700",
+      "quadros_origem_inicio_inclusivo": 1148,
+      "quadros_origem_fim_exclusivo": 1521,
+      "saida_inicio": 0.0,
+      "saida_fim": 12.433333333333334,
+      "quadros_saida_inicio_inclusivo": 0,
+      "quadros_saida_fim_exclusivo": 373,
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 1,
+      "camera": "camera-2",
+      "origem_inicio": "00:00:50.700",
+      "origem_fim": "00:01:03.333",
+      "quadros_origem_inicio_inclusivo": 1521,
+      "quadros_origem_fim_exclusivo": 1900,
+      "saida_inicio": 12.433333333333334,
+      "saida_fim": 25.066666666666666,
+      "quadros_saida_inicio_inclusivo": 373,
+      "quadros_saida_fim_exclusivo": 752,
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 1,
+      "camera": "camera-1",
+      "origem_inicio": "00:01:03.333",
+      "origem_fim": "00:01:19.200",
+      "quadros_origem_inicio_inclusivo": 1900,
+      "quadros_origem_fim_exclusivo": 2376,
+      "saida_inicio": 25.066666666666666,
+      "saida_fim": 40.93333333333333,
+      "quadros_saida_inicio_inclusivo": 752,
+      "quadros_saida_fim_exclusivo": 1228,
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 1,
+      "camera": "camera-2",
+      "origem_inicio": "00:01:19.200",
+      "origem_fim": "00:01:28.600",
+      "quadros_origem_inicio_inclusivo": 2376,
+      "quadros_origem_fim_exclusivo": 2658,
+      "saida_inicio": 40.93333333333333,
+      "saida_fim": 50.333333333333336,
+      "quadros_saida_inicio_inclusivo": 1228,
+      "quadros_saida_fim_exclusivo": 1510,
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 1,
+      "camera": "camera-1",
+      "origem_inicio": "00:01:28.600",
+      "origem_fim": "00:01:32.100",
+      "quadros_origem_inicio_inclusivo": 2658,
+      "quadros_origem_fim_exclusivo": 2763,
+      "saida_inicio": 50.333333333333336,
+      "saida_fim": 53.833333333333336,
+      "quadros_saida_inicio_inclusivo": 1510,
+      "quadros_saida_fim_exclusivo": 1615,
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 2,
+      "camera": "camera-1",
+      "origem_inicio": "00:01:57.267",
+      "origem_fim": "00:02:12.800",
+      "quadros_origem_inicio_inclusivo": 3518,
+      "quadros_origem_fim_exclusivo": 3984,
+      "saida_inicio": 53.833333333333336,
+      "saida_fim": 69.36666666666666,
+      "quadros_saida_inicio_inclusivo": 1615,
+      "quadros_saida_fim_exclusivo": 2081,
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 2,
+      "camera": "camera-2",
+      "origem_inicio": "00:02:12.800",
+      "origem_fim": "00:02:27.267",
+      "quadros_origem_inicio_inclusivo": 3984,
+      "quadros_origem_fim_exclusivo": 4418,
+      "saida_inicio": 69.36666666666666,
+      "saida_fim": 83.83333333333333,
+      "quadros_saida_inicio_inclusivo": 2081,
+      "quadros_saida_fim_exclusivo": 2515,
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 2,
+      "camera": "camera-1",
+      "origem_inicio": "00:02:27.267",
+      "origem_fim": "00:02:32.433",
+      "quadros_origem_inicio_inclusivo": 4418,
+      "quadros_origem_fim_exclusivo": 4573,
+      "saida_inicio": 83.83333333333333,
+      "saida_fim": 89.0,
+      "quadros_saida_inicio_inclusivo": 2515,
+      "quadros_saida_fim_exclusivo": 2670,
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 3,
+      "camera": "camera-1",
+      "origem_inicio": "00:03:32.267",
+      "origem_fim": "00:03:41.400",
+      "quadros_origem_inicio_inclusivo": 6368,
+      "quadros_origem_fim_exclusivo": 6642,
+      "saida_inicio": 89.0,
+      "saida_fim": 98.13333333333334,
+      "quadros_saida_inicio_inclusivo": 2670,
+      "quadros_saida_fim_exclusivo": 2944,
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 3,
+      "camera": "camera-2",
+      "origem_inicio": "00:03:41.400",
+      "origem_fim": "00:03:53.000",
+      "quadros_origem_inicio_inclusivo": 6642,
+      "quadros_origem_fim_exclusivo": 6990,
+      "saida_inicio": 98.13333333333334,
+      "saida_fim": 109.73333333333333,
+      "quadros_saida_inicio_inclusivo": 2944,
+      "quadros_saida_fim_exclusivo": 3292,
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 3,
+      "camera": "camera-1",
+      "origem_inicio": "00:03:53.000",
+      "origem_fim": "00:04:02.867",
+      "quadros_origem_inicio_inclusivo": 6990,
+      "quadros_origem_fim_exclusivo": 7286,
+      "saida_inicio": 109.73333333333333,
+      "saida_fim": 119.6,
+      "quadros_saida_inicio_inclusivo": 3292,
+      "quadros_saida_fim_exclusivo": 3588,
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    },
+    {
+      "ocorrencia": 3,
+      "camera": "camera-2",
+      "origem_inicio": "00:04:02.867",
+      "origem_fim": "00:04:12.367",
+      "quadros_origem_inicio_inclusivo": 7286,
+      "quadros_origem_fim_exclusivo": 7571,
+      "saida_inicio": 119.6,
+      "saida_fim": 129.1,
+      "quadros_saida_inicio_inclusivo": 3588,
+      "quadros_saida_fim_exclusivo": 3873,
+      "escala_percentual": 100,
+      "motivo": "Lateral para mudança de ideia e variação visual"
+    },
+    {
+      "ocorrencia": 3,
+      "camera": "camera-1",
+      "origem_inicio": "00:04:12.367",
+      "origem_fim": "00:04:16.067",
+      "quadros_origem_inicio_inclusivo": 7571,
+      "quadros_origem_fim_exclusivo": 7682,
+      "saida_inicio": 129.1,
+      "saida_fim": 132.8,
+      "quadros_saida_inicio_inclusivo": 3873,
+      "quadros_saida_fim_exclusivo": 3984,
+      "escala_percentual": 100,
+      "motivo": "Frontal para apresentação e continuidade"
+    }
+  ],
+  "verificacao_visual": {
+    "status": "concluida",
+    "metodo": "Comparação lado a lado do quadro central de cada corte: frame da origem na câmera indicada e frame correspondente no MP4 de saída.",
+    "pontos_amostrados": 13,
+    "resultado": "Todos os quadros de saída conferem visualmente com a câmera indicada no plano, incluindo os intervalos de câmera-2.",
+    "limite": "A amostra valida os quadros centrais dos cortes; não substitui revisão contínua de todos os quadros nem confirma sincronismo labial independente."
+  },
+  "sincronizacao_fontes": {
+    "camera_referencia": "camera-1",
+    "offsets_relativos_s": {
+      "camera-1": 0,
+      "camera-2": 0
+    },
+    "evidencias": {
+      "camera-1": {
+        "sincronizacao": "referencia visual; áudio coincide com a fonte combinada",
+        "texto": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+      },
+      "camera-2": {
+        "sincronizacao": "offset 0 segundos no relógio da fonte; PCM coincide em cada ocorrência completa",
+        "texto": "PCM mono 8 kHz, s16le, comparado em cada ocorrência completa com o vídeo fonte; bytes idênticos. Áudio comum não prova sincronia labial independente; confirmar visualmente em movimento."
+      }
+    },
+    "referencia_temporal": {
+      "video_combinado": "../../../Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/Clinica_2026-10-24_11 - Colaboradora medica dentista.mp4",
+      "sha256": "27046b4b8f749b3034ed2341f3f806a10c16183b2305ea529d395bf9fd5b8ccb"
+    },
+    "limite": "Os planos registram PCM mono 8 kHz idêntico às fontes nas ocorrências completas; uma faixa PCM comum, por si só, não prova sincronismo labial independente. A conferência visual desta execução amostrou um quadro central por corte."
+  },
+  "alinhamento_audio_video": {
+    "inicio_video_saida_s": 0.0,
+    "inicio_audio_saida_s": 0.0,
+    "inicio_audio_corte_ajustado_s": 0,
+    "metodo": "Vídeo inicia em zero; áudio AAC do corte ajustado é copiado integralmente, também com início em zero. Nenhum deslocamento adicional aplicado.",
+    "adts_identico": true
+  }
+}

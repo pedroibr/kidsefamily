@@ -1,0 +1,149 @@
+{
+  "job": "Medica dentista",
+  "render": "medica-dentista-multicamera-02.mp4",
+  "created_local_time": "2026-11-16T10:22:17-0300",
+  "plan_file": "plano-de-enquadramentos-v02-juncoes.json",
+  "plan_sha256": "b268550eeb4c838b4adfc77536d91b39244ea51f63ee68b9d4e0b1d7377f8876",
+  "selection_srt": "selecao-ocorrencias-consolidada.srt",
+  "selection_srt_sha256": "0c7a07312a5fb42be3be07dc054511fa3fd812b5642d20a680286eb772d65406",
+  "temporal_map": "mapa-temporal.json",
+  "temporal_map_sha256": "ea30990336e038dd43e9326d34300fe53da5c3c97843fa6acacbeeafb11b3fad",
+  "source_video": "clean-cut-medica-dentista.mp4",
+  "source_video_sha256": "feb5b4bee38782ebd9e4ec33ff720b4a0e609fbe9e4c1867ae4f04c4da3eb6f5",
+  "fps": 30,
+  "output_width": 1280,
+  "output_height": 720,
+  "total_frames": 3984,
+  "default_camera": "camera-1",
+  "used_cameras": [
+    "camera-1",
+    "camera-2"
+  ],
+  "camera_sources": {
+    "camera-1": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/1_CAMERA 1.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "start_time": 0.0,
+      "duration": 621.733333,
+      "frames": 18652,
+      "sha256": "35153fe4ab92202dd2ff86fe4fa2fb88aa1b350787048fb6fe7fd7472901eb50",
+      "offset_seconds": 0.0,
+      "offset_frames": 0
+    },
+    "camera-2": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/02 - Colaboradores/arq3 - v1 - Medica dentista/2_CAMERA 2.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "start_time": 0.0,
+      "duration": 621.733333,
+      "frames": 18652,
+      "sha256": "456f7a40b5caf0fdabe1d36acf55c02c77a0b9bc8fe35feb4e21cce101098494",
+      "offset_seconds": 0.0,
+      "offset_frames": 0
+    }
+  },
+  "camera_source_excluded": [],
+  "camera_offset_interpretation": "mapeamento de câmera arredondado ao quadro mais próximo; offsets < 1/2 quadro não alteram índice de quadro",
+  "timestamp_mode": false,
+  "timestamp_mode_note": "fontes selecionadas por índice de quadro do mapa",
+  "mapa_continuo_sem_gaps": true,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 1615,
+      "frames": 1615,
+      "source_frame_start": 1148,
+      "camera_frame_start": 1148,
+      "camera_frame_end": 2763,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1615,
+      "out_end": 2670,
+      "frames": 1055,
+      "source_frame_start": 3518,
+      "camera_frame_start": 3518,
+      "camera_frame_end": 4573,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+    },
+    {
+      "out_start": 2670,
+      "out_end": 3984,
+      "frames": 1314,
+      "source_frame_start": 6368,
+      "camera_frame_start": 6368,
+      "camera_frame_end": 7682,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    }
+  ],
+  "evidencias": {
+    "camera-1": {
+      "file": "evidencias/camera-1.jpg",
+      "output_frame": 807,
+      "time_seconds": 26.9,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 0,
+        "end_frame_exclusive": 1615
+      }
+    },
+    "camera-2": {
+      "file": "evidencias/camera-2.jpg",
+      "output_frame": 2142,
+      "time_seconds": 71.4,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 1615,
+        "end_frame_exclusive": 2670
+      }
+    }
+  },
+  "validacao": {
+    "input_video_frames": 3984,
+    "output_video_frames": 3984,
+    "input_video_duration": 132.8,
+    "output_video_duration": 132.8,
+    "input_audio_codec": "aac",
+    "output_audio_codec": "aac",
+    "input_audio_packets": 6226,
+    "output_audio_packets": 6226,
+    "input_audio_duration": 132.8,
+    "output_audio_duration": 132.8,
+    "output_video_fps": "30/1",
+    "output_dimensions": [
+      1280,
+      720
+    ],
+    "input_aac_adts_sha256": "513535df222d022953ac191924bd7b7f90e49447c4d9726f0f523cc90153a2bc",
+    "output_aac_adts_sha256": "513535df222d022953ac191924bd7b7f90e49447c4d9726f0f523cc90153a2bc",
+    "aac_adts_sha256_identical": true,
+    "input_aac_adts_bytes": 3236674,
+    "output_aac_adts_bytes": 3236674,
+    "audio_exactly_preserved": true,
+    "frame_count_exact": true,
+    "duration_exact_to_frame": true,
+    "one_image_per_used_camera": true,
+    "all_passed": true
+  },
+  "ffmpeg_video_codec": "libx264 CRF 18, preset fast",
+  "audio": "AAC copiado do clean cut; sem recodificação; validado por SHA-256 do fluxo ADTS extraído",
+  "plan_sha256_antes_da_migracao": "5690eb306d81623a0185990d8e2a2da1d5284f82ec8509cbac7d6f229cd0d622"
+}

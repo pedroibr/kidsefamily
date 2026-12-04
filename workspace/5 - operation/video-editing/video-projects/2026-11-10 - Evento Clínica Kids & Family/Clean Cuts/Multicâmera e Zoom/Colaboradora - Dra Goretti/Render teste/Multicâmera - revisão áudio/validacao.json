@@ -1,0 +1,27 @@
+{
+  "input_video_frames": 844,
+  "output_video_frames": 844,
+  "input_video_duration": 28.133333,
+  "output_video_duration": 28.133333,
+  "input_audio_codec": "aac",
+  "output_audio_codec": "aac",
+  "input_audio_packets": 1321,
+  "output_audio_packets": 1321,
+  "input_audio_duration": 28.139,
+  "output_audio_duration": 28.139,
+  "output_video_fps": "30/1",
+  "output_dimensions": [
+    1280,
+    720
+  ],
+  "input_aac_adts_sha256": "9018fcdcb1bdaf126b4edd982acaba5d64e887faf92b7095b08dba346028dc5f",
+  "output_aac_adts_sha256": "9018fcdcb1bdaf126b4edd982acaba5d64e887faf92b7095b08dba346028dc5f",
+  "aac_adts_sha256_identical": true,
+  "input_aac_adts_bytes": 687599,
+  "output_aac_adts_bytes": 687599,
+  "audio_exactly_preserved": true,
+  "frame_count_exact": true,
+  "duration_exact_to_frame": true,
+  "one_image_per_used_camera": true,
+  "all_passed": true
+}

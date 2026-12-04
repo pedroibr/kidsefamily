@@ -1,0 +1,148 @@
+{
+  "job": "Goretti — colaboradora",
+  "render": "goretti-—-colaboradora-multicamera-revisao-audio.mp4",
+  "created_local_time": "2026-11-16T13:00:01-0300",
+  "plan_file": "plano-de-enquadramentos-revisao-audio.json",
+  "plan_sha256": "eaa9c0b4aa85d98558446cf5794339453a418be925d4edd30c8c884c176f30a9",
+  "selection_srt": "selecao-ocorrencias-consolidada.srt",
+  "selection_srt_sha256": "c5387e12971da884f8221a87ea86c132bc0fcf28901da2c32f3f14d75d7533a4",
+  "temporal_map": "mapa-temporal.json",
+  "temporal_map_sha256": "cb75d0f6fb3ef9f364eadcf77e215628643d22384983b37b11dcfbd5fbcbdd58",
+  "source_video": "clean-cut-goretti.mp4",
+  "source_video_sha256": "9498fc9937dc94709c09e58944f168330f188ba3d9cd608d7a6575c1fcbaedea",
+  "fps": 30,
+  "output_width": 1280,
+  "output_height": 720,
+  "total_frames": 844,
+  "default_camera": "camera-1",
+  "used_cameras": [
+    "camera-1",
+    "camera-2"
+  ],
+  "camera_sources": {
+    "camera-1": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/02 - Colaboradores/Corte - Dra Goretti/Camera 1 - Goretti - colaboradora.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "start_time": 0.0,
+      "duration": 69.6,
+      "frames": 2088,
+      "sha256": "d4836c9aadf703c8a8f1a5275822ea5f7ee845297abcc4240b9baef016a1d22d",
+      "offset_seconds": -0.0005,
+      "offset_frames": 0
+    },
+    "camera-2": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/02 - Colaboradores/Corte - Dra Goretti/Camera 2 - Goretti - colaboradora.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "start_time": 0.0,
+      "duration": 69.6,
+      "frames": 2088,
+      "sha256": "c3063d111019cf2be10cb1217e9f4f289c6d0fa09022316f43966bbe118f0aa3",
+      "offset_seconds": -0.0005,
+      "offset_frames": 0
+    }
+  },
+  "camera_source_excluded": [],
+  "camera_offset_interpretation": "mapeamento de câmera arredondado ao quadro mais próximo; offsets < 1/2 quadro não alteram índice de quadro",
+  "timestamp_mode": false,
+  "timestamp_mode_note": "fontes selecionadas por índice de quadro do mapa",
+  "mapa_continuo_sem_gaps": true,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 291,
+      "frames": 291,
+      "source_frame_start": 1200,
+      "camera_frame_start": 1200,
+      "camera_frame_end": 1491,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 291,
+      "out_end": 598,
+      "frames": 307,
+      "source_frame_start": 1491,
+      "camera_frame_start": 1491,
+      "camera_frame_end": 1798,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "Destaque proposto; bordas em junção ou pausa detectada e contexto aproximado da transcrição; pendente de escuta."
+    },
+    {
+      "out_start": 598,
+      "out_end": 844,
+      "frames": 246,
+      "source_frame_start": 1798,
+      "camera_frame_start": 1798,
+      "camera_frame_end": 2044,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    }
+  ],
+  "evidencias": {
+    "camera-1": {
+      "file": "evidencias/camera-1.jpg",
+      "output_frame": 145,
+      "time_seconds": 4.833333333333333,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 0,
+        "end_frame_exclusive": 291
+      }
+    },
+    "camera-2": {
+      "file": "evidencias/camera-2.jpg",
+      "output_frame": 444,
+      "time_seconds": 14.8,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 291,
+        "end_frame_exclusive": 598
+      }
+    }
+  },
+  "validacao": {
+    "input_video_frames": 844,
+    "output_video_frames": 844,
+    "input_video_duration": 28.133333,
+    "output_video_duration": 28.133333,
+    "input_audio_codec": "aac",
+    "output_audio_codec": "aac",
+    "input_audio_packets": 1321,
+    "output_audio_packets": 1321,
+    "input_audio_duration": 28.139,
+    "output_audio_duration": 28.139,
+    "output_video_fps": "30/1",
+    "output_dimensions": [
+      1280,
+      720
+    ],
+    "input_aac_adts_sha256": "9018fcdcb1bdaf126b4edd982acaba5d64e887faf92b7095b08dba346028dc5f",
+    "output_aac_adts_sha256": "9018fcdcb1bdaf126b4edd982acaba5d64e887faf92b7095b08dba346028dc5f",
+    "aac_adts_sha256_identical": true,
+    "input_aac_adts_bytes": 687599,
+    "output_aac_adts_bytes": 687599,
+    "audio_exactly_preserved": true,
+    "frame_count_exact": true,
+    "duration_exact_to_frame": true,
+    "one_image_per_used_camera": true,
+    "all_passed": true
+  },
+  "ffmpeg_video_codec": "libx264 CRF 18, preset fast",
+  "audio": "AAC copiado do clean cut; sem recodificação; validado por SHA-256 do fluxo ADTS extraído"
+}

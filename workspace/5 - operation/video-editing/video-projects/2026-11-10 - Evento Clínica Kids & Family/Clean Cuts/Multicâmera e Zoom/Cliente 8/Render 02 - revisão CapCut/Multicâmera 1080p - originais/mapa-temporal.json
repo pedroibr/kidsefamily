@@ -1,0 +1,235 @@
+{
+  "projeto_original_mapa_multicamera": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Cliente 8/Render 02 - revisão CapCut/Multicâmera - revisão áudio/mapa-execucao.json",
+  "projeto_original_mapa_cortes": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Clean Cut/Cliente 8/Render 02 - revisão CapCut/mapa-temporal.json",
+  "fontes_cameras": {
+    "camera-1": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/03 - Clientes/arq2 - v4 - Cliente/Video/1_CAMERA 1.mp4",
+    "camera-2": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/03 - Clientes/arq2 - v4 - Cliente/Video/2_CAMERA 2.mp4"
+  },
+  "fonte_audio": "/Volumes/Seagate/Evento Kids e Family - Originais organizados/03 - Clientes/arq2 - v4 - Cliente/Clinica_2026-10-24_8.mp4",
+  "ajustes_audio": {
+    "adiantamento_s": 0,
+    "primeira_ocorrencia_ganho_db": 0
+  },
+  "fps": 30,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 156,
+      "frames": 156,
+      "source_frame_start": 207,
+      "camera_frame_start": 207,
+      "camera_frame_end": 363,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 156,
+      "out_end": 580,
+      "frames": 424,
+      "source_frame_start": 363,
+      "camera_frame_start": 363,
+      "camera_frame_end": 787,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 580,
+      "out_end": 864,
+      "frames": 284,
+      "source_frame_start": 5000,
+      "camera_frame_start": 5000,
+      "camera_frame_end": 5284,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 864,
+      "out_end": 1171,
+      "frames": 307,
+      "source_frame_start": 5766,
+      "camera_frame_start": 5766,
+      "camera_frame_end": 6073,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1171,
+      "out_end": 1326,
+      "frames": 155,
+      "source_frame_start": 6138,
+      "camera_frame_start": 6138,
+      "camera_frame_end": 6293,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 4,
+      "reason": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+    },
+    {
+      "out_start": 1326,
+      "out_end": 1384,
+      "frames": 58,
+      "source_frame_start": 6326,
+      "camera_frame_start": 6326,
+      "camera_frame_end": 6384,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 5,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1384,
+      "out_end": 1615,
+      "frames": 231,
+      "source_frame_start": 6795,
+      "camera_frame_start": 6795,
+      "camera_frame_end": 7026,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 6,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1615,
+      "out_end": 1834,
+      "frames": 219,
+      "source_frame_start": 7055,
+      "camera_frame_start": 7055,
+      "camera_frame_end": 7274,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 7,
+      "reason": "enquadramento padrão do plano"
+    }
+  ],
+  "ocorrencias_audio": [
+    {
+      "id": 1,
+      "origem_inicio": 6.9,
+      "origem_fim": 26.233333333333334,
+      "saida_inicio": 0,
+      "saida_fim": 19.333333333333336,
+      "quadros": [
+        207,
+        787
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 166.66666666666666,
+      "origem_fim": 176.13333333333333,
+      "saida_inicio": 19.333333333333332,
+      "saida_fim": 28.80000000000001,
+      "quadros": [
+        5000,
+        5284
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 192.2,
+      "origem_fim": 202.43333333333334,
+      "saida_inicio": 28.799999999999997,
+      "saida_fim": 39.03333333333336,
+      "quadros": [
+        5766,
+        6073
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 204.6,
+      "origem_fim": 209.76666666666668,
+      "saida_inicio": 39.03333333333333,
+      "saida_fim": 44.20000000000002,
+      "quadros": [
+        6138,
+        6293
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 210.86666666666667,
+      "origem_fim": 212.8,
+      "saida_inicio": 44.199999999999996,
+      "saida_fim": 46.133333333333326,
+      "quadros": [
+        6326,
+        6384
+      ]
+    },
+    {
+      "id": 6,
+      "origem_inicio": 226.5,
+      "origem_fim": 234.2,
+      "saida_inicio": 46.133333333333326,
+      "saida_fim": 53.833333333333314,
+      "quadros": [
+        6795,
+        7026
+      ]
+    },
+    {
+      "id": 7,
+      "origem_inicio": 235.16666666666666,
+      "origem_fim": 242.46666666666667,
+      "saida_inicio": 53.83333333333333,
+      "saida_fim": 61.133333333333354,
+      "quadros": [
+        7055,
+        7274
+      ]
+    }
+  ],
+  "verificacao_ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "duration": "61.133333",
+        "nb_frames": "1834"
+      },
+      {
+        "codec_type": "audio",
+        "duration": "61.133333",
+        "nb_frames": "2867"
+      }
+    ],
+    "format": {
+      "duration": "61.133333"
+    }
+  },
+  "observacao": "Fontes originais 1080p; edição recreada conforme mapa. Revisão audiovisual e sincronia pendentes.",
+  "arquivo_resultado": "Cliente 8 - clean cut multicamera - 1080p - originais.mp4",
+  "sha256_resultado": "a4c031585be22da97622822669336ebfa98ab629ebb90cee68fe027909f9e432",
+  "caminho_anterior_downloads": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente 8/Cliente 8 - clean cut multicamera - original.mp4",
+  "caminho_armazenamento_2026-11-28": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente 8/Cliente 8 - clean cut multicamera - original.mp4",
+  "caminho_anterior_pasta_projeto": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Clean Cuts/Multicâmera e Zoom/Cliente 8/Render 02 - revisão CapCut/Multicâmera 1080p - originais/Cliente 8 - clean cut multicamera - 1080p - originais.mp4",
+  "arquivo_resultado_no_projeto": "removido a pedido do usuário; cópia de Downloads verificada por SHA-256"
+}

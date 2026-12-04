@@ -1,0 +1,46 @@
+{
+  "metodo": "ASR local whisper.cpp base DTW; texto da seleção anterior com correções evidentes; necessita revisão auditiva",
+  "alteracoes": [
+    {
+      "op": "ignorado_ASR",
+      "text": "está"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "Cris",
+      "asr": "Chris"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "Cris",
+      "asr": "Chris."
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "continuássemos",
+      "asr": "continuácimos"
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "muito a",
+      "asr": "muita"
+    },
+    {
+      "op": "adicao_do_ASR_pendente_revisao",
+      "text": "dela."
+    },
+    {
+      "op": "texto_anterior_tempo_ASR",
+      "text": "indico logo",
+      "asr": "indicou"
+    },
+    {
+      "op": "adicao_do_ASR_pendente_revisao",
+      "text": "Cris."
+    },
+    {
+      "op": "adicao_do_ASR_pendente_revisao",
+      "text": "Sempre"
+    }
+  ]
+}

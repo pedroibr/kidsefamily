@@ -1,0 +1,176 @@
+{
+  "job": "Ana Nunes",
+  "render": "ana-nunes-multicamera-02.mp4",
+  "created_local_time": "2026-11-16T10:22:31-0300",
+  "plan_file": "plano-de-enquadramentos-v02-juncoes.json",
+  "plan_sha256": "3e59878729e8a55807a0b6ac6df645022781422fd1f96eda24014f96a689d31a",
+  "selection_srt": "selecao-ocorrencias-consolidada.srt",
+  "selection_srt_sha256": "63dfa99ed254a7a5e35d18ca9fe6c7dbdaff08ac7a92e620f2c8d2e75fa373ef",
+  "temporal_map": "mapa-temporal.json",
+  "temporal_map_sha256": "ae3b578c231f11c701fdc78e94dca3cfd8b96f133b7905830c5facf9e38410c4",
+  "source_video": "clean-cut-ana-nunes.mp4",
+  "source_video_sha256": "5f7d224b33508160e6dedcb130b1ca9d7445756bef0e717514f4b34c5770e4b3",
+  "fps": 30,
+  "output_width": 1280,
+  "output_height": 720,
+  "total_frames": 2565,
+  "default_camera": "camera-1",
+  "used_cameras": [
+    "camera-1",
+    "camera-2"
+  ],
+  "camera_sources": {
+    "camera-1": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/1_CAMERA 1.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "start_time": 0.0,
+      "duration": 203.6,
+      "frames": 6108,
+      "sha256": "7f6d7f1aed88dd2356025188fe1447fdc4b070afff2a709b37bf1e07c55cd441",
+      "offset_seconds": 0.0,
+      "offset_frames": 0
+    },
+    "camera-2": {
+      "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/02 - Colaboradores/arq3 - v8 - Protese dentaria/2_CAMERA 2.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": "30/1",
+      "start_time": 0.0,
+      "duration": 203.6,
+      "frames": 6108,
+      "sha256": "d1bfa342d572b404576f087087d7bd52dc07a20efa6d874f986f11e70ee8704d",
+      "offset_seconds": -0.002,
+      "offset_frames": 0
+    }
+  },
+  "camera_source_excluded": [],
+  "camera_offset_interpretation": "mapeamento de câmera arredondado ao quadro mais próximo; offsets < 1/2 quadro não alteram índice de quadro",
+  "timestamp_mode": false,
+  "timestamp_mode_note": "fontes selecionadas por índice de quadro do mapa",
+  "mapa_continuo_sem_gaps": true,
+  "runs": [
+    {
+      "out_start": 0,
+      "out_end": 508,
+      "frames": 508,
+      "source_frame_start": 201,
+      "camera_frame_start": 201,
+      "camera_frame_end": 709,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 1,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 508,
+      "out_end": 1386,
+      "frames": 878,
+      "source_frame_start": 1217,
+      "camera_frame_start": 1217,
+      "camera_frame_end": 2095,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 2,
+      "reason": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+    },
+    {
+      "out_start": 1386,
+      "out_end": 1846,
+      "frames": 460,
+      "source_frame_start": 2300,
+      "camera_frame_start": 2300,
+      "camera_frame_end": 2760,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 3,
+      "reason": "enquadramento padrão do plano"
+    },
+    {
+      "out_start": 1846,
+      "out_end": 2439,
+      "frames": 593,
+      "source_frame_start": 3968,
+      "camera_frame_start": 3968,
+      "camera_frame_end": 4561,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-2",
+      "scale_percent": 100,
+      "occurrence_id": 4,
+      "reason": "Câmera definida para todo o segmento; mudança exclusivamente em junção existente."
+    },
+    {
+      "out_start": 2439,
+      "out_end": 2565,
+      "frames": 126,
+      "source_frame_start": 5903,
+      "camera_frame_start": 5903,
+      "camera_frame_end": 6029,
+      "camera_source_time_start": null,
+      "camera_source_time_end": null,
+      "camera": "camera-1",
+      "scale_percent": 100,
+      "occurrence_id": 5,
+      "reason": "enquadramento padrão do plano"
+    }
+  ],
+  "evidencias": {
+    "camera-1": {
+      "file": "evidencias/camera-1.jpg",
+      "output_frame": 254,
+      "time_seconds": 8.466666666666667,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 0,
+        "end_frame_exclusive": 508
+      }
+    },
+    "camera-2": {
+      "file": "evidencias/camera-2.jpg",
+      "output_frame": 947,
+      "time_seconds": 31.566666666666666,
+      "plan_scale_percent": 100,
+      "selected_run": {
+        "start_frame": 508,
+        "end_frame_exclusive": 1386
+      }
+    }
+  },
+  "validacao": {
+    "input_video_frames": 2565,
+    "output_video_frames": 2565,
+    "input_video_duration": 85.5,
+    "output_video_duration": 85.5,
+    "input_audio_codec": "aac",
+    "output_audio_codec": "aac",
+    "input_audio_packets": 4009,
+    "output_audio_packets": 4009,
+    "input_audio_duration": 85.5,
+    "output_audio_duration": 85.5,
+    "output_video_fps": "30/1",
+    "output_dimensions": [
+      1280,
+      720
+    ],
+    "input_aac_adts_sha256": "414241246244c4f71a36a303cba89b6965be891a9d3886648f986f288ea76456",
+    "output_aac_adts_sha256": "414241246244c4f71a36a303cba89b6965be891a9d3886648f986f288ea76456",
+    "aac_adts_sha256_identical": true,
+    "input_aac_adts_bytes": 2092869,
+    "output_aac_adts_bytes": 2092869,
+    "audio_exactly_preserved": true,
+    "frame_count_exact": true,
+    "duration_exact_to_frame": true,
+    "one_image_per_used_camera": true,
+    "all_passed": true
+  },
+  "ffmpeg_video_codec": "libx264 CRF 18, preset fast",
+  "audio": "AAC copiado do clean cut; sem recodificação; validado por SHA-256 do fluxo ADTS extraído"
+}

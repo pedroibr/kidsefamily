@@ -1,0 +1,176 @@
+{
+  "data": "2026-11-16",
+  "observacao": "Comparação do fluxo AAC ADTS e durações; não confirma sincronia labial contínua.",
+  "resultados": [
+    {
+      "pasta": "Clean Cuts/Clean Cut/Cliente - Goretti - cliente/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Cliente - Goretti - cliente/Render 02 - revisão CapCut/Multicâmera 01/cliente---goretti---cliente-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "3988c96a65b5fe962d756d315aee792694de706dd5a56f77649d5eaa9ed2e6ba",
+      "origem_audio": "Clean Cuts/Clean Cut/Cliente - Goretti - cliente/Render 02 - revisão CapCut/clean-cut-goretti-cliente.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Cliente - Joao/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Cliente - Joao/Render 02 - revisão CapCut/Teste multicâmera 01/joao-multicamera-teste-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "f588bcabbde7888be5a41072d809aeace0ab494b42c6dff2e012e0d010a230f5",
+      "origem_audio": "Clean Cuts/Clean Cut/Cliente - Joao/Render 02 - revisão CapCut/clean-cut-joao.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Cliente - Marta/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Cliente - Marta/Render 02 - revisão CapCut/Multicâmera 01/cliente---marta-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "008b7ddcc5c00550d1faa4f35fe188b8ed37b81ec4391e7c19a5e4f794dee10e",
+      "origem_audio": "Clean Cuts/Clean Cut/Cliente - Marta/Render 02 - revisão CapCut/clean-cut-marta.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Cliente - Rui/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera 01/cliente---rui-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "55ae03edc651b80c4ef6a40ad79db19a5c8c9a36a3973d028765130c10193317",
+      "origem_audio": "Clean Cuts/Clean Cut/Cliente - Rui/Render 02 - revisão CapCut/clean-cut-rui.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Cliente 6/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Cliente 6/Render 02 - revisão CapCut/Multicâmera 01/cliente-6-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "3acd8b868b1b97a4644bccf5592f1226203c24ea73575424f6fa9453406c7a6d",
+      "origem_audio": "Clean Cuts/Clean Cut/Cliente 6/Render 02 - revisão CapCut/clean-cut-cliente-6.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Cliente 7/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Cliente 7/Render 02 - revisão CapCut/Multicâmera 01/cliente-7-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "46c599eb15e280d410dd557eb91df768a77ebbc735677f13ed8e7fa2c3d47726",
+      "origem_audio": "Clean Cuts/Clean Cut/Cliente 7/Render 02 - revisão CapCut/clean-cut-cliente7.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Cliente 8/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Cliente 8/Render 02 - revisão CapCut/Multicâmera 01/cliente-8-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "a1f8f96d96c001b148cef65f01b74cb9c3ffc0fa95da49b8daa1cb88db0526a6",
+      "origem_audio": "Clean Cuts/Clean Cut/Cliente 8/Render 02 - revisão CapCut/clean-cut-cliente-8.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Colaborador - Dr Paulo/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Colaborador - Dr Paulo/Render 02 - revisão CapCut/Multicâmera 01/dr-paulo-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "3259a88f8145e0779ddbc5130bb7ad466445ebf07512a130b9a1963281f40e7d",
+      "origem_audio": "Clean Cuts/Clean Cut/Colaborador - Dr Paulo/Render 02 - revisão CapCut/clean-cut-dr-paulo.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Colaboradora - Dra Goretti/Render teste",
+      "video": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Dra Goretti/Render teste/Multicâmera 01/goretti-colaboradora-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "9018fcdcb1bdaf126b4edd982acaba5d64e887faf92b7095b08dba346028dc5f",
+      "origem_audio": "Clean Cuts/Clean Cut/Colaboradora - Dra Goretti/Render teste/clean-cut-goretti.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Colaboradora - Isabel/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera 01/isabel-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "3334aef692d3d4916e046b3ad5444ad79a2d6fbc6edb2b6799afb14d0be5b24b",
+      "origem_audio": "Clean Cuts/Clean Cut/Colaboradora - Isabel/Render 02 - revisão CapCut/clean-cut-isabel-audio-ajustado.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Colaboradora - Kathleen/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Kathleen/Render 02 - revisão CapCut/Multicâmera 01/kathleen-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "7d46fe2a6a1dce76c50ed0a0e6d3a7fe131d0306431c95b15ae24c45fae8d84f",
+      "origem_audio": "Clean Cuts/Clean Cut/Colaboradora - Kathleen/Render 02 - revisão CapCut/clean-cut-kathleen.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Colaboradora - Médica dentista/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera 01/medica-dentista-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "513535df222d022953ac191924bd7b7f90e49447c4d9726f0f523cc90153a2bc",
+      "origem_audio": "Clean Cuts/Clean Cut/Colaboradora - Médica dentista/Render 02 - revisão CapCut/clean-cut-medica-dentista.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Colaboradora - Paulina/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Paulina/Render 02 - revisão CapCut/Multicâmera 01/paulina-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "4f610c91e4b016c4b446ae12a3093e7c10bbbe711c2f17ddd9dd888d40b16885",
+      "origem_audio": "Clean Cuts/Clean Cut/Colaboradora - Paulina/Render 02 - revisão CapCut/clean-cut-paulina.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/Multicâmera 01/ana-nunes-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "414241246244c4f71a36a303cba89b6965be891a9d3886648f986f288ea76456",
+      "origem_audio": "Clean Cuts/Clean Cut/Colaboradora - Prótese dentária - Ana Nunes/Render 02 - revisão CapCut/clean-cut-ana-nunes.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Colaboradora - Recepção - Amabili/Render 02 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Colaboradora - Recepção - Amabili/Render 02 - revisão CapCut/Multicâmera 01/recepcao-amabili-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "1ba8481869582407ea393e49602dc937c93bb004d4e11bd479b17b20128d6699",
+      "origem_audio": "Clean Cuts/Clean Cut/Colaboradora - Recepção - Amabili/Render 02 - revisão CapCut/clean-cut-amabili.mp4"
+    },
+    {
+      "pasta": "Clean Cuts/Clean Cut/Cris - corte original/Render 04 - revisão CapCut",
+      "video": "Clean Cuts/Multicâmera e Zoom/Cris - corte original/Render 04 - revisão CapCut/Multicâmera 01/cris-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "e3e1dce8c380f7dcc8c135bac73866e11df4b502bbd1246e9b680d30ba8134ac",
+      "origem_audio": "Clean Cuts/Clean Cut/Cris - corte original/Render 04 - revisão CapCut/clean-cut-cris.mp4"
+    },
+    {
+      "pasta": "Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut",
+      "video": "Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/Multicâmera 01/jaina-multicamera-01.mp4",
+      "audio_igual": true,
+      "diferenca_segundos": 0.0,
+      "quadros_iguais": true,
+      "aprovacao_tecnica": true,
+      "audio_sha256": "466447b75f578e22375e4fd1499d9daa63d23fcb830b7d1aafb5983a4576d948",
+      "origem_audio": "Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/clean-cut-jaina.mp4"
+    }
+  ]
+}

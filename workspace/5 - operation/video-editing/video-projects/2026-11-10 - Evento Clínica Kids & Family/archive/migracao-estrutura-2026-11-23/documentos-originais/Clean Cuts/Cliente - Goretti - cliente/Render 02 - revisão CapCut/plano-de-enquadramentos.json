@@ -1,0 +1,108 @@
+{
+  "versao_formato": 1,
+  "srt": "selecao-ocorrencias-consolidada.srt",
+  "srt_sha256": "644158fc8277354cc43f2deb43beebbb951a33dabea42bddf52f0cd2b3f58d63",
+  "relogio": "fonte_original",
+  "camera_referencia": "referencia",
+  "fontes": [
+    {
+      "camera": "referencia",
+      "arquivo": "../../../Raw/03 - Clientes/Corte - Dra Goretti/Corte - Dra Goretti - cliente.mp4",
+      "sha256": "bbe7d7139c674725ed2db91a2e745c0fc8dc735ff9b28cdcc16b1b25331d9545",
+      "sincronizacao": "relógio da seleção"
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../../Raw/03 - Clientes/Corte - Dra Goretti/Camera 1 - Goretti - cliente.mp4",
+      "sha256": "b2b8e62038877587c91c3248c5ae488aaf234089a2fe76944737a64cdceb69a9",
+      "enquadramento": "frontal",
+      "mapeamento": "tempo_câmera = tempo_referência + (0.0002) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 0.9352. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../../Raw/03 - Clientes/Corte - Dra Goretti/Camera 2 - Goretti - cliente.mp4",
+      "sha256": "374c6e135e9bff46d57b819d80593637cbfde8c85c5250f7f0930b92726eb490",
+      "enquadramento": "lateral",
+      "mapeamento": "tempo_câmera = tempo_referência + (0.0002) segundos",
+      "evidencia": "Correlação PCM mono 4 kHz em três janelas de 6 s; coeficiente mínimo 0.9352. Áudio das câmeras pode ser compartilhado; conferir lábios e movimentos antes de usar."
+    }
+  ],
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 1,
+      "texto_literal": "E eu comecei a frequentar a doutora Cristiana por recomendação Trouxe o meu filho com 3 anos e a primeira abordagem foi calorosa, tal como eu disse inicialmente. atenta, cuidadosa, ao qual não deixou nenhumas marcas mais profundas emocionalmente no menino. E",
+      "inicio_srt": "00:00:57.233",
+      "fim_srt": "00:01:21.567",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:02.233",
+          "fim": "00:01:12.233",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+        }
+      ]
+    },
+    {
+      "numero_srt": 2,
+      "texto_literal": "estou a falar desta vertente porquê, não só por ser psicóloga, mas porque também foi algo que marcou a mim na minha infância, a minha primeira consulta, ou as consultas. Que eu tive não foram nada agradáveis. Ainda hoje, quando me sento numa cadeira, vêm essas memórias",
+      "inicio_srt": "00:01:21.567",
+      "fim_srt": "00:01:40.867",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:26.392",
+          "fim": "00:01:35.077",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+        }
+      ]
+    },
+    {
+      "numero_srt": 3,
+      "texto_literal": "e eu queria encontrar alguém que de facto. criasse memórias saudáveis nos meus filhos, nestas experiências que poderão sim surgir alguns medos. And com os meus filhos, primeiro com o mais velho e depois com as meninas, isto não aconteceu, pelo contrário. Eu achei delicioso when elas me perguntavam e estavam ansiosas para vir à consulta com eles. Eu olhava para elas e pensei, bem, isto é maravilhoso, porque efetivamente não é a minha experiência e acho que criar estas memórias nas crianças da ida ao dentista é fantástico. Fantástico.",
+      "inicio_srt": "00:01:40.867",
+      "fim_srt": "00:02:21.933",
+      "enquadramentos": [
+        {
+          "inicio": "00:01:45.867",
+          "fim": "00:01:55.867",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Introduzir o ângulo lateral durante a ocorrência e regressar ao frontal; ajustar o ponto exato pela fala e movimento na revisão."
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "arquivo": "clean-cut-goretti-cliente.mp4",
+    "sha256": "57d2b214348a84c5554b1a9caae0e2f9649bb43f5964a071e927bc7a2ed15524",
+    "instrucao": "Preservar integralmente o áudio do corte ajustado; trocar somente imagem."
+  },
+  "mapa_temporal": {
+    "arquivo": "mapa-temporal.json",
+    "sha256": "08e0bd24d72d9e524c69778ca7233279c034feee40adae5a3a1f8fa19468f891",
+    "instrucao": "Converter tempos originais para a timeline cortada usando ocorrências; as decisões cobrem intervalos contínuos, inclusive pausas entre legendas."
+  },
+  "limitacoes": [
+    "Plano editorial, não executado. Revisar sincronização audiovisual, enquadramento e pontos de troca no vídeo inteiro antes de montar.",
+    "Transcrição automática e limites carecem de revisão auditiva.",
+    "A correlação de áudio não comprova sincronia labial quando os arquivos compartilham a mesma trilha.",
+    "Os tempos sugeridos são pontos de partida; revisar fala, movimentos e sincronia labial antes de editar. Ocorrências curtas mantêm câmera frontal."
+  ],
+  "mapa_de_cameras": {
+    "arquivo": "../../../Raw/03 - Clientes/Corte - Dra Goretti/mapa-temporal-cameras.json",
+    "sha256": "05214a86816322b5edc8117c6e46bf329d31cd29a483849afac73091a21f8699",
+    "observacao": "Câmeras recortadas alinhadas à referência; arquivo contém tempos no original da entrevista mais longa. Usar mapeamento relativo aos cortes, não aplicar início original duas vezes."
+  },
+  "fonte_srt_transcricao": {
+    "arquivo": "selecao-tempo-original.srt",
+    "sha256": "dbf9dd2e46b04f06ef8d3916fdf1ff8c5432a9a1eabae179150897fba8a9a56f",
+    "observacao": "Texto automático agrupado por ocorrência sem correção; pode ter lacunas, sobreposições ou erros."
+  }
+}

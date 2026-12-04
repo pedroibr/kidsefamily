@@ -1,0 +1,304 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,47,&H00FFFFFF,&H00F000A0,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,3,1,2,40,40,270,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.25,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 123 969 l 218 969 218 1010 123 1010
+Dialogue: 1,0:00:00.00,0:00:00.25,Default,,0,0,0,,NÓS AINDA ESTÁVAMOS
+Dialogue: 0,0:00:00.25,0:00:00.66,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 215 969 l 348 969 348 1010 215 1010
+Dialogue: 1,0:00:00.25,0:00:00.66,Default,,0,0,0,,NÓS AINDA ESTÁVAMOS
+Dialogue: 0,0:00:00.66,0:00:01.40,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 345 969 l 596 969 596 1010 345 1010
+Dialogue: 1,0:00:00.66,0:00:01.40,Default,,0,0,0,,NÓS AINDA ESTÁVAMOS
+Dialogue: 0,0:00:01.40,0:00:01.56,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 255 969 l 325 969 325 1010 255 1010
+Dialogue: 1,0:00:01.40,0:00:01.56,Default,,0,0,0,,NO RIO DE
+Dialogue: 0,0:00:01.56,0:00:01.81,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 322 969 l 403 969 403 1010 322 1010
+Dialogue: 1,0:00:01.56,0:00:01.81,Default,,0,0,0,,NO RIO DE
+Dialogue: 0,0:00:01.81,0:00:01.97,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 400 969 l 465 969 465 1010 400 1010
+Dialogue: 1,0:00:01.81,0:00:01.97,Default,,0,0,0,,NO RIO DE
+Dialogue: 0,0:00:01.97,0:00:03.32,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 172 969 l 355 969 355 1010 172 1010
+Dialogue: 1,0:00:01.97,0:00:03.32,Default,,0,0,0,,JANEIRO FAZENDO
+Dialogue: 0,0:00:03.32,0:00:03.78,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 352 969 l 547 969 547 1010 352 1010
+Dialogue: 1,0:00:03.32,0:00:03.78,Default,,0,0,0,,JANEIRO FAZENDO
+Dialogue: 0,0:00:03.78,0:00:05.28,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 51 969 l 341 969 341 1010 51 1010
+Dialogue: 1,0:00:03.78,0:00:05.28,Default,,0,0,0,,TRATAMENTO. DOS DENTINHOS
+Dialogue: 0,0:00:05.28,0:00:05.43,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 338 969 l 431 969 431 1010 338 1010
+Dialogue: 1,0:00:05.28,0:00:05.43,Default,,0,0,0,,TRATAMENTO. DOS DENTINHOS
+Dialogue: 0,0:00:05.43,0:00:06.00,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 428 969 l 668 969 668 1010 428 1010
+Dialogue: 1,0:00:05.43,0:00:06.00,Default,,0,0,0,,TRATAMENTO. DOS DENTINHOS
+Dialogue: 0,0:00:06.00,0:00:06.24,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 228 969 l 293 969 293 1010 228 1010
+Dialogue: 1,0:00:06.00,0:00:06.24,Default,,0,0,0,,DA LETÍCIA E
+Dialogue: 0,0:00:06.24,0:00:07.10,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 290 969 l 455 969 455 1010 290 1010
+Dialogue: 1,0:00:06.24,0:00:07.10,Default,,0,0,0,,DA LETÍCIA E
+Dialogue: 0,0:00:07.10,0:00:07.19,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 452 969 l 491 969 491 1010 452 1010
+Dialogue: 1,0:00:07.10,0:00:07.19,Default,,0,0,0,,DA LETÍCIA E
+Dialogue: 0,0:00:07.19,0:00:07.28,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 208 969 l 248 969 248 1010 208 1010
+Dialogue: 1,0:00:07.19,0:00:07.28,Default,,0,0,0,,A DENTISTA LÁ
+Dialogue: 0,0:00:07.28,0:00:08.00,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 245 969 l 451 969 451 1010 245 1010
+Dialogue: 1,0:00:07.28,0:00:08.00,Default,,0,0,0,,A DENTISTA LÁ
+Dialogue: 0,0:00:08.00,0:00:08.36,Default,,0,0,0,,A DENTISTA LÁ
+Dialogue: 0,0:00:08.36,0:00:08.72,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 448 969 l 511 969 511 1010 448 1010
+Dialogue: 1,0:00:08.36,0:00:08.72,Default,,0,0,0,,A DENTISTA LÁ
+Dialogue: 0,0:00:08.72,0:00:09.45,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 135 969 l 349 969 349 1010 135 1010
+Dialogue: 1,0:00:08.72,0:00:09.45,Default,,0,0,0,,CONHECIA A DOUTORA
+Dialogue: 0,0:00:09.45,0:00:09.54,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 346 969 l 386 969 386 1010 346 1010
+Dialogue: 1,0:00:09.45,0:00:09.54,Default,,0,0,0,,CONHECIA A DOUTORA
+Dialogue: 0,0:00:09.54,0:00:10.42,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 383 969 l 584 969 584 1010 383 1010
+Dialogue: 1,0:00:09.54,0:00:10.42,Default,,0,0,0,,CONHECIA A DOUTORA
+Dialogue: 0,0:00:10.42,0:00:10.70,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 244 969 l 348 969 348 1010 244 1010
+Dialogue: 1,0:00:10.42,0:00:10.70,Default,,0,0,0,,CRIS E NOS
+Dialogue: 0,0:00:10.70,0:00:10.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 345 969 l 384 969 384 1010 345 1010
+Dialogue: 1,0:00:10.70,0:00:10.80,Default,,0,0,0,,CRIS E NOS
+Dialogue: 0,0:00:10.80,0:00:11.11,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 381 969 l 476 969 476 1010 381 1010
+Dialogue: 1,0:00:10.80,0:00:11.11,Default,,0,0,0,,CRIS E NOS
+Dialogue: 0,0:00:11.11,0:00:11.86,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 154 969 l 330 969 330 1010 154 1010
+Dialogue: 1,0:00:11.11,0:00:11.86,Default,,0,0,0,,INDICOU A DOUTORA
+Dialogue: 0,0:00:11.86,0:00:11.93,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 327 969 l 367 969 367 1010 327 1010
+Dialogue: 1,0:00:11.86,0:00:11.93,Default,,0,0,0,,INDICOU A DOUTORA
+Dialogue: 0,0:00:11.93,0:00:12.66,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 364 969 l 565 969 565 1010 364 1010
+Dialogue: 1,0:00:11.93,0:00:12.66,Default,,0,0,0,,INDICOU A DOUTORA
+Dialogue: 0,0:00:12.66,0:00:13.20,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 205 969 l 309 969 309 1010 205 1010
+Dialogue: 1,0:00:12.66,0:00:13.20,Default,,0,0,0,,CRIS PARA QUE
+Dialogue: 0,0:00:13.20,0:00:13.47,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 306 969 l 422 969 422 1010 306 1010
+Dialogue: 1,0:00:13.20,0:00:13.47,Default,,0,0,0,,CRIS PARA QUE
+Dialogue: 0,0:00:13.47,0:00:13.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 419 969 l 514 969 514 1010 419 1010
+Dialogue: 1,0:00:13.47,0:00:13.80,Default,,0,0,0,,CRIS PARA QUE
+Dialogue: 0,0:00:13.80,0:00:14.20,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 57 969 l 166 969 166 1010 57 1010
+Dialogue: 1,0:00:13.80,0:00:14.20,Default,,0,0,0,,AQUI QUANDO ESTIVÉSSEMOS,
+Dialogue: 0,0:00:14.20,0:00:14.61,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 163 969 l 341 969 341 1010 163 1010
+Dialogue: 1,0:00:14.20,0:00:14.61,Default,,0,0,0,,AQUI QUANDO ESTIVÉSSEMOS,
+Dialogue: 0,0:00:14.61,0:00:15.60,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 338 969 l 662 969 662 1010 338 1010
+Dialogue: 1,0:00:14.61,0:00:15.60,Default,,0,0,0,,AQUI QUANDO ESTIVÉSSEMOS,
+Dialogue: 0,0:00:15.60,0:00:16.81,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 152 969 l 528 969 528 1010 152 1010
+Dialogue: 1,0:00:15.60,0:00:16.81,Default,,0,0,0,,CONTINUÁSSEMOS O
+Dialogue: 0,0:00:16.81,0:00:16.90,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 525 969 l 567 969 567 1010 525 1010
+Dialogue: 1,0:00:16.81,0:00:16.90,Default,,0,0,0,,CONTINUÁSSEMOS O
+Dialogue: 0,0:00:16.90,0:00:17.83,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 102 969 l 381 969 381 1010 102 1010
+Dialogue: 1,0:00:16.90,0:00:17.83,Default,,0,0,0,,TRATAMENTO DA LETÍCIA.
+Dialogue: 0,0:00:17.83,0:00:18.01,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 378 969 l 444 969 444 1010 378 1010
+Dialogue: 1,0:00:17.83,0:00:18.01,Default,,0,0,0,,TRATAMENTO DA LETÍCIA.
+Dialogue: 0,0:00:18.01,0:00:19.00,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 441 969 l 617 969 617 1010 441 1010
+Dialogue: 1,0:00:18.01,0:00:19.00,Default,,0,0,0,,TRATAMENTO DA LETÍCIA.
+Dialogue: 0,0:00:19.00,0:00:19.22,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 236 969 l 332 969 332 1010 236 1010
+Dialogue: 1,0:00:19.00,0:00:19.22,Default,,0,0,0,,NÃO ERA SÓ
+Dialogue: 0,0:00:19.22,0:00:19.44,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 329 969 l 420 969 420 1010 329 1010
+Dialogue: 1,0:00:19.22,0:00:19.44,Default,,0,0,0,,NÃO ERA SÓ
+Dialogue: 0,0:00:19.44,0:00:19.59,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 417 969 l 484 969 484 1010 417 1010
+Dialogue: 1,0:00:19.44,0:00:19.59,Default,,0,0,0,,NÃO ERA SÓ
+Dialogue: 0,0:00:19.59,0:00:19.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 180 969 l 280 969 280 1010 180 1010
+Dialogue: 1,0:00:19.59,0:00:19.80,Default,,0,0,0,,UMA QUESTÃO DA
+Dialogue: 0,0:00:19.80,0:00:20.31,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 277 969 l 476 969 476 1010 277 1010
+Dialogue: 1,0:00:19.80,0:00:20.31,Default,,0,0,0,,UMA QUESTÃO DA
+Dialogue: 0,0:00:20.31,0:00:20.45,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 473 969 l 539 969 539 1010 473 1010
+Dialogue: 1,0:00:20.31,0:00:20.45,Default,,0,0,0,,UMA QUESTÃO DA
+Dialogue: 0,0:00:20.45,0:00:21.03,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 86 969 l 306 969 306 1010 86 1010
+Dialogue: 1,0:00:20.45,0:00:21.03,Default,,0,0,0,,PROJEÇÃO DOS DENTINHOS
+Dialogue: 0,0:00:21.03,0:00:21.25,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 303 969 l 396 969 396 1010 303 1010
+Dialogue: 1,0:00:21.03,0:00:21.25,Default,,0,0,0,,PROJEÇÃO DOS DENTINHOS
+Dialogue: 0,0:00:21.25,0:00:21.88,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 393 969 l 633 969 633 1010 393 1010
+Dialogue: 1,0:00:21.25,0:00:21.88,Default,,0,0,0,,PROJEÇÃO DOS DENTINHOS
+Dialogue: 0,0:00:21.88,0:00:22.32,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 170 969 l 287 969 287 1010 170 1010
+Dialogue: 1,0:00:21.88,0:00:22.32,Default,,0,0,0,,PARA FRENTE. ERA
+Dialogue: 0,0:00:22.32,0:00:22.60,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 284 969 l 461 969 461 1010 284 1010
+Dialogue: 1,0:00:22.32,0:00:22.60,Default,,0,0,0,,PARA FRENTE. ERA
+Dialogue: 0,0:00:22.60,0:00:22.86,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 458 969 l 549 969 549 1010 458 1010
+Dialogue: 1,0:00:22.60,0:00:22.86,Default,,0,0,0,,PARA FRENTE. ERA
+Dialogue: 0,0:00:22.86,0:00:23.20,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 178 969 l 297 969 297 1010 178 1010
+Dialogue: 1,0:00:22.86,0:00:23.20,Default,,0,0,0,,ALGO MUITO MAIS
+Dialogue: 0,0:00:23.20,0:00:23.65,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 294 969 l 434 969 434 1010 294 1010
+Dialogue: 1,0:00:23.20,0:00:23.65,Default,,0,0,0,,ALGO MUITO MAIS
+Dialogue: 0,0:00:23.65,0:00:24.00,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 431 969 l 541 969 541 1010 431 1010
+Dialogue: 1,0:00:23.65,0:00:24.00,Default,,0,0,0,,ALGO MUITO MAIS
+Dialogue: 0,0:00:24.00,0:00:24.60,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 215 969 l 362 969 362 1010 215 1010
+Dialogue: 1,0:00:24.00,0:00:24.60,Default,,0,0,0,,AMPLO QUE IA
+Dialogue: 0,0:00:24.60,0:00:24.86,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 359 969 l 454 969 454 1010 359 1010
+Dialogue: 1,0:00:24.60,0:00:24.86,Default,,0,0,0,,AMPLO QUE IA
+Dialogue: 0,0:00:24.86,0:00:25.03,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 451 969 l 504 969 504 1010 451 1010
+Dialogue: 1,0:00:24.86,0:00:25.03,Default,,0,0,0,,AMPLO QUE IA
+Dialogue: 0,0:00:25.03,0:00:25.27,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 195 969 l 285 969 285 1010 195 1010
+Dialogue: 1,0:00:25.03,0:00:25.27,Default,,0,0,0,,SER TRATADO. E
+Dialogue: 0,0:00:25.27,0:00:26.10,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 282 969 l 488 969 488 1010 282 1010
+Dialogue: 1,0:00:25.27,0:00:26.10,Default,,0,0,0,,SER TRATADO. E
+Dialogue: 0,0:00:26.10,0:00:26.20,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 485 969 l 524 969 524 1010 485 1010
+Dialogue: 1,0:00:26.10,0:00:26.20,Default,,0,0,0,,SER TRATADO. E
+Dialogue: 0,0:00:26.20,0:00:26.30,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 203 969 l 243 969 243 1010 203 1010
+Dialogue: 1,0:00:26.20,0:00:26.30,Default,,0,0,0,,A MELHORA FOI
+Dialogue: 0,0:00:26.30,0:00:27.02,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 240 969 l 442 969 442 1010 240 1010
+Dialogue: 1,0:00:26.30,0:00:27.02,Default,,0,0,0,,A MELHORA FOI
+Dialogue: 0,0:00:27.02,0:00:27.33,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 439 969 l 517 969 517 1010 439 1010
+Dialogue: 1,0:00:27.02,0:00:27.33,Default,,0,0,0,,A MELHORA FOI
+Dialogue: 0,0:00:27.33,0:00:27.84,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 162 969 l 301 969 301 1010 162 1010
+Dialogue: 1,0:00:27.33,0:00:27.84,Default,,0,0,0,,MUITO GRANDE. FOI
+Dialogue: 0,0:00:27.84,0:00:28.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 298 969 l 482 969 482 1010 298 1010
+Dialogue: 1,0:00:27.84,0:00:28.80,Default,,0,0,0,,MUITO GRANDE. FOI
+Dialogue: 0,0:00:28.80,0:00:28.97,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 479 969 l 557 969 557 1010 479 1010
+Dialogue: 1,0:00:28.80,0:00:28.97,Default,,0,0,0,,MUITO GRANDE. FOI
+Dialogue: 0,0:00:28.97,0:00:29.26,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 187 969 l 327 969 327 1010 187 1010
+Dialogue: 1,0:00:28.97,0:00:29.26,Default,,0,0,0,,MUITO RÁPIDO, O
+Dialogue: 0,0:00:29.26,0:00:29.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 324 969 l 493 969 493 1010 324 1010
+Dialogue: 1,0:00:29.26,0:00:29.80,Default,,0,0,0,,MUITO RÁPIDO, O
+Dialogue: 0,0:00:29.80,0:00:29.89,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 490 969 l 532 969 532 1010 490 1010
+Dialogue: 1,0:00:29.80,0:00:29.89,Default,,0,0,0,,MUITO RÁPIDO, O
+Dialogue: 0,0:00:29.89,0:00:30.62,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 115 969 l 330 969 330 1010 115 1010
+Dialogue: 1,0:00:29.89,0:00:30.62,Default,,0,0,0,,ROSTINHO DELA MUDOU,
+Dialogue: 0,0:00:30.62,0:00:30.99,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 327 969 l 441 969 441 1010 327 1010
+Dialogue: 1,0:00:30.62,0:00:30.99,Default,,0,0,0,,ROSTINHO DELA MUDOU,
+Dialogue: 0,0:00:30.99,0:00:31.62,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 438 969 l 604 969 604 1010 438 1010
+Dialogue: 1,0:00:30.99,0:00:31.62,Default,,0,0,0,,ROSTINHO DELA MUDOU,
+Dialogue: 0,0:00:31.62,0:00:32.26,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 47 969 l 241 969 241 1010 47 1010
+Dialogue: 1,0:00:31.62,0:00:32.26,Default,,0,0,0,,ALTEROU COMPLETAMENTE, OS
+Dialogue: 0,0:00:32.26,0:00:33.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 238 969 l 608 969 608 1010 238 1010
+Dialogue: 1,0:00:32.26,0:00:33.80,Default,,0,0,0,,ALTEROU COMPLETAMENTE, OS
+Dialogue: 0,0:00:33.80,0:00:33.98,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 605 969 l 672 969 672 1010 605 1010
+Dialogue: 1,0:00:33.80,0:00:33.98,Default,,0,0,0,,ALTEROU COMPLETAMENTE, OS
+Dialogue: 0,0:00:33.98,0:00:34.81,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 80 969 l 320 969 320 1010 80 1010
+Dialogue: 1,0:00:33.98,0:00:34.81,Default,,0,0,0,,DENTINHOS FICARAM MUITO
+Dialogue: 0,0:00:34.81,0:00:35.45,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 317 969 l 503 969 503 1010 317 1010
+Dialogue: 1,0:00:34.81,0:00:35.45,Default,,0,0,0,,DENTINHOS FICARAM MUITO
+Dialogue: 0,0:00:35.45,0:00:35.91,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 500 969 l 639 969 639 1010 500 1010
+Dialogue: 1,0:00:35.45,0:00:35.91,Default,,0,0,0,,DENTINHOS FICARAM MUITO
+Dialogue: 0,0:00:35.91,0:00:36.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 143 969 l 323 969 323 1010 143 1010
+Dialogue: 1,0:00:35.91,0:00:36.80,Default,,0,0,0,,CERTOS. ELA PASSOU
+Dialogue: 0,0:00:36.80,0:00:37.02,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 320 969 l 408 969 408 1010 320 1010
+Dialogue: 1,0:00:36.80,0:00:37.02,Default,,0,0,0,,CERTOS. ELA PASSOU
+Dialogue: 0,0:00:37.02,0:00:37.46,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 405 969 l 576 969 576 1010 405 1010
+Dialogue: 1,0:00:37.02,0:00:37.46,Default,,0,0,0,,CERTOS. ELA PASSOU
+Dialogue: 0,0:00:37.46,0:00:37.53,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 152 969 l 192 969 192 1010 152 1010
+Dialogue: 1,0:00:37.46,0:00:37.53,Default,,0,0,0,,A RESPIRAR MELHOR
+Dialogue: 0,0:00:37.53,0:00:38.11,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 189 969 l 395 969 395 1010 189 1010
+Dialogue: 1,0:00:37.53,0:00:38.11,Default,,0,0,0,,A RESPIRAR MELHOR
+Dialogue: 0,0:00:38.11,0:00:38.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 392 969 l 568 969 568 1010 392 1010
+Dialogue: 1,0:00:38.11,0:00:38.80,Default,,0,0,0,,A RESPIRAR MELHOR
+Dialogue: 0,0:00:38.80,0:00:39.02,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 160 969 l 256 969 256 1010 160 1010
+Dialogue: 1,0:00:38.80,0:00:39.02,Default,,0,0,0,,NÃO CHUPAVA MAIS
+Dialogue: 0,0:00:39.02,0:00:39.54,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 253 969 l 452 969 452 1010 253 1010
+Dialogue: 1,0:00:39.02,0:00:39.54,Default,,0,0,0,,NÃO CHUPAVA MAIS
+Dialogue: 0,0:00:39.54,0:00:39.84,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 449 969 l 559 969 559 1010 449 1010
+Dialogue: 1,0:00:39.54,0:00:39.84,Default,,0,0,0,,NÃO CHUPAVA MAIS
+Dialogue: 0,0:00:39.84,0:00:39.97,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 158 969 l 200 969 200 1010 158 1010
+Dialogue: 1,0:00:39.84,0:00:39.97,Default,,0,0,0,,O DEDINHO, PERDEU
+Dialogue: 0,0:00:39.97,0:00:40.58,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 197 969 l 395 969 395 1010 197 1010
+Dialogue: 1,0:00:39.97,0:00:40.58,Default,,0,0,0,,O DEDINHO, PERDEU
+Dialogue: 0,0:00:40.58,0:00:41.02,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 392 969 l 561 969 561 1010 392 1010
+Dialogue: 1,0:00:40.58,0:00:41.02,Default,,0,0,0,,O DEDINHO, PERDEU
+Dialogue: 0,0:00:41.02,0:00:41.09,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 212 969 l 254 969 254 1010 212 1010
+Dialogue: 1,0:00:41.02,0:00:41.09,Default,,0,0,0,,O HÁBITO COM
+Dialogue: 0,0:00:41.09,0:00:41.53,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 251 969 l 410 969 410 1010 251 1010
+Dialogue: 1,0:00:41.09,0:00:41.53,Default,,0,0,0,,O HÁBITO COM
+Dialogue: 0,0:00:41.53,0:00:41.75,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 407 969 l 507 969 507 1010 407 1010
+Dialogue: 1,0:00:41.53,0:00:41.75,Default,,0,0,0,,O HÁBITO COM
+Dialogue: 0,0:00:41.75,0:00:42.04,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 260 969 l 302 969 302 1010 260 1010
+Dialogue: 1,0:00:41.75,0:00:42.04,Default,,0,0,0,,O USO DO
+Dialogue: 0,0:00:42.04,0:00:42.12,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 299 969 l 394 969 394 1010 299 1010
+Dialogue: 1,0:00:42.04,0:00:42.12,Default,,0,0,0,,O USO DO
+Dialogue: 0,0:00:42.12,0:00:42.19,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 391 969 l 459 969 459 1010 391 1010
+Dialogue: 1,0:00:42.12,0:00:42.19,Default,,0,0,0,,O USO DO
+Dialogue: 0,0:00:42.19,0:00:42.78,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 137 969 l 357 969 357 1010 137 1010
+Dialogue: 1,0:00:42.19,0:00:42.78,Default,,0,0,0,,APARELHO TAMBÉM. À
+Dialogue: 0,0:00:42.78,0:00:43.23,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 354 969 l 545 969 545 1010 354 1010
+Dialogue: 1,0:00:42.78,0:00:43.23,Default,,0,0,0,,APARELHO TAMBÉM. À
+Dialogue: 0,0:00:43.23,0:00:43.30,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 542 969 l 582 969 582 1010 542 1010
+Dialogue: 1,0:00:43.23,0:00:43.30,Default,,0,0,0,,APARELHO TAMBÉM. À
+Dialogue: 0,0:00:43.30,0:00:43.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 92 969 l 225 969 225 1010 92 1010
+Dialogue: 1,0:00:43.30,0:00:43.80,Default,,0,0,0,,NOITE MELHOROU MUITO A
+Dialogue: 0,0:00:43.80,0:00:44.25,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 222 969 l 454 969 454 1010 222 1010
+Dialogue: 1,0:00:43.80,0:00:44.25,Default,,0,0,0,,NOITE MELHOROU MUITO A
+Dialogue: 0,0:00:44.25,0:00:44.53,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 451 969 l 627 969 627 1010 451 1010
+Dialogue: 1,0:00:44.25,0:00:44.53,Default,,0,0,0,,NOITE MELHOROU MUITO A
+Dialogue: 0,0:00:44.53,0:00:44.97,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 151 969 l 366 969 366 1010 151 1010
+Dialogue: 1,0:00:44.53,0:00:44.97,Default,,0,0,0,,CONDIÇÃO DE SAÚDE
+Dialogue: 0,0:00:44.97,0:00:45.08,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 363 969 l 428 969 428 1010 363 1010
+Dialogue: 1,0:00:44.97,0:00:45.08,Default,,0,0,0,,CONDIÇÃO DE SAÚDE
+Dialogue: 0,0:00:45.08,0:00:45.36,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 425 969 l 569 969 569 1010 425 1010
+Dialogue: 1,0:00:45.08,0:00:45.36,Default,,0,0,0,,CONDIÇÃO DE SAÚDE
+Dialogue: 0,0:00:45.36,0:00:45.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 174 969 l 299 969 299 1010 174 1010
+Dialogue: 1,0:00:45.36,0:00:45.80,Default,,0,0,0,,DELA. AH, BUSQUE
+Dialogue: 0,0:00:45.80,0:00:46.20,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 296 969 l 375 969 375 1010 296 1010
+Dialogue: 1,0:00:45.80,0:00:46.20,Default,,0,0,0,,DELA. AH, BUSQUE
+Dialogue: 0,0:00:46.20,0:00:46.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 372 969 l 545 969 545 1010 372 1010
+Dialogue: 1,0:00:46.20,0:00:46.80,Default,,0,0,0,,DELA. AH, BUSQUE
+Dialogue: 0,0:00:46.80,0:00:46.90,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 182 969 l 224 969 224 1010 182 1010
+Dialogue: 1,0:00:46.80,0:00:46.90,Default,,0,0,0,,O QUANTO ANTES
+Dialogue: 0,0:00:46.90,0:00:47.51,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 221 969 l 397 969 397 1010 221 1010
+Dialogue: 1,0:00:46.90,0:00:47.51,Default,,0,0,0,,O QUANTO ANTES
+Dialogue: 0,0:00:47.51,0:00:48.02,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 394 969 l 537 969 537 1010 394 1010
+Dialogue: 1,0:00:47.51,0:00:48.02,Default,,0,0,0,,O QUANTO ANTES
+Dialogue: 0,0:00:48.02,0:00:48.12,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 138 969 l 180 969 180 1010 138 1010
+Dialogue: 1,0:00:48.02,0:00:48.12,Default,,0,0,0,,O TRATAMENTO. PARA
+Dialogue: 0,0:00:48.12,0:00:49.13,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 177 969 l 467 969 467 1010 177 1010
+Dialogue: 1,0:00:48.12,0:00:49.13,Default,,0,0,0,,O TRATAMENTO. PARA
+Dialogue: 0,0:00:49.13,0:00:49.53,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 464 969 l 581 969 581 1010 464 1010
+Dialogue: 1,0:00:49.13,0:00:49.53,Default,,0,0,0,,O TRATAMENTO. PARA
+Dialogue: 0,0:00:49.53,0:00:49.63,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 226 969 l 268 969 268 1010 226 1010
+Dialogue: 1,0:00:49.53,0:00:49.63,Default,,0,0,0,,O SEU FILHO.
+Dialogue: 0,0:00:49.63,0:00:49.93,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 265 969 l 357 969 357 1010 265 1010
+Dialogue: 1,0:00:49.63,0:00:49.93,Default,,0,0,0,,O SEU FILHO.
+Dialogue: 0,0:00:49.93,0:00:50.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 354 969 l 493 969 493 1010 354 1010
+Dialogue: 1,0:00:49.93,0:00:50.80,Default,,0,0,0,,O SEU FILHO.
+Dialogue: 0,0:00:50.80,0:00:51.14,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 166 969 l 344 969 344 1010 166 1010
+Dialogue: 1,0:00:50.80,0:00:51.14,Default,,0,0,0,,QUANDO EU TENHO
+Dialogue: 0,0:00:51.14,0:00:51.25,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 341 969 l 408 969 408 1010 341 1010
+Dialogue: 1,0:00:51.14,0:00:51.25,Default,,0,0,0,,QUANDO EU TENHO
+Dialogue: 0,0:00:51.25,0:00:51.53,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 405 969 l 553 969 553 1010 405 1010
+Dialogue: 1,0:00:51.25,0:00:51.53,Default,,0,0,0,,QUANDO EU TENHO
+Dialogue: 0,0:00:51.53,0:00:52.32,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 163 969 l 492 969 492 1010 163 1010
+Dialogue: 1,0:00:51.53,0:00:52.32,Default,,0,0,0,,OPORTUNIDADE, EU
+Dialogue: 0,0:00:52.32,0:00:52.43,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 489 969 l 556 969 556 1010 489 1010
+Dialogue: 1,0:00:52.32,0:00:52.43,Default,,0,0,0,,OPORTUNIDADE, EU
+Dialogue: 0,0:00:52.43,0:00:52.82,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 109 969 l 375 969 375 1010 109 1010
+Dialogue: 1,0:00:52.43,0:00:52.82,Default,,0,0,0,,INDICO LOGO A DOUTORA
+Dialogue: 0,0:00:52.82,0:00:52.88,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 372 969 l 412 969 412 1010 372 1010
+Dialogue: 1,0:00:52.82,0:00:52.88,Default,,0,0,0,,INDICO LOGO A DOUTORA
+Dialogue: 0,0:00:52.88,0:00:53.26,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 409 969 l 610 969 610 1010 409 1010
+Dialogue: 1,0:00:52.88,0:00:53.26,Default,,0,0,0,,INDICO LOGO A DOUTORA
+Dialogue: 0,0:00:53.26,0:00:53.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 162 969 l 277 969 277 1010 162 1010
+Dialogue: 1,0:00:53.26,0:00:53.80,Default,,0,0,0,,CRIS. SEMPRE FALO
+Dialogue: 0,0:00:53.80,0:00:54.15,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 274 969 l 446 969 446 1010 274 1010
+Dialogue: 1,0:00:53.80,0:00:54.15,Default,,0,0,0,,CRIS. SEMPRE FALO
+Dialogue: 0,0:00:54.15,0:00:54.39,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 443 969 l 557 969 557 1010 443 1010
+Dialogue: 1,0:00:54.15,0:00:54.39,Default,,0,0,0,,CRIS. SEMPRE FALO
+Dialogue: 0,0:00:54.39,0:00:54.48,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 219 969 l 293 969 293 1010 219 1010
+Dialogue: 1,0:00:54.39,0:00:54.48,Default,,0,0,0,,UM GRUPO DE
+Dialogue: 0,0:00:54.48,0:00:54.77,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 290 969 l 438 969 438 1010 290 1010
+Dialogue: 1,0:00:54.48,0:00:54.77,Default,,0,0,0,,UM GRUPO DE
+Dialogue: 0,0:00:54.77,0:00:54.88,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 435 969 l 500 969 500 1010 435 1010
+Dialogue: 1,0:00:54.77,0:00:54.88,Default,,0,0,0,,UM GRUPO DE
+Dialogue: 0,0:00:54.88,0:00:55.34,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 165 969 l 342 969 342 1010 165 1010
+Dialogue: 1,0:00:54.88,0:00:55.34,Default,,0,0,0,,AMIGOS: OLHA, ELA
+Dialogue: 0,0:00:55.34,0:00:55.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 339 969 l 469 969 469 1010 339 1010
+Dialogue: 1,0:00:55.34,0:00:55.80,Default,,0,0,0,,AMIGOS: OLHA, ELA
+Dialogue: 0,0:00:55.80,0:00:56.09,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 466 969 l 554 969 554 1010 466 1010
+Dialogue: 1,0:00:55.80,0:00:56.09,Default,,0,0,0,,AMIGOS: OLHA, ELA
+Dialogue: 0,0:00:56.09,0:00:56.18,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 143 969 l 182 969 182 1010 143 1010
+Dialogue: 1,0:00:56.09,0:00:56.18,Default,,0,0,0,,É EXCELENTE. INDICO
+Dialogue: 0,0:00:56.18,0:00:57.23,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 179 969 l 431 969 431 1010 179 1010
+Dialogue: 1,0:00:56.18,0:00:57.23,Default,,0,0,0,,É EXCELENTE. INDICO
+Dialogue: 0,0:00:57.23,0:00:57.99,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 428 969 l 576 969 576 1010 428 1010
+Dialogue: 1,0:00:57.23,0:00:57.99,Default,,0,0,0,,É EXCELENTE. INDICO
+Dialogue: 0,0:00:57.99,0:00:58.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 171 969 l 338 969 338 1010 171 1010
+Dialogue: 1,0:00:57.99,0:00:58.80,Default,,0,0,0,,MESMO, PORQUE O
+Dialogue: 0,0:00:58.80,0:00:59.16,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 335 969 l 509 969 509 1010 335 1010
+Dialogue: 1,0:00:58.80,0:00:59.16,Default,,0,0,0,,MESMO, PORQUE O
+Dialogue: 0,0:00:59.16,0:00:59.22,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 506 969 l 548 969 548 1010 506 1010
+Dialogue: 1,0:00:59.16,0:00:59.22,Default,,0,0,0,,MESMO, PORQUE O
+Dialogue: 0,0:00:59.22,0:00:59.39,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 246 969 l 341 969 341 1010 246 1010
+Dialogue: 1,0:00:59.22,0:00:59.39,Default,,0,0,0,,QUE É BOM
+Dialogue: 0,0:00:59.39,0:00:59.46,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 338 969 l 377 969 377 1010 338 1010
+Dialogue: 1,0:00:59.39,0:00:59.46,Default,,0,0,0,,QUE É BOM
+Dialogue: 0,0:00:59.46,0:00:59.64,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 374 969 l 474 969 474 1010 374 1010
+Dialogue: 1,0:00:59.46,0:00:59.64,Default,,0,0,0,,QUE É BOM
+Dialogue: 0,0:00:59.64,0:00:59.70,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 240 969 l 279 969 279 1010 240 1010
+Dialogue: 1,0:00:59.64,0:00:59.70,Default,,0,0,0,,É PARA SER
+Dialogue: 0,0:00:59.70,0:00:59.97,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 276 969 l 392 969 392 1010 276 1010
+Dialogue: 1,0:00:59.70,0:00:59.97,Default,,0,0,0,,É PARA SER
+Dialogue: 0,0:00:59.97,0:01:00.12,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 389 969 l 479 969 479 1010 389 1010
+Dialogue: 1,0:00:59.97,0:01:00.12,Default,,0,0,0,,É PARA SER
+Dialogue: 0,0:01:00.12,0:01:00.80,Default,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&HF000A0&}m 254 969 l 465 969 465 1010 254 1010
+Dialogue: 1,0:01:00.12,0:01:00.80,Default,,0,0,0,,INDICADO,

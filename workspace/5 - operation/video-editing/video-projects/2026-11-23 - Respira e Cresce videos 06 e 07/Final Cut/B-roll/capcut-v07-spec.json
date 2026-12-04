@@ -1,0 +1,81 @@
+{
+  "name": "Respira_e_Cresce_V07_Broll",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "tracks": [
+    {
+      "type": "video",
+      "name": "Principal",
+      "items": [
+        {
+          "ref": "principal",
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/cristianemartins/workspace/5 - operation/campaigns/onipresente-primeira-consulta-local/ads/V07 - dentes-em-ordem-e-respiracao/video-v2.mp4",
+          "start": 0,
+          "duration": 149.413,
+          "volume": 1
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "name": "B-roll",
+      "items": [
+        {
+          "ref": "BR20",
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Respira e Cresce videos 06 e 07/Raw/B-roll/BR20-crianca-deitada-cama-movimenta-se.mov",
+          "start": 0,
+          "duration": 4,
+          "sourceStart": 2,
+          "volume": 0,
+          "scale": 3.172
+        },
+        {
+          "ref": "BR14",
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Respira e Cresce videos 06 e 07/Raw/B-roll/BR14-crianca-dormindo-abracada-ursinho.mov",
+          "start": 21,
+          "duration": 4,
+          "sourceStart": 1,
+          "volume": 0,
+          "scale": 3.1459
+        },
+        {
+          "ref": "BR21",
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Respira e Cresce videos 06 e 07/Raw/B-roll/BR21-crianca-dormindo-boca-aberta-perfil.mp4",
+          "start": 40,
+          "duration": 3,
+          "sourceStart": 0.3,
+          "volume": 0,
+          "scale": 2.5983
+        },
+        {
+          "ref": "BR13",
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Respira e Cresce videos 06 e 07/Raw/B-roll/BR13-crianca-desenhando-mesa-adulto-fundo.mov",
+          "start": 60,
+          "duration": 4,
+          "sourceStart": 0.5,
+          "volume": 0,
+          "scale": 3.1459
+        },
+        {
+          "ref": "BR10",
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Respira e Cresce videos 06 e 07/Raw/B-roll/BR10-dentista-mostra-modelo-dentario-menina.mov",
+          "start": 90,
+          "duration": 5,
+          "sourceStart": 3,
+          "volume": 0,
+          "scale": 3.1835
+        },
+        {
+          "ref": "BR16",
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Respira e Cresce videos 06 e 07/Raw/B-roll/BR16-crianca-acompanhante-dentista-consultorio.mov",
+          "start": 114,
+          "duration": 5,
+          "sourceStart": 3,
+          "volume": 0,
+          "scale": 3.172
+        }
+      ]
+    }
+  ]
+}

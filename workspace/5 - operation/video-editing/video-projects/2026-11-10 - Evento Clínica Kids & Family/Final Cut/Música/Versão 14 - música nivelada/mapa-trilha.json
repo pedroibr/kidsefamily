@@ -1,0 +1,84 @@
+{
+  "video": "Final Cut/B-roll/Versão 12 - abertura B-roll teste/montagem-abertura-sem-musica-480p.mp4",
+  "musica": "Final Cut/Música/Trilha sonora - testes/tema-base-minimax-01.mp3",
+  "duracao_video_s": 845.7,
+  "origem_musica_duracao_s": 208.793832,
+  "recortes_fonte_s": [
+    [
+      0,
+      184
+    ],
+    [
+      10,
+      180
+    ],
+    [
+      10,
+      180
+    ],
+    [
+      10,
+      180
+    ],
+    [
+      40,
+      208.793832
+    ]
+  ],
+  "crossfade_s": 4.273458000000005,
+  "volume_fala_db": -26,
+  "volume_pausa_db": -19,
+  "nivelamento_musica": "loudnorm I=-18 LUFS LRA=4 LU TP=-3 dBTP, dinâmico",
+  "ramp_s": 0.65,
+  "pausas_s": [
+    [
+      96.56666666666666,
+      99.56666666666666
+    ],
+    [
+      135.26666666666668,
+      138.26666666666668
+    ],
+    [
+      245.83333333333334,
+      248.83333333333334
+    ],
+    [
+      289.9,
+      292.9
+    ],
+    [
+      378.93333333333334,
+      381.93333333333334
+    ],
+    [
+      431.0,
+      434.0
+    ],
+    [
+      486.0,
+      489.0
+    ],
+    [
+      532.7,
+      535.7
+    ],
+    [
+      582.6333333333333,
+      585.6333333333333
+    ],
+    [
+      627.0333333333333,
+      630.0333333333333
+    ],
+    [
+      735.8333333333334,
+      738.8333333333334
+    ],
+    [
+      771.6666666666666,
+      774.6666666666666
+    ]
+  ],
+  "observacao": "Áudio original preservado como componente da mixagem e recodificado em AAC. Alinhamento e transições musicais requerem escuta."
+}

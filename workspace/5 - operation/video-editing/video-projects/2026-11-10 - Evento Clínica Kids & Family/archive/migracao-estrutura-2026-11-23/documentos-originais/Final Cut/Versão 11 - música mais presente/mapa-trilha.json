@@ -1,0 +1,83 @@
+{
+  "video": "Final Cut/Versão 09 - B-roll ritmo revisado/montagem-broll-ritmo-revisado-480p.mp4",
+  "musica": "Final Cut/Trilha sonora - testes/tema-base-minimax-01.mp3",
+  "duracao_video_s": 841.7,
+  "origem_musica_duracao_s": 208.793832,
+  "recortes_fonte_s": [
+    [
+      0,
+      180
+    ],
+    [
+      10,
+      180
+    ],
+    [
+      10,
+      180
+    ],
+    [
+      10,
+      180
+    ],
+    [
+      40,
+      208.793832
+    ]
+  ],
+  "crossfade_s": 4.273458000000005,
+  "volume_fala_db": -20,
+  "volume_pausa_db": -16,
+  "ramp_s": 0.65,
+  "pausas_s": [
+    [
+      92.56666666666666,
+      95.56666666666666
+    ],
+    [
+      131.26666666666668,
+      134.26666666666668
+    ],
+    [
+      241.83333333333334,
+      244.83333333333334
+    ],
+    [
+      285.9,
+      288.9
+    ],
+    [
+      374.93333333333334,
+      377.93333333333334
+    ],
+    [
+      427.0,
+      430.0
+    ],
+    [
+      482.0,
+      485.0
+    ],
+    [
+      528.7,
+      531.7
+    ],
+    [
+      578.6333333333333,
+      581.6333333333333
+    ],
+    [
+      623.0333333333333,
+      626.0333333333333
+    ],
+    [
+      731.8333333333334,
+      734.8333333333334
+    ],
+    [
+      767.6666666666666,
+      770.6666666666666
+    ]
+  ],
+  "observacao": "Áudio original preservado como componente da mixagem e recodificado em AAC. Alinhamento e transições musicais requerem escuta."
+}

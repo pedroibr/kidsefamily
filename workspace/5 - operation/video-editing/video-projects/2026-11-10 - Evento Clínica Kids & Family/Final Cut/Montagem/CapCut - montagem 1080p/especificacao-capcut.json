@@ -1,0 +1,910 @@
+{
+  "name": "Evento Kids e Family - Montagem 1080p editável",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "ratio": "16:9",
+  "tracks": [
+    {
+      "type": "video",
+      "name": "01 - Narrativa e depoimentos",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 0,
+          "sourceStart": 1,
+          "duration": 4,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4",
+          "start": 4.0,
+          "sourceStart": 0.0,
+          "duration": 92.56666666666666,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 96.56666666666666,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente 6/Cliente 6 - clean cut multicamera - original.mp4",
+          "start": 99.56666666666666,
+          "sourceStart": 51.93333333333333,
+          "duration": 35.7,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.09.16.mov",
+          "start": 135.26666666666668,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4",
+          "start": 138.26666666666668,
+          "sourceStart": 92.56666666666666,
+          "duration": 107.56666666666666,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 245.83333333333334,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente - Goretti - cliente/Cliente - Goretti - cliente - clean cut multicamera - original.mp4",
+          "start": 248.83333333333334,
+          "sourceStart": 43.63333333333333,
+          "duration": 41.06666666666667,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 289.9,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4",
+          "start": 292.9,
+          "sourceStart": 200.13333333333333,
+          "duration": 86.03333333333333,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.31.53.mov",
+          "start": 378.93333333333334,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente - Rui/Cliente - Rui - clean cut multicamera - original.mp4",
+          "start": 381.93333333333334,
+          "sourceStart": 17.7,
+          "duration": 49.06666666666667,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 431.0,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4",
+          "start": 434.0,
+          "sourceStart": 286.1666666666667,
+          "duration": 52.0,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.24.37.mov",
+          "start": 486.0,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Colaboradora - Isabel/Colaboradora - Isabel - clean cut multicamera - original.mp4",
+          "start": 489.0,
+          "sourceStart": 30.2,
+          "duration": 43.7,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 532.7,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4",
+          "start": 535.7,
+          "sourceStart": 338.1666666666667,
+          "duration": 46.93333333333333,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.26.02.mov",
+          "start": 582.6333333333333,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Colaboradora - Médica dentista/Colaboradora - Médica dentista - clean cut multicamera - original.mp4",
+          "start": 585.6333333333333,
+          "sourceStart": 12.433333333333334,
+          "duration": 41.4,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.37.51.mov",
+          "start": 627.0333333333333,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4",
+          "start": 630.0333333333333,
+          "sourceStart": 385.1,
+          "duration": 105.8,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 735.8333333333334,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Corte - Jaina/Corte - Jaina - clean cut multicamera - original.mp4",
+          "start": 738.8333333333334,
+          "sourceStart": 86.1,
+          "duration": 32.833333333333336,
+          "volume": 1
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 771.6666666666666,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4",
+          "start": 774.6666666666666,
+          "sourceStart": 490.9,
+          "duration": 71.0,
+          "volume": 1
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "name": "02 - B-roll provisório",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 0,
+          "sourceStart": 1,
+          "duration": 4,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 23.6,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 58.9,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 96.56666666666666,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 99.56666666666666,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 117.2,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.09.16.mov",
+          "start": 135.26666666666668,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.09.16.mov",
+          "start": 138.26666666666668,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.09.16.mov",
+          "start": 160.1,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 208.4,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 245.83333333333334,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 248.83333333333334,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.09.16.mov",
+          "start": 254.2,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 289.9,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 292.9,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 307.9,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.27.53.mov",
+          "start": 344.3,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.31.53.mov",
+          "start": 378.93333333333334,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.31.53.mov",
+          "start": 381.93333333333334,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.31.53.mov",
+          "start": 403.4,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 431.0,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 434.0,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.24.37.mov",
+          "start": 486.0,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.24.37.mov",
+          "start": 489.0,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 517.2,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 532.7,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 535.7,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.31.53.mov",
+          "start": 545.3,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.26.02.mov",
+          "start": 582.6333333333333,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.26.02.mov",
+          "start": 585.6333333333333,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.26.02.mov",
+          "start": 593.6,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.37.51.mov",
+          "start": 627.0333333333333,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.37.51.mov",
+          "start": 630.0333333333333,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 666.3,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 735.8333333333334,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 738.8333333333334,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.03.17.mov",
+          "start": 743.4,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 771.6666666666666,
+          "sourceStart": 0,
+          "duration": 3.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.49.14.mov",
+          "start": 774.6666666666666,
+          "sourceStart": 3,
+          "duration": 2.0,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.09.16.mov",
+          "start": 784.2,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Raw/B-roll/B-roll test/Screen Recording 2026-09-29 at 15.22.26.mov",
+          "start": 818.5,
+          "sourceStart": 0,
+          "duration": 5.5,
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "type": "audio",
+      "name": "03 - Música A",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Final Cut/Música/Trilha sonora - testes/tema-base-minimax-01.mp3",
+          "ref": "musica-1",
+          "start": 0,
+          "sourceStart": 0,
+          "duration": 184,
+          "volume": 0.05011872336272722
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Final Cut/Música/Trilha sonora - testes/tema-base-minimax-01.mp3",
+          "ref": "musica-3",
+          "start": 345.453084,
+          "sourceStart": 10,
+          "duration": 170,
+          "volume": 0.05011872336272722
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Final Cut/Música/Trilha sonora - testes/tema-base-minimax-01.mp3",
+          "ref": "musica-5",
+          "start": 676.906168,
+          "sourceStart": 40,
+          "duration": 168.793832,
+          "volume": 0.05011872336272722
+        }
+      ]
+    },
+    {
+      "type": "audio",
+      "name": "03 - Música B",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Final Cut/Música/Trilha sonora - testes/tema-base-minimax-01.mp3",
+          "ref": "musica-2",
+          "start": 179.726542,
+          "sourceStart": 10,
+          "duration": 170,
+          "volume": 0.05011872336272722
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Final Cut/Música/Trilha sonora - testes/tema-base-minimax-01.mp3",
+          "ref": "musica-4",
+          "start": 511.179626,
+          "sourceStart": 10,
+          "duration": 170,
+          "volume": 0.05011872336272722
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "op": "audio-fade",
+      "target": "musica-1",
+      "fadeIn": 0,
+      "fadeOut": 4.273458000000005
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-1",
+      "property": "volume",
+      "time": 95.91666666666666,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-1",
+      "property": "volume",
+      "time": 96.56666666666666,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-1",
+      "property": "volume",
+      "time": 99.56666666666666,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-1",
+      "property": "volume",
+      "time": 100.21666666666667,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-1",
+      "property": "volume",
+      "time": 134.61666666666667,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-1",
+      "property": "volume",
+      "time": 135.26666666666668,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-1",
+      "property": "volume",
+      "time": 138.26666666666668,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-1",
+      "property": "volume",
+      "time": 138.91666666666669,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "audio-fade",
+      "target": "musica-2",
+      "fadeIn": 4.273458000000005,
+      "fadeOut": 4.273458000000005
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-2",
+      "property": "volume",
+      "time": 65.45679133333334,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-2",
+      "property": "volume",
+      "time": 66.10679133333335,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-2",
+      "property": "volume",
+      "time": 69.10679133333335,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-2",
+      "property": "volume",
+      "time": 69.75679133333335,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-2",
+      "property": "volume",
+      "time": 109.523458,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-2",
+      "property": "volume",
+      "time": 110.17345799999998,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-2",
+      "property": "volume",
+      "time": 113.17345799999998,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-2",
+      "property": "volume",
+      "time": 113.82345799999996,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "audio-fade",
+      "target": "musica-3",
+      "fadeIn": 4.273458000000005,
+      "fadeOut": 4.273458000000005
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 32.83024933333337,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 33.48024933333335,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 36.48024933333335,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 37.130249333333325,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 84.89691600000003,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 85.54691600000001,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 88.54691600000001,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 89.19691599999999,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 139.89691600000003,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 140.546916,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 143.546916,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-3",
+      "property": "volume",
+      "time": 144.196916,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "audio-fade",
+      "target": "musica-4",
+      "fadeIn": 4.273458000000005,
+      "fadeOut": 4.273458000000005
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 20.870374000000083,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 21.52037400000006,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 24.52037400000006,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 25.170374000000038,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 70.80370733333336,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 71.45370733333334,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 74.45370733333334,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 75.10370733333332,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 115.20370733333334,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 115.85370733333332,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 118.85370733333332,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-4",
+      "property": "volume",
+      "time": 119.5037073333333,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "audio-fade",
+      "target": "musica-5",
+      "fadeIn": 4.273458000000005,
+      "fadeOut": 0
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-5",
+      "property": "volume",
+      "time": 58.277165333333414,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-5",
+      "property": "volume",
+      "time": 58.92716533333339,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-5",
+      "property": "volume",
+      "time": 61.92716533333339,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-5",
+      "property": "volume",
+      "time": 62.57716533333337,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-5",
+      "property": "volume",
+      "time": 94.11049866666667,
+      "value": 0.05011872336272722
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-5",
+      "property": "volume",
+      "time": 94.76049866666665,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-5",
+      "property": "volume",
+      "time": 97.76049866666665,
+      "value": 0.11220184543019636
+    },
+    {
+      "op": "keyframe",
+      "target": "musica-5",
+      "property": "volume",
+      "time": 98.41049866666663,
+      "value": 0.05011872336272722
+    }
+  ]
+}

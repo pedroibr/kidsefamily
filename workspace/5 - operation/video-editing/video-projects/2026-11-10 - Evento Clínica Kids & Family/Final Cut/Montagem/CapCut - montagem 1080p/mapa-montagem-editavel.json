@@ -1,0 +1,189 @@
+{
+  "fontes": {
+    "Cristiane": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4",
+    "Cliente 6": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente 6/Cliente 6 - clean cut multicamera - original.mp4",
+    "Goretti — cliente": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente - Goretti - cliente/Cliente - Goretti - cliente - clean cut multicamera - original.mp4",
+    "Rui": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente - Rui/Cliente - Rui - clean cut multicamera - original.mp4",
+    "Isabel": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Colaboradora - Isabel/Colaboradora - Isabel - clean cut multicamera - original.mp4",
+    "Médica dentista": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Colaboradora - Médica dentista/Colaboradora - Médica dentista - clean cut multicamera - original.mp4",
+    "Jaina": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Corte - Jaina/Corte - Jaina - clean cut multicamera - original.mp4"
+  },
+  "referencia_montagem": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Final Cut/Montagem/Versão 05 - montagem multicâmera/mapa-temporal.json",
+  "cortes_montagem_07_em_quadros": [
+    [
+      2493,
+      2509
+    ],
+    [
+      2793,
+      2803
+    ],
+    [
+      "final",
+      8
+    ]
+  ],
+  "sequencia_base": [
+    {
+      "person": "Cristiane",
+      "source_start": 0,
+      "source_end": 2777,
+      "base_start": 0,
+      "base_end": 2777,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Cliente 6",
+      "source_start": 1558,
+      "source_end": 2629,
+      "base_start": 2777,
+      "base_end": 3848,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente 6/Cliente 6 - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Cristiane",
+      "source_start": 2777,
+      "source_end": 6004,
+      "base_start": 3848,
+      "base_end": 7075,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Goretti — cliente",
+      "source_start": 1309,
+      "source_end": 2541,
+      "base_start": 7075,
+      "base_end": 8307,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente - Goretti - cliente/Cliente - Goretti - cliente - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Cristiane",
+      "source_start": 6004,
+      "source_end": 8585,
+      "base_start": 8307,
+      "base_end": 10888,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Rui",
+      "source_start": 531,
+      "source_end": 2003,
+      "base_start": 10888,
+      "base_end": 12360,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/03 - Clientes/Cliente - Rui/Cliente - Rui - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Cristiane",
+      "source_start": 8585,
+      "source_end": 10145,
+      "base_start": 12360,
+      "base_end": 13920,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Isabel",
+      "source_start": 906,
+      "source_end": 2217,
+      "base_start": 13920,
+      "base_end": 15231,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Colaboradora - Isabel/Colaboradora - Isabel - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Cristiane",
+      "source_start": 10145,
+      "source_end": 11553,
+      "base_start": 15231,
+      "base_end": 16639,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Médica dentista",
+      "source_start": 373,
+      "source_end": 1615,
+      "base_start": 16639,
+      "base_end": 17881,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Colaboradora - Médica dentista/Colaboradora - Médica dentista - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Cristiane",
+      "source_start": 11553,
+      "source_end": 14727,
+      "base_start": 17881,
+      "base_end": 21055,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Jaina",
+      "source_start": 2583,
+      "source_end": 3568,
+      "base_start": 21055,
+      "base_end": 22040,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/02 - Colaboradores/Corte - Jaina/Corte - Jaina - clean cut multicamera - original.mp4"
+    },
+    {
+      "person": "Cristiane",
+      "source_start": 14727,
+      "source_end": 16857,
+      "base_start": 22040,
+      "base_end": 24170,
+      "path": "/Users/pedroivoborgesraimundo/Downloads/Evento Kids e Family - Clean cuts multicamera/01 - Cris/Cris - corte original/Cris - corte original - clean cut multicamera - original.mp4"
+    }
+  ],
+  "pausas_base_quadros": [
+    [
+      2777,
+      2777
+    ],
+    [
+      3848,
+      3938
+    ],
+    [
+      7075,
+      7255
+    ],
+    [
+      8307,
+      8577
+    ],
+    [
+      10888,
+      11248
+    ],
+    [
+      12360,
+      12810
+    ],
+    [
+      13920,
+      14460
+    ],
+    [
+      15231,
+      15861
+    ],
+    [
+      16639,
+      17359
+    ],
+    [
+      17881,
+      18691
+    ],
+    [
+      21055,
+      21955
+    ],
+    [
+      22040,
+      23030
+    ]
+  ],
+  "broll_mapa": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Final Cut/B-roll/Versão 09 - B-roll ritmo revisado/mapa-execucao.json",
+  "origem_musica": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-10 - Evento Clínica Kids & Family/Final Cut/Música/Trilha sonora - testes/tema-base-minimax-01.mp3",
+  "observacoes": [
+    "B-roll das referências anteriores é provisório; inícios originais dos recortes de B-roll não estão registrados, exceto abertura.",
+    "Música usa volume e rampas planejados sem a normalização loudnorm da prévia; conferir mixagem.",
+    "Pausas cobertas por B-roll deixam intervalos silenciosos na faixa principal."
+  ]
+}

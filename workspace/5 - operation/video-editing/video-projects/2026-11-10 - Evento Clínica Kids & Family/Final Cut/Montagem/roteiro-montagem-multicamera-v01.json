@@ -1,0 +1,154 @@
+{
+  "status": "proposta_nao_renderizada_pendente_escuta",
+  "duracao_ms": 662000,
+  "convencao": "Tempos no vídeo multicâmera de cada pessoa, início inclusivo e fim exclusivo. SRT usa relógio proposto da montagem, não há vídeo novo.",
+  "fontes": {
+    "Cristiane": {
+      "video": "../../Clean Cuts/Multicâmera e Zoom/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "sha256_video": "d28a3b9f17ef8cee72ec8624ed206d42d9d8bef0072c1d9562246b3f71ae65eb",
+      "srt": "../../Clean Cuts/Clean Cut/Cris - corte original/Render 04 - revisão CapCut/clean-cut-cris.srt",
+      "sha256_srt": "ac17ca142dce97ad5b4146e51655975cc77d50cd059e9f53a78e5daf7589d549"
+    },
+    "Marta": {
+      "video": "../../Clean Cuts/Multicâmera e Zoom/Cliente - Marta/Render 02 - revisão CapCut/Multicâmera - revisão áudio/marta-multicamera-revisao-audio.mp4",
+      "sha256_video": "2940fa100b0ec14ccf70d37e1a90424833d87f22a37c5ed551cb065854476704",
+      "srt": "../../Clean Cuts/Clean Cut/Cliente - Marta/Render 02 - revisão CapCut/clean-cut-marta.srt",
+      "sha256_srt": "5049427882d5022a5bc14a7a5c93424a1c3905bbdd80003e6be53d68ef16ffa8"
+    },
+    "Cliente 6": {
+      "video": "../../Clean Cuts/Multicâmera e Zoom/Cliente 6/Render 02 - revisão CapCut/Multicâmera - revisão áudio/cliente-6-multicamera-revisao-audio.mp4",
+      "sha256_video": "3d1654a7b5c2cb60a308a38568e7879be0516c9d2602d3119192fdebb0bfa276",
+      "srt": "../../Clean Cuts/Clean Cut/Cliente 6/Render 02 - revisão CapCut/clean-cut-cliente-6.srt",
+      "sha256_srt": "ab7049d7400d5a12b43f38efcf7c1496c7db090ef8194ffcba5c59d6bdfdb829"
+    },
+    "Rui": {
+      "video": "../../Clean Cuts/Multicâmera e Zoom/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera - revisão áudio/rui-multicamera-revisao-audio.mp4",
+      "sha256_video": "e8f866403b2b6e8b7f14dfb2b8970391feec1e32573af33bd2b56887048b8f2f",
+      "srt": "../../Clean Cuts/Clean Cut/Cliente - Rui/Render 02 - revisão CapCut/clean-cut-rui.srt",
+      "sha256_srt": "a0be071ce58ed1c6faba4feeec208c3f66e193eee1530be5ad6c4ceaf60bdb31"
+    },
+    "Isabel": {
+      "video": "../../Clean Cuts/Multicâmera e Zoom/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera - revisão áudio/isabel-multicamera-revisao-audio.mp4",
+      "sha256_video": "d0ae3b4b183fd05c241eab2758ef31c833aee4d4229a559e07a95fd4fff2a65c",
+      "srt": "../../Clean Cuts/Clean Cut/Colaboradora - Isabel/Render 02 - revisão CapCut/clean-cut-isabel.srt",
+      "sha256_srt": "f53506d8ce353a56b2de750939c6e010fa445bed1cfcfd4e807363de447726f4"
+    },
+    "Médica dentista": {
+      "video": "../../Clean Cuts/Multicâmera e Zoom/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera - revisão áudio/medica-dentista-multicamera-revisao-audio.mp4",
+      "sha256_video": "2e18102afb4d242cad45adf4d9487ca78c9c7d0b6bc11a09a2f3610deee7b246",
+      "srt": "../../Clean Cuts/Clean Cut/Colaboradora - Médica dentista/Render 02 - revisão CapCut/clean-cut-medica-dentista.srt",
+      "sha256_srt": "605429e6230ac042e95c8c948c581042a970963fe2a5b332f55264903d8d9efc"
+    },
+    "Jaina": {
+      "video": "../../Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/Multicâmera - revisão áudio/jaina-multicamera-revisao-audio.mp4",
+      "sha256_video": "7976f273fbee5339fef934d16ee4d8156a1df85dc0c460f2e1e433037038d0d0",
+      "srt": "../../Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/clean-cut-jaina.srt",
+      "sha256_srt": "8a8f407b15b1e286b4aeb195aec83b2e15acf8a9e3e7d1ea642236ff3e6f0612"
+    }
+  },
+  "sequencia": [
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 0,
+      "origem_fim_ms": 93433,
+      "saida_inicio_ms": 0,
+      "saida_fim_ms": 93433
+    },
+    {
+      "pessoa": "Marta",
+      "origem_inicio_ms": 0,
+      "origem_fim_ms": 18200,
+      "saida_inicio_ms": 93433,
+      "saida_fim_ms": 111633,
+      "motivo": "A relação de longa data de uma paciente ilustra o vínculo e a continuidade do cuidado.",
+      "insercao_cris_ms": 93433
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 93433,
+      "origem_fim_ms": 201000,
+      "saida_inicio_ms": 111633,
+      "saida_fim_ms": 219200
+    },
+    {
+      "pessoa": "Cliente 6",
+      "origem_inicio_ms": 87633,
+      "origem_fim_ms": 103567,
+      "saida_inicio_ms": 219200,
+      "saida_fim_ms": 235134,
+      "motivo": "A mãe dá um exemplo de atenção, explicação e respeito pelo tempo da filha.",
+      "insercao_cris_ms": 201000
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 201000,
+      "origem_fim_ms": 287033,
+      "saida_inicio_ms": 235134,
+      "saida_fim_ms": 321167
+    },
+    {
+      "pessoa": "Rui",
+      "origem_inicio_ms": 50967,
+      "origem_fim_ms": 66767,
+      "saida_inicio_ms": 321167,
+      "saida_fim_ms": 336967,
+      "motivo": "A perspectiva de um paciente adulto sobre o amor e o acolhimento amplia a visão de cuidado para toda a família.",
+      "insercao_cris_ms": 287033
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 287033,
+      "origem_fim_ms": 339033,
+      "saida_inicio_ms": 336967,
+      "saida_fim_ms": 388967
+    },
+    {
+      "pessoa": "Isabel",
+      "origem_inicio_ms": 30200,
+      "origem_fim_ms": 48733,
+      "saida_inicio_ms": 388967,
+      "saida_fim_ms": 407500,
+      "motivo": "Quem acompanhou a Cris na criação do espaço traz uma perspectiva concreta sobre a realização do sonho.",
+      "insercao_cris_ms": 339033
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 339033,
+      "origem_fim_ms": 385967,
+      "saida_inicio_ms": 407500,
+      "saida_fim_ms": 454434
+    },
+    {
+      "pessoa": "Médica dentista",
+      "origem_inicio_ms": 20193,
+      "origem_fim_ms": 33633,
+      "saida_inicio_ms": 454434,
+      "saida_fim_ms": 467874,
+      "motivo": "Uma colega comenta o ambiente acolhedor e como ele impacta a experiência de trabalho da equipa.",
+      "insercao_cris_ms": 385967
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 385967,
+      "origem_fim_ms": 491767,
+      "saida_inicio_ms": 467874,
+      "saida_fim_ms": 573674
+    },
+    {
+      "pessoa": "Jaina",
+      "origem_inicio_ms": 86100,
+      "origem_fim_ms": 103160,
+      "saida_inicio_ms": 573674,
+      "saida_fim_ms": 590734,
+      "motivo": "Uma colaboradora descreve a clínica como uma família que cuida de outras famílias.",
+      "insercao_cris_ms": 491767
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 491767,
+      "origem_fim_ms": 563033,
+      "saida_inicio_ms": 590734,
+      "saida_fim_ms": 662000
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Kids Family - Odontopediatria - 01 - Nao esperar pela dor",
+  "width": 1080,
+  "height": 1920,
+  "ratio": "9:16",
+  "fps": 30,
+  "tracks": [
+    {
+      "type": "video",
+      "name": "A-roll",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/A-roll/VIDEO 1 NAO ESPERAR PELA DOR .mp4",
+          "start": 0,
+          "duration": 76.18
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "name": "B-roll",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR15-menina-sorrindo-retrato-interior.mov",
+          "start": 0,
+          "duration": 6,
+          "sourceStart": 2,
+          "volume": 0,
+          "scale": 3.17197
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR13-crianca-desenhando-mesa-adulto-fundo.mov",
+          "start": 6.2,
+          "duration": 5.87,
+          "sourceStart": 0.4,
+          "volume": 0,
+          "scale": 3.14586
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR16-crianca-acompanhante-dentista-consultorio.mov",
+          "start": 18.1,
+          "duration": 5.3,
+          "sourceStart": 7,
+          "volume": 0,
+          "scale": 3.17197
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR03-dentista-examina-menina-cadeira.mov",
+          "start": 38.7,
+          "duration": 6.1,
+          "sourceStart": 8,
+          "volume": 0,
+          "scale": 3.39792
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR08-maos-luvas-examinam-modelo-dentario.mov",
+          "start": 45.2,
+          "duration": 4,
+          "sourceStart": 4,
+          "volume": 0,
+          "scale": 3.1787
+        }
+      ]
+    }
+  ]
+}

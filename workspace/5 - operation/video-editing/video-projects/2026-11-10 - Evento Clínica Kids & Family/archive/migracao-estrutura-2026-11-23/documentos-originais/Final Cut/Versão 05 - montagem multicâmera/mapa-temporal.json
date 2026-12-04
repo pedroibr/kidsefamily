@@ -1,0 +1,207 @@
+{
+  "resultado": "montagem-multicamera-v02.mp4",
+  "plano": "../roteiro-montagem-multicamera-v02.json",
+  "plano_sha256": "952b20d07ab1fcff0da271d2fa0887976ce58ff846e1d866c6cb2a29fb0a37a9",
+  "fps": 30,
+  "quadros": 24204,
+  "duracao_segundos": 806.8,
+  "ocorrencias": [
+    {
+      "ordem": 1,
+      "pessoa": "Cristiane",
+      "fonte": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 0.0,
+      "origem_fim_s": 93.43333333333334,
+      "saida_inicio_s": 0.0,
+      "saida_fim_s": 93.43333333333334,
+      "quadros_inicio_fim": [
+        0,
+        2803
+      ]
+    },
+    {
+      "ordem": 2,
+      "pessoa": "Cliente 6",
+      "fonte": "Clean Cuts/Cliente 6/Render 02 - revisão CapCut/Multicâmera - revisão áudio/cliente-6-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 51.93333333333333,
+      "origem_fim_s": 87.63333333333334,
+      "saida_inicio_s": 93.43333333333334,
+      "saida_fim_s": 129.13333333333333,
+      "quadros_inicio_fim": [
+        2803,
+        3874
+      ]
+    },
+    {
+      "ordem": 3,
+      "pessoa": "Cristiane",
+      "fonte": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 93.43333333333334,
+      "origem_fim_s": 201.0,
+      "saida_inicio_s": 129.13333333333333,
+      "saida_fim_s": 236.7,
+      "quadros_inicio_fim": [
+        3874,
+        7101
+      ]
+    },
+    {
+      "ordem": 4,
+      "pessoa": "Goretti — cliente",
+      "fonte": "Clean Cuts/Cliente - Goretti - cliente/Render 02 - revisão CapCut/Multicâmera - revisão áudio/goretti-—-cliente-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 43.63333333333333,
+      "origem_fim_s": 84.7,
+      "saida_inicio_s": 236.7,
+      "saida_fim_s": 277.76666666666665,
+      "quadros_inicio_fim": [
+        7101,
+        8333
+      ]
+    },
+    {
+      "ordem": 5,
+      "pessoa": "Cristiane",
+      "fonte": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 201.0,
+      "origem_fim_s": 287.03333333333336,
+      "saida_inicio_s": 277.76666666666665,
+      "saida_fim_s": 363.8,
+      "quadros_inicio_fim": [
+        8333,
+        10914
+      ]
+    },
+    {
+      "ordem": 6,
+      "pessoa": "Rui",
+      "fonte": "Clean Cuts/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera - revisão áudio/rui-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 17.7,
+      "origem_fim_s": 66.76666666666667,
+      "saida_inicio_s": 363.8,
+      "saida_fim_s": 412.8666666666667,
+      "quadros_inicio_fim": [
+        10914,
+        12386
+      ]
+    },
+    {
+      "ordem": 7,
+      "pessoa": "Cristiane",
+      "fonte": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 287.03333333333336,
+      "origem_fim_s": 339.03333333333336,
+      "saida_inicio_s": 412.8666666666667,
+      "saida_fim_s": 464.8666666666667,
+      "quadros_inicio_fim": [
+        12386,
+        13946
+      ]
+    },
+    {
+      "ordem": 8,
+      "pessoa": "Isabel",
+      "fonte": "Clean Cuts/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera - revisão áudio/isabel-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 30.2,
+      "origem_fim_s": 73.9,
+      "saida_inicio_s": 464.8666666666667,
+      "saida_fim_s": 508.56666666666666,
+      "quadros_inicio_fim": [
+        13946,
+        15257
+      ]
+    },
+    {
+      "ordem": 9,
+      "pessoa": "Cristiane",
+      "fonte": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 339.03333333333336,
+      "origem_fim_s": 385.96666666666664,
+      "saida_inicio_s": 508.56666666666666,
+      "saida_fim_s": 555.5,
+      "quadros_inicio_fim": [
+        15257,
+        16665
+      ]
+    },
+    {
+      "ordem": 10,
+      "pessoa": "Médica dentista",
+      "fonte": "Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera - revisão áudio/medica-dentista-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 12.433333333333334,
+      "origem_fim_s": 53.833333333333336,
+      "saida_inicio_s": 555.5,
+      "saida_fim_s": 596.9,
+      "quadros_inicio_fim": [
+        16665,
+        17907
+      ]
+    },
+    {
+      "ordem": 11,
+      "pessoa": "Cristiane",
+      "fonte": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 385.96666666666664,
+      "origem_fim_s": 491.76666666666665,
+      "saida_inicio_s": 596.9,
+      "saida_fim_s": 702.7,
+      "quadros_inicio_fim": [
+        17907,
+        21081
+      ]
+    },
+    {
+      "ordem": 12,
+      "pessoa": "Jaina",
+      "fonte": "Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/Multicâmera - revisão áudio/jaina-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 86.1,
+      "origem_fim_s": 118.93333333333334,
+      "saida_inicio_s": 702.7,
+      "saida_fim_s": 735.5333333333333,
+      "quadros_inicio_fim": [
+        21081,
+        22066
+      ]
+    },
+    {
+      "ordem": 13,
+      "pessoa": "Cristiane",
+      "fonte": "Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "origem_inicio_s": 491.76666666666665,
+      "origem_fim_s": 563.0333333333333,
+      "saida_inicio_s": 735.5333333333333,
+      "saida_fim_s": 806.8,
+      "quadros_inicio_fim": [
+        22066,
+        24204
+      ]
+    }
+  ],
+  "audio": "Áudio das fontes multicâmera ajustadas, cortado e concatenado; recodificado AAC 192 kbps sem normalização.",
+  "verificacao": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "30/1",
+        "duration": "806.800000",
+        "nb_read_frames": "24204"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "806.800000",
+        "nb_read_frames": "37819"
+      }
+    ],
+    "format": {
+      "duration": "806.800000"
+    }
+  }
+}

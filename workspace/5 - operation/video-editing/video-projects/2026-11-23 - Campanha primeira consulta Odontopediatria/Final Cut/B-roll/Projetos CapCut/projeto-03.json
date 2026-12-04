@@ -1,0 +1,66 @@
+{
+  "name": "Kids Family - Odontopediatria - 03 - Saude oral alem das caries",
+  "width": 1080,
+  "height": 1920,
+  "ratio": "9:16",
+  "fps": 30,
+  "tracks": [
+    {
+      "type": "video",
+      "name": "A-roll",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/A-roll/VIDEO 3 SAUDE ORAL ALEM DAS CARIES .mp4",
+          "start": 0,
+          "duration": 71.013
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "name": "B-roll",
+      "items": [
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR04-menina-sorri-segura-modelo-dentario.mov",
+          "start": 0,
+          "duration": 4.5,
+          "sourceStart": 0,
+          "volume": 0,
+          "scale": 3.20827
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR13-crianca-desenhando-mesa-adulto-fundo.mov",
+          "start": 4.6,
+          "duration": 6.27,
+          "sourceStart": 0,
+          "volume": 0,
+          "scale": 3.14586
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR09-profissional-analisa-modelo-paciente.mov",
+          "start": 15.1,
+          "duration": 3.8,
+          "sourceStart": 2,
+          "volume": 0,
+          "scale": 3.38834
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR19-menina-exame-dentario-cadeira.mov",
+          "start": 22.6,
+          "duration": 4.4,
+          "sourceStart": 1,
+          "volume": 0,
+          "scale": 3.17197
+        },
+        {
+          "path": "/Users/pedroivoborgesraimundo/Library/CloudStorage/GoogleDrive-pedro@pedroraimundo.com/.shortcut-targets-by-id/1Op0pbfK-AipG4dTdl8AB_fOsvyCeJlGK/cowork/kidsefamily/workspace/5 - operation/video-editing/video-projects/2026-11-23 - Campanha primeira consulta Odontopediatria/Raw/B-roll/BR18-profissional-examina-boca-menina-luvas.mov",
+          "start": 44.9,
+          "duration": 5,
+          "sourceStart": 1,
+          "volume": 0,
+          "scale": 3.17197
+        }
+      ]
+    }
+  ]
+}

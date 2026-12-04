@@ -1,0 +1,683 @@
+{
+  "fonte": "Final Cut/Montagem/Versão 07 - montagem multicâmera revisada/montagem-multicamera-v02-revisada.mp4",
+  "fonte_sha256": "7cb9d254f24acf3d4d788258ae7da0e94049c4b41b85ae3bb3b3237a93eb486c",
+  "fps": 30,
+  "quadros_esperados": 25250,
+  "segmentos": [
+    {
+      "kind": "base",
+      "a": 0,
+      "b": 588,
+      "clip": null,
+      "out_a": 0,
+      "saida_inicio_s": 0.0,
+      "saida_fim_s": 19.6
+    },
+    {
+      "kind": "overlay",
+      "a": 588,
+      "b": 753,
+      "clip": 1,
+      "out_a": 588,
+      "saida_inicio_s": 19.6,
+      "saida_fim_s": 25.1,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 753,
+      "b": 1647,
+      "clip": null,
+      "out_a": 753,
+      "saida_inicio_s": 25.1,
+      "saida_fim_s": 54.9
+    },
+    {
+      "kind": "overlay",
+      "a": 1647,
+      "b": 1812,
+      "clip": 14,
+      "out_a": 1647,
+      "saida_inicio_s": 54.9,
+      "saida_fim_s": 60.4,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "base",
+      "a": 1812,
+      "b": 2777,
+      "clip": null,
+      "out_a": 1812,
+      "saida_inicio_s": 60.4,
+      "saida_fim_s": 92.56666666666666
+    },
+    {
+      "kind": "pause",
+      "a": 2777,
+      "b": 2867,
+      "clip": 1,
+      "out_a": 2777,
+      "saida_inicio_s": 92.56666666666666,
+      "saida_fim_s": 95.56666666666666,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 2777,
+      "b": 2837,
+      "clip": 1,
+      "out_a": 2867,
+      "saida_inicio_s": 95.56666666666666,
+      "saida_fim_s": 97.56666666666666,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 2837,
+      "b": 3306,
+      "clip": null,
+      "out_a": 2927,
+      "saida_inicio_s": 97.56666666666666,
+      "saida_fim_s": 113.2
+    },
+    {
+      "kind": "overlay",
+      "a": 3306,
+      "b": 3471,
+      "clip": 14,
+      "out_a": 3396,
+      "saida_inicio_s": 113.2,
+      "saida_fim_s": 118.7,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "base",
+      "a": 3471,
+      "b": 3848,
+      "clip": null,
+      "out_a": 3561,
+      "saida_inicio_s": 118.7,
+      "saida_fim_s": 131.26666666666668
+    },
+    {
+      "kind": "pause",
+      "a": 3848,
+      "b": 3938,
+      "clip": 3,
+      "out_a": 3938,
+      "saida_inicio_s": 131.26666666666668,
+      "saida_fim_s": 134.26666666666668,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 3848,
+      "b": 3908,
+      "clip": 3,
+      "out_a": 4028,
+      "saida_inicio_s": 134.26666666666668,
+      "saida_fim_s": 136.26666666666668,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 3908,
+      "b": 4503,
+      "clip": null,
+      "out_a": 4088,
+      "saida_inicio_s": 136.26666666666668,
+      "saida_fim_s": 156.1
+    },
+    {
+      "kind": "overlay",
+      "a": 4503,
+      "b": 4668,
+      "clip": 3,
+      "out_a": 4683,
+      "saida_inicio_s": 156.1,
+      "saida_fim_s": 161.6,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov"
+    },
+    {
+      "kind": "base",
+      "a": 4668,
+      "b": 5952,
+      "clip": null,
+      "out_a": 4848,
+      "saida_inicio_s": 161.6,
+      "saida_fim_s": 204.4
+    },
+    {
+      "kind": "overlay",
+      "a": 5952,
+      "b": 6117,
+      "clip": 14,
+      "out_a": 6132,
+      "saida_inicio_s": 204.4,
+      "saida_fim_s": 209.9,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "base",
+      "a": 6117,
+      "b": 7075,
+      "clip": null,
+      "out_a": 6297,
+      "saida_inicio_s": 209.9,
+      "saida_fim_s": 241.83333333333334
+    },
+    {
+      "kind": "pause",
+      "a": 7075,
+      "b": 7165,
+      "clip": 6,
+      "out_a": 7255,
+      "saida_inicio_s": 241.83333333333334,
+      "saida_fim_s": 244.83333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 7075,
+      "b": 7135,
+      "clip": 6,
+      "out_a": 7345,
+      "saida_inicio_s": 244.83333333333334,
+      "saida_fim_s": 246.83333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 7135,
+      "b": 7236,
+      "clip": null,
+      "out_a": 7405,
+      "saida_inicio_s": 246.83333333333334,
+      "saida_fim_s": 250.2
+    },
+    {
+      "kind": "overlay",
+      "a": 7236,
+      "b": 7401,
+      "clip": 3,
+      "out_a": 7506,
+      "saida_inicio_s": 250.2,
+      "saida_fim_s": 255.7,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov"
+    },
+    {
+      "kind": "base",
+      "a": 7401,
+      "b": 8307,
+      "clip": null,
+      "out_a": 7671,
+      "saida_inicio_s": 255.7,
+      "saida_fim_s": 285.9
+    },
+    {
+      "kind": "pause",
+      "a": 8307,
+      "b": 8397,
+      "clip": 14,
+      "out_a": 8577,
+      "saida_inicio_s": 285.9,
+      "saida_fim_s": 288.9,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 8307,
+      "b": 8367,
+      "clip": 14,
+      "out_a": 8667,
+      "saida_inicio_s": 288.9,
+      "saida_fim_s": 290.9,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 8367,
+      "b": 8757,
+      "clip": null,
+      "out_a": 8727,
+      "saida_inicio_s": 290.9,
+      "saida_fim_s": 303.9
+    },
+    {
+      "kind": "overlay",
+      "a": 8757,
+      "b": 8922,
+      "clip": 6,
+      "out_a": 9117,
+      "saida_inicio_s": 303.9,
+      "saida_fim_s": 309.4,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "base",
+      "a": 8922,
+      "b": 9849,
+      "clip": null,
+      "out_a": 9282,
+      "saida_inicio_s": 309.4,
+      "saida_fim_s": 340.3
+    },
+    {
+      "kind": "overlay",
+      "a": 9849,
+      "b": 10014,
+      "clip": 9,
+      "out_a": 10209,
+      "saida_inicio_s": 340.3,
+      "saida_fim_s": 345.8,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.27.53.mov"
+    },
+    {
+      "kind": "base",
+      "a": 10014,
+      "b": 10888,
+      "clip": null,
+      "out_a": 10374,
+      "saida_inicio_s": 345.8,
+      "saida_fim_s": 374.93333333333334
+    },
+    {
+      "kind": "pause",
+      "a": 10888,
+      "b": 10978,
+      "clip": 10,
+      "out_a": 11248,
+      "saida_inicio_s": 374.93333333333334,
+      "saida_fim_s": 377.93333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.31.53.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 10888,
+      "b": 10948,
+      "clip": 10,
+      "out_a": 11338,
+      "saida_inicio_s": 377.93333333333334,
+      "saida_fim_s": 379.93333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.31.53.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 10948,
+      "b": 11532,
+      "clip": null,
+      "out_a": 11398,
+      "saida_inicio_s": 379.93333333333334,
+      "saida_fim_s": 399.4
+    },
+    {
+      "kind": "overlay",
+      "a": 11532,
+      "b": 11697,
+      "clip": 10,
+      "out_a": 11982,
+      "saida_inicio_s": 399.4,
+      "saida_fim_s": 404.9,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.31.53.mov"
+    },
+    {
+      "kind": "base",
+      "a": 11697,
+      "b": 12360,
+      "clip": null,
+      "out_a": 12147,
+      "saida_inicio_s": 404.9,
+      "saida_fim_s": 427.0
+    },
+    {
+      "kind": "pause",
+      "a": 12360,
+      "b": 12450,
+      "clip": 1,
+      "out_a": 12810,
+      "saida_inicio_s": 427.0,
+      "saida_fim_s": 430.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 12360,
+      "b": 12420,
+      "clip": 1,
+      "out_a": 12900,
+      "saida_inicio_s": 430.0,
+      "saida_fim_s": 432.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 12420,
+      "b": 13920,
+      "clip": null,
+      "out_a": 12960,
+      "saida_inicio_s": 432.0,
+      "saida_fim_s": 482.0
+    },
+    {
+      "kind": "pause",
+      "a": 13920,
+      "b": 14010,
+      "clip": 7,
+      "out_a": 14460,
+      "saida_inicio_s": 482.0,
+      "saida_fim_s": 485.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.24.37.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 13920,
+      "b": 13980,
+      "clip": 7,
+      "out_a": 14550,
+      "saida_inicio_s": 485.0,
+      "saida_fim_s": 487.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.24.37.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 13980,
+      "b": 14766,
+      "clip": null,
+      "out_a": 14610,
+      "saida_inicio_s": 487.0,
+      "saida_fim_s": 513.2
+    },
+    {
+      "kind": "overlay",
+      "a": 14766,
+      "b": 14931,
+      "clip": 6,
+      "out_a": 15396,
+      "saida_inicio_s": 513.2,
+      "saida_fim_s": 518.7,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "base",
+      "a": 14931,
+      "b": 15231,
+      "clip": null,
+      "out_a": 15561,
+      "saida_inicio_s": 518.7,
+      "saida_fim_s": 528.7
+    },
+    {
+      "kind": "pause",
+      "a": 15231,
+      "b": 15321,
+      "clip": 6,
+      "out_a": 15861,
+      "saida_inicio_s": 528.7,
+      "saida_fim_s": 531.7,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 15231,
+      "b": 15291,
+      "clip": 6,
+      "out_a": 15951,
+      "saida_inicio_s": 531.7,
+      "saida_fim_s": 533.7,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 15291,
+      "b": 15519,
+      "clip": null,
+      "out_a": 16011,
+      "saida_inicio_s": 533.7,
+      "saida_fim_s": 541.3
+    },
+    {
+      "kind": "overlay",
+      "a": 15519,
+      "b": 15684,
+      "clip": 10,
+      "out_a": 16239,
+      "saida_inicio_s": 541.3,
+      "saida_fim_s": 546.8,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.31.53.mov"
+    },
+    {
+      "kind": "base",
+      "a": 15684,
+      "b": 16639,
+      "clip": null,
+      "out_a": 16404,
+      "saida_inicio_s": 546.8,
+      "saida_fim_s": 578.6333333333333
+    },
+    {
+      "kind": "pause",
+      "a": 16639,
+      "b": 16729,
+      "clip": 8,
+      "out_a": 17359,
+      "saida_inicio_s": 578.6333333333333,
+      "saida_fim_s": 581.6333333333333,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.26.02.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 16639,
+      "b": 16699,
+      "clip": 8,
+      "out_a": 17449,
+      "saida_inicio_s": 581.6333333333333,
+      "saida_fim_s": 583.6333333333333,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.26.02.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 16699,
+      "b": 16878,
+      "clip": null,
+      "out_a": 17509,
+      "saida_inicio_s": 583.6333333333333,
+      "saida_fim_s": 589.6
+    },
+    {
+      "kind": "overlay",
+      "a": 16878,
+      "b": 17043,
+      "clip": 8,
+      "out_a": 17688,
+      "saida_inicio_s": 589.6,
+      "saida_fim_s": 595.1,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.26.02.mov"
+    },
+    {
+      "kind": "base",
+      "a": 17043,
+      "b": 17881,
+      "clip": null,
+      "out_a": 17853,
+      "saida_inicio_s": 595.1,
+      "saida_fim_s": 623.0333333333333
+    },
+    {
+      "kind": "pause",
+      "a": 17881,
+      "b": 17971,
+      "clip": 12,
+      "out_a": 18691,
+      "saida_inicio_s": 623.0333333333333,
+      "saida_fim_s": 626.0333333333333,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.37.51.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 17881,
+      "b": 17941,
+      "clip": 12,
+      "out_a": 18781,
+      "saida_inicio_s": 626.0333333333333,
+      "saida_fim_s": 628.0333333333333,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.37.51.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 17941,
+      "b": 18969,
+      "clip": null,
+      "out_a": 18841,
+      "saida_inicio_s": 628.0333333333333,
+      "saida_fim_s": 662.3
+    },
+    {
+      "kind": "overlay",
+      "a": 18969,
+      "b": 19134,
+      "clip": 1,
+      "out_a": 19869,
+      "saida_inicio_s": 662.3,
+      "saida_fim_s": 667.8,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 19134,
+      "b": 21055,
+      "clip": null,
+      "out_a": 20034,
+      "saida_inicio_s": 667.8,
+      "saida_fim_s": 731.8333333333334
+    },
+    {
+      "kind": "pause",
+      "a": 21055,
+      "b": 21145,
+      "clip": 1,
+      "out_a": 21955,
+      "saida_inicio_s": 731.8333333333334,
+      "saida_fim_s": 734.8333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 21055,
+      "b": 21115,
+      "clip": 1,
+      "out_a": 22045,
+      "saida_inicio_s": 734.8333333333334,
+      "saida_fim_s": 736.8333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 21115,
+      "b": 21192,
+      "clip": null,
+      "out_a": 22105,
+      "saida_inicio_s": 736.8333333333334,
+      "saida_fim_s": 739.4
+    },
+    {
+      "kind": "overlay",
+      "a": 21192,
+      "b": 21357,
+      "clip": 1,
+      "out_a": 22182,
+      "saida_inicio_s": 739.4,
+      "saida_fim_s": 744.9,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 21357,
+      "b": 22040,
+      "clip": null,
+      "out_a": 22347,
+      "saida_inicio_s": 744.9,
+      "saida_fim_s": 767.6666666666666
+    },
+    {
+      "kind": "pause",
+      "a": 22040,
+      "b": 22130,
+      "clip": 14,
+      "out_a": 23030,
+      "saida_inicio_s": 767.6666666666666,
+      "saida_fim_s": 770.6666666666666,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "overlay",
+      "a": 22040,
+      "b": 22100,
+      "clip": 14,
+      "out_a": 23120,
+      "saida_inicio_s": 770.6666666666666,
+      "saida_fim_s": 772.6666666666666,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov",
+      "observacao": "Continuação da imagem de transição enquanto a próxima pessoa começa a falar."
+    },
+    {
+      "kind": "base",
+      "a": 22100,
+      "b": 22326,
+      "clip": null,
+      "out_a": 23180,
+      "saida_inicio_s": 772.6666666666666,
+      "saida_fim_s": 780.2
+    },
+    {
+      "kind": "overlay",
+      "a": 22326,
+      "b": 22491,
+      "clip": 3,
+      "out_a": 23406,
+      "saida_inicio_s": 780.2,
+      "saida_fim_s": 785.7,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov"
+    },
+    {
+      "kind": "base",
+      "a": 22491,
+      "b": 23355,
+      "clip": null,
+      "out_a": 23571,
+      "saida_inicio_s": 785.7,
+      "saida_fim_s": 814.5
+    },
+    {
+      "kind": "overlay",
+      "a": 23355,
+      "b": 23520,
+      "clip": 6,
+      "out_a": 24435,
+      "saida_inicio_s": 814.5,
+      "saida_fim_s": 820.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "base",
+      "a": 23520,
+      "b": 24170,
+      "clip": null,
+      "out_a": 24600,
+      "saida_inicio_s": 820.0,
+      "saida_fim_s": 841.6666666666666
+    }
+  ],
+  "audio": "Áudio da prévia durante as falas; pausas de três segundos com silêncio, sem música. Áudio recodificado.",
+  "aviso": "Imagens genéricas de referência; substituir para versão final."
+}

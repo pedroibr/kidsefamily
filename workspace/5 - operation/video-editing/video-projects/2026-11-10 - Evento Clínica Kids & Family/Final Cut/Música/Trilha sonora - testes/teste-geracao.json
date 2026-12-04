@@ -1,0 +1,22 @@
+{
+  "tema": {
+    "modelo": "minimax/music-2.6",
+    "job_id": "096ea49c-2b36-418b-ae52-e2b25938e9a1",
+    "asset_id": "8b0b49f3-653c-4281-ac3e-bbd88f676d3f",
+    "duracao_s": 208.794
+  },
+  "referencia": {
+    "inicio_s": 30,
+    "fim_s": 50,
+    "selecao": "provisória, sem escuta",
+    "asset_id": "ae345433-6c6d-45fe-98d8-33d0b583cf67"
+  },
+  "variacao": {
+    "modelo": "meta/musicgen",
+    "job_id": "f11d0546-216e-4e3d-9303-7afc60324da2",
+    "status": "concluída",
+    "asset_id": "c592525c-8a89-4084-a1bb-8e1af88e328b",
+    "duracao_s": 20,
+    "observacao": "Sem escuta comparativa; referência de 30 a 50 s selecionada provisoriamente."
+  }
+}

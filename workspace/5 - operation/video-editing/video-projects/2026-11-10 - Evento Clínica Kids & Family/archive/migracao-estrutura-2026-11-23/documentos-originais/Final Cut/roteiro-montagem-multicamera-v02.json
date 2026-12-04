@@ -1,0 +1,154 @@
+{
+  "status": "proposta_nao_renderizada_pendente_escuta",
+  "duracao_ms": 806798,
+  "convencao": "Tempos no vídeo multicâmera de cada pessoa, início inclusivo e fim exclusivo. SRT usa relógio proposto da montagem, não há vídeo novo.",
+  "fontes": {
+    "Cristiane": {
+      "video": "../Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/Multicâmera - revisão áudio/cristiane-multicamera-revisao-audio.mp4",
+      "sha256_video": "d28a3b9f17ef8cee72ec8624ed206d42d9d8bef0072c1d9562246b3f71ae65eb",
+      "srt": "../Clean Cuts/Cris - corte original/Render 04 - revisão CapCut/clean-cut-cris.srt",
+      "sha256_srt": "ac17ca142dce97ad5b4146e51655975cc77d50cd059e9f53a78e5daf7589d549"
+    },
+    "Cliente 6": {
+      "video": "../Clean Cuts/Cliente 6/Render 02 - revisão CapCut/Multicâmera - revisão áudio/cliente-6-multicamera-revisao-audio.mp4",
+      "sha256_video": "3d1654a7b5c2cb60a308a38568e7879be0516c9d2602d3119192fdebb0bfa276",
+      "srt": "../Clean Cuts/Cliente 6/Render 02 - revisão CapCut/clean-cut-cliente-6.srt",
+      "sha256_srt": "ab7049d7400d5a12b43f38efcf7c1496c7db090ef8194ffcba5c59d6bdfdb829"
+    },
+    "Goretti — cliente": {
+      "video": "../Clean Cuts/Cliente - Goretti - cliente/Render 02 - revisão CapCut/Multicâmera - revisão áudio/goretti-—-cliente-multicamera-revisao-audio.mp4",
+      "sha256_video": "9fad5c5737345d1e46bd213295f3ecf1669fc6cee5d94330750a564912bb257c",
+      "srt": "../Clean Cuts/Cliente - Goretti - cliente/Render 02 - revisão CapCut/clean-cut-goretti-cliente.srt",
+      "sha256_srt": "ba836f6e2e76d41b02e704dd9173419dc4ca6c205582e9e3424a3a402b3d32a3"
+    },
+    "Rui": {
+      "video": "../Clean Cuts/Cliente - Rui/Render 02 - revisão CapCut/Multicâmera - revisão áudio/rui-multicamera-revisao-audio.mp4",
+      "sha256_video": "e8f866403b2b6e8b7f14dfb2b8970391feec1e32573af33bd2b56887048b8f2f",
+      "srt": "../Clean Cuts/Cliente - Rui/Render 02 - revisão CapCut/clean-cut-rui.srt",
+      "sha256_srt": "a0be071ce58ed1c6faba4feeec208c3f66e193eee1530be5ad6c4ceaf60bdb31"
+    },
+    "Isabel": {
+      "video": "../Clean Cuts/Colaboradora - Isabel/Render 02 - revisão CapCut/Multicâmera - revisão áudio/isabel-multicamera-revisao-audio.mp4",
+      "sha256_video": "d0ae3b4b183fd05c241eab2758ef31c833aee4d4229a559e07a95fd4fff2a65c",
+      "srt": "../Clean Cuts/Colaboradora - Isabel/Render 02 - revisão CapCut/clean-cut-isabel.srt",
+      "sha256_srt": "f53506d8ce353a56b2de750939c6e010fa445bed1cfcfd4e807363de447726f4"
+    },
+    "Médica dentista": {
+      "video": "../Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/Multicâmera - revisão áudio/medica-dentista-multicamera-revisao-audio.mp4",
+      "sha256_video": "2e18102afb4d242cad45adf4d9487ca78c9c7d0b6bc11a09a2f3610deee7b246",
+      "srt": "../Clean Cuts/Colaboradora - Médica dentista/Render 02 - revisão CapCut/clean-cut-medica-dentista.srt",
+      "sha256_srt": "605429e6230ac042e95c8c948c581042a970963fe2a5b332f55264903d8d9efc"
+    },
+    "Jaina": {
+      "video": "../Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/Multicâmera - revisão áudio/jaina-multicamera-revisao-audio.mp4",
+      "sha256_video": "7976f273fbee5339fef934d16ee4d8156a1df85dc0c460f2e1e433037038d0d0",
+      "srt": "../Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/clean-cut-jaina.srt",
+      "sha256_srt": "8a8f407b15b1e286b4aeb195aec83b2e15acf8a9e3e7d1ea642236ff3e6f0612"
+    }
+  },
+  "sequencia": [
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 0,
+      "origem_fim_ms": 93433,
+      "saida_inicio_ms": 0,
+      "saida_fim_ms": 93433
+    },
+    {
+      "pessoa": "Cliente 6",
+      "origem_inicio_ms": 51933,
+      "origem_fim_ms": 87633,
+      "saida_inicio_ms": 93433,
+      "saida_fim_ms": 129133,
+      "motivo": "A mãe conta o que procurava para a filha e como a primeira consulta superou suas expectativas.",
+      "insercao_cris_ms": 93433
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 93433,
+      "origem_fim_ms": 201000,
+      "saida_inicio_ms": 129133,
+      "saida_fim_ms": 236700
+    },
+    {
+      "pessoa": "Goretti — cliente",
+      "origem_inicio_ms": 43633,
+      "origem_fim_ms": 84700,
+      "saida_inicio_ms": 236700,
+      "saida_fim_ms": 277767,
+      "motivo": "A cliente contrasta o desejo de criar memórias saudáveis com a alegria dos filhos ao irem à consulta.",
+      "insercao_cris_ms": 201000
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 201000,
+      "origem_fim_ms": 287033,
+      "saida_inicio_ms": 277767,
+      "saida_fim_ms": 363800
+    },
+    {
+      "pessoa": "Rui",
+      "origem_inicio_ms": 17700,
+      "origem_fim_ms": 66767,
+      "saida_inicio_ms": 363800,
+      "saida_fim_ms": 412867,
+      "motivo": "O paciente explica que encontrou uma solução inesperada e destaca a forma carinhosa de receber os pacientes.",
+      "insercao_cris_ms": 287033
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 287033,
+      "origem_fim_ms": 339033,
+      "saida_inicio_ms": 412867,
+      "saida_fim_ms": 464867
+    },
+    {
+      "pessoa": "Isabel",
+      "origem_inicio_ms": 30200,
+      "origem_fim_ms": 73890,
+      "saida_inicio_ms": 464867,
+      "saida_fim_ms": 508557,
+      "motivo": "A colaboradora conta como acompanhou a transformação do espaço e descreve o acolhimento para todas as idades.",
+      "insercao_cris_ms": 339033
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 339033,
+      "origem_fim_ms": 385967,
+      "saida_inicio_ms": 508557,
+      "saida_fim_ms": 555491
+    },
+    {
+      "pessoa": "Médica dentista",
+      "origem_inicio_ms": 12432,
+      "origem_fim_ms": 53833,
+      "saida_inicio_ms": 555491,
+      "saida_fim_ms": 596892,
+      "motivo": "A colega desenvolve o impacto da mudança de instalações, o ambiente acolhedor e a experiência de trabalhar ali.",
+      "insercao_cris_ms": 385967
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 385967,
+      "origem_fim_ms": 491767,
+      "saida_inicio_ms": 596892,
+      "saida_fim_ms": 702692
+    },
+    {
+      "pessoa": "Jaina",
+      "origem_inicio_ms": 86100,
+      "origem_fim_ms": 118940,
+      "saida_inicio_ms": 702692,
+      "saida_fim_ms": 735532,
+      "motivo": "A colaboradora apresenta a clínica como uma família que cuida de outras famílias e agradece à Cris pelo cuidado com a equipa e as crianças.",
+      "insercao_cris_ms": 491767
+    },
+    {
+      "pessoa": "Cristiane",
+      "origem_inicio_ms": 491767,
+      "origem_fim_ms": 563033,
+      "saida_inicio_ms": 735532,
+      "saida_fim_ms": 806798
+    }
+  ]
+}

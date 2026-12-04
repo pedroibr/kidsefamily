@@ -1,0 +1,551 @@
+{
+  "fonte": "Final Cut/Montagem/Versão 07 - montagem multicâmera revisada/montagem-multicamera-v02-revisada.mp4",
+  "fonte_sha256": "7cb9d254f24acf3d4d788258ae7da0e94049c4b41b85ae3bb3b3237a93eb486c",
+  "fps": 30,
+  "quadros_esperados": 25970,
+  "segmentos": [
+    {
+      "kind": "base",
+      "a": 0,
+      "b": 588,
+      "clip": null,
+      "out_a": 0,
+      "saida_inicio_s": 0.0,
+      "saida_fim_s": 19.6
+    },
+    {
+      "kind": "overlay",
+      "a": 588,
+      "b": 702,
+      "clip": 1,
+      "out_a": 588,
+      "saida_inicio_s": 19.6,
+      "saida_fim_s": 23.4,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 702,
+      "b": 1647,
+      "clip": null,
+      "out_a": 702,
+      "saida_inicio_s": 23.4,
+      "saida_fim_s": 54.9
+    },
+    {
+      "kind": "overlay",
+      "a": 1647,
+      "b": 1761,
+      "clip": 14,
+      "out_a": 1647,
+      "saida_inicio_s": 54.9,
+      "saida_fim_s": 58.7,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "base",
+      "a": 1761,
+      "b": 2777,
+      "clip": null,
+      "out_a": 1761,
+      "saida_inicio_s": 58.7,
+      "saida_fim_s": 92.56666666666666
+    },
+    {
+      "kind": "pause",
+      "a": 2777,
+      "b": 2927,
+      "clip": 1,
+      "out_a": 2777,
+      "saida_inicio_s": 92.56666666666666,
+      "saida_fim_s": 97.56666666666666,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 2777,
+      "b": 3306,
+      "clip": null,
+      "out_a": 2927,
+      "saida_inicio_s": 97.56666666666666,
+      "saida_fim_s": 115.2
+    },
+    {
+      "kind": "overlay",
+      "a": 3306,
+      "b": 3426,
+      "clip": 14,
+      "out_a": 3456,
+      "saida_inicio_s": 115.2,
+      "saida_fim_s": 119.2,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "base",
+      "a": 3426,
+      "b": 3848,
+      "clip": null,
+      "out_a": 3576,
+      "saida_inicio_s": 119.2,
+      "saida_fim_s": 133.26666666666668
+    },
+    {
+      "kind": "pause",
+      "a": 3848,
+      "b": 3998,
+      "clip": 3,
+      "out_a": 3998,
+      "saida_inicio_s": 133.26666666666668,
+      "saida_fim_s": 138.26666666666668,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov"
+    },
+    {
+      "kind": "base",
+      "a": 3848,
+      "b": 4503,
+      "clip": null,
+      "out_a": 4148,
+      "saida_inicio_s": 138.26666666666668,
+      "saida_fim_s": 160.1
+    },
+    {
+      "kind": "overlay",
+      "a": 4503,
+      "b": 4614,
+      "clip": 3,
+      "out_a": 4803,
+      "saida_inicio_s": 160.1,
+      "saida_fim_s": 163.8,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov"
+    },
+    {
+      "kind": "base",
+      "a": 4614,
+      "b": 5952,
+      "clip": null,
+      "out_a": 4914,
+      "saida_inicio_s": 163.8,
+      "saida_fim_s": 208.4
+    },
+    {
+      "kind": "overlay",
+      "a": 5952,
+      "b": 6075,
+      "clip": 14,
+      "out_a": 6252,
+      "saida_inicio_s": 208.4,
+      "saida_fim_s": 212.5,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "base",
+      "a": 6075,
+      "b": 7075,
+      "clip": null,
+      "out_a": 6375,
+      "saida_inicio_s": 212.5,
+      "saida_fim_s": 245.83333333333334
+    },
+    {
+      "kind": "pause",
+      "a": 7075,
+      "b": 7225,
+      "clip": 6,
+      "out_a": 7375,
+      "saida_inicio_s": 245.83333333333334,
+      "saida_fim_s": 250.83333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "base",
+      "a": 7075,
+      "b": 7236,
+      "clip": null,
+      "out_a": 7525,
+      "saida_inicio_s": 250.83333333333334,
+      "saida_fim_s": 256.2
+    },
+    {
+      "kind": "overlay",
+      "a": 7236,
+      "b": 7350,
+      "clip": 3,
+      "out_a": 7686,
+      "saida_inicio_s": 256.2,
+      "saida_fim_s": 260.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov"
+    },
+    {
+      "kind": "base",
+      "a": 7350,
+      "b": 8307,
+      "clip": null,
+      "out_a": 7800,
+      "saida_inicio_s": 260.0,
+      "saida_fim_s": 291.9
+    },
+    {
+      "kind": "pause",
+      "a": 8307,
+      "b": 8457,
+      "clip": 14,
+      "out_a": 8757,
+      "saida_inicio_s": 291.9,
+      "saida_fim_s": 296.9,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "base",
+      "a": 8307,
+      "b": 8757,
+      "clip": null,
+      "out_a": 8907,
+      "saida_inicio_s": 296.9,
+      "saida_fim_s": 311.9
+    },
+    {
+      "kind": "overlay",
+      "a": 8757,
+      "b": 8874,
+      "clip": 6,
+      "out_a": 9357,
+      "saida_inicio_s": 311.9,
+      "saida_fim_s": 315.8,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "base",
+      "a": 8874,
+      "b": 9849,
+      "clip": null,
+      "out_a": 9474,
+      "saida_inicio_s": 315.8,
+      "saida_fim_s": 348.3
+    },
+    {
+      "kind": "overlay",
+      "a": 9849,
+      "b": 9966,
+      "clip": 9,
+      "out_a": 10449,
+      "saida_inicio_s": 348.3,
+      "saida_fim_s": 352.2,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.27.53.mov"
+    },
+    {
+      "kind": "base",
+      "a": 9966,
+      "b": 10888,
+      "clip": null,
+      "out_a": 10566,
+      "saida_inicio_s": 352.2,
+      "saida_fim_s": 382.93333333333334
+    },
+    {
+      "kind": "pause",
+      "a": 10888,
+      "b": 11038,
+      "clip": 10,
+      "out_a": 11488,
+      "saida_inicio_s": 382.93333333333334,
+      "saida_fim_s": 387.93333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.31.53.mov"
+    },
+    {
+      "kind": "base",
+      "a": 10888,
+      "b": 11532,
+      "clip": null,
+      "out_a": 11638,
+      "saida_inicio_s": 387.93333333333334,
+      "saida_fim_s": 409.4
+    },
+    {
+      "kind": "overlay",
+      "a": 11532,
+      "b": 11646,
+      "clip": 10,
+      "out_a": 12282,
+      "saida_inicio_s": 409.4,
+      "saida_fim_s": 413.2,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.31.53.mov"
+    },
+    {
+      "kind": "base",
+      "a": 11646,
+      "b": 12360,
+      "clip": null,
+      "out_a": 12396,
+      "saida_inicio_s": 413.2,
+      "saida_fim_s": 437.0
+    },
+    {
+      "kind": "pause",
+      "a": 12360,
+      "b": 12510,
+      "clip": 1,
+      "out_a": 13110,
+      "saida_inicio_s": 437.0,
+      "saida_fim_s": 442.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 12360,
+      "b": 13920,
+      "clip": null,
+      "out_a": 13260,
+      "saida_inicio_s": 442.0,
+      "saida_fim_s": 494.0
+    },
+    {
+      "kind": "pause",
+      "a": 13920,
+      "b": 14070,
+      "clip": 7,
+      "out_a": 14820,
+      "saida_inicio_s": 494.0,
+      "saida_fim_s": 499.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.24.37.mov"
+    },
+    {
+      "kind": "base",
+      "a": 13920,
+      "b": 14766,
+      "clip": null,
+      "out_a": 14970,
+      "saida_inicio_s": 499.0,
+      "saida_fim_s": 527.2
+    },
+    {
+      "kind": "overlay",
+      "a": 14766,
+      "b": 14880,
+      "clip": 6,
+      "out_a": 15816,
+      "saida_inicio_s": 527.2,
+      "saida_fim_s": 531.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "base",
+      "a": 14880,
+      "b": 15231,
+      "clip": null,
+      "out_a": 15930,
+      "saida_inicio_s": 531.0,
+      "saida_fim_s": 542.7
+    },
+    {
+      "kind": "pause",
+      "a": 15231,
+      "b": 15381,
+      "clip": 6,
+      "out_a": 16281,
+      "saida_inicio_s": 542.7,
+      "saida_fim_s": 547.7,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "base",
+      "a": 15231,
+      "b": 15519,
+      "clip": null,
+      "out_a": 16431,
+      "saida_inicio_s": 547.7,
+      "saida_fim_s": 557.3
+    },
+    {
+      "kind": "overlay",
+      "a": 15519,
+      "b": 15633,
+      "clip": 10,
+      "out_a": 16719,
+      "saida_inicio_s": 557.3,
+      "saida_fim_s": 561.1,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.31.53.mov"
+    },
+    {
+      "kind": "base",
+      "a": 15633,
+      "b": 16639,
+      "clip": null,
+      "out_a": 16833,
+      "saida_inicio_s": 561.1,
+      "saida_fim_s": 594.6333333333333
+    },
+    {
+      "kind": "pause",
+      "a": 16639,
+      "b": 16789,
+      "clip": 8,
+      "out_a": 17839,
+      "saida_inicio_s": 594.6333333333333,
+      "saida_fim_s": 599.6333333333333,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.26.02.mov"
+    },
+    {
+      "kind": "base",
+      "a": 16639,
+      "b": 16878,
+      "clip": null,
+      "out_a": 17989,
+      "saida_inicio_s": 599.6333333333333,
+      "saida_fim_s": 607.6
+    },
+    {
+      "kind": "overlay",
+      "a": 16878,
+      "b": 16992,
+      "clip": 8,
+      "out_a": 18228,
+      "saida_inicio_s": 607.6,
+      "saida_fim_s": 611.4,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.26.02.mov"
+    },
+    {
+      "kind": "base",
+      "a": 16992,
+      "b": 17881,
+      "clip": null,
+      "out_a": 18342,
+      "saida_inicio_s": 611.4,
+      "saida_fim_s": 641.0333333333333
+    },
+    {
+      "kind": "pause",
+      "a": 17881,
+      "b": 18031,
+      "clip": 12,
+      "out_a": 19231,
+      "saida_inicio_s": 641.0333333333333,
+      "saida_fim_s": 646.0333333333333,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.37.51.mov"
+    },
+    {
+      "kind": "base",
+      "a": 17881,
+      "b": 18969,
+      "clip": null,
+      "out_a": 19381,
+      "saida_inicio_s": 646.0333333333333,
+      "saida_fim_s": 682.3
+    },
+    {
+      "kind": "overlay",
+      "a": 18969,
+      "b": 19086,
+      "clip": 1,
+      "out_a": 20469,
+      "saida_inicio_s": 682.3,
+      "saida_fim_s": 686.2,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 19086,
+      "b": 21055,
+      "clip": null,
+      "out_a": 20586,
+      "saida_inicio_s": 686.2,
+      "saida_fim_s": 751.8333333333334
+    },
+    {
+      "kind": "pause",
+      "a": 21055,
+      "b": 21205,
+      "clip": 1,
+      "out_a": 22555,
+      "saida_inicio_s": 751.8333333333334,
+      "saida_fim_s": 756.8333333333334,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 21055,
+      "b": 21192,
+      "clip": null,
+      "out_a": 22705,
+      "saida_inicio_s": 756.8333333333334,
+      "saida_fim_s": 761.4
+    },
+    {
+      "kind": "overlay",
+      "a": 21192,
+      "b": 21309,
+      "clip": 1,
+      "out_a": 22842,
+      "saida_inicio_s": 761.4,
+      "saida_fim_s": 765.3,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.03.17.mov"
+    },
+    {
+      "kind": "base",
+      "a": 21309,
+      "b": 22040,
+      "clip": null,
+      "out_a": 22959,
+      "saida_inicio_s": 765.3,
+      "saida_fim_s": 789.6666666666666
+    },
+    {
+      "kind": "pause",
+      "a": 22040,
+      "b": 22190,
+      "clip": 14,
+      "out_a": 23690,
+      "saida_inicio_s": 789.6666666666666,
+      "saida_fim_s": 794.6666666666666,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.49.14.mov"
+    },
+    {
+      "kind": "base",
+      "a": 22040,
+      "b": 22326,
+      "clip": null,
+      "out_a": 23840,
+      "saida_inicio_s": 794.6666666666666,
+      "saida_fim_s": 804.2
+    },
+    {
+      "kind": "overlay",
+      "a": 22326,
+      "b": 22440,
+      "clip": 3,
+      "out_a": 24126,
+      "saida_inicio_s": 804.2,
+      "saida_fim_s": 808.0,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.09.16.mov"
+    },
+    {
+      "kind": "base",
+      "a": 22440,
+      "b": 23355,
+      "clip": null,
+      "out_a": 24240,
+      "saida_inicio_s": 808.0,
+      "saida_fim_s": 838.5
+    },
+    {
+      "kind": "overlay",
+      "a": 23355,
+      "b": 23454,
+      "clip": 6,
+      "out_a": 25155,
+      "saida_inicio_s": 838.5,
+      "saida_fim_s": 841.8,
+      "arquivo_broll": "Screen Recording 2026-09-29 at 15.22.26.mov"
+    },
+    {
+      "kind": "base",
+      "a": 23454,
+      "b": 24170,
+      "clip": null,
+      "out_a": 25254,
+      "saida_inicio_s": 841.8,
+      "saida_fim_s": 865.6666666666666
+    }
+  ],
+  "audio": "Áudio da prévia durante as falas; pausas com silêncio, sem música. Áudio recodificado.",
+  "aviso": "Imagens genéricas de referência; substituir para versão final."
+}

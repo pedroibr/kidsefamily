@@ -1,0 +1,207 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "final-cut-v01.mp4",
+  "observacao": "Tempos de saída nominais; a concatenação pode produzir diferenças de quadros e amostras. Revisão de fala e bordas pendente.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "pessoa": "Cris",
+      "descricao": "Acompanhar crianças por gerações",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 113.32,
+      "origem_fim": 132.82,
+      "saida_inicio_nominal": 0,
+      "saida_fim_nominal": 19.5,
+      "velocidade": 1
+    },
+    {
+      "id": 2,
+      "pessoa": "Cris",
+      "descricao": "Fazer parte da história da família",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 136.84,
+      "origem_fim": 141.96,
+      "saida_inicio_nominal": 19.5,
+      "saida_fim_nominal": 24.62,
+      "velocidade": 1
+    },
+    {
+      "id": 3,
+      "pessoa": "Marta",
+      "descricao": "Paciente desde criança",
+      "fonte": "../../../Raw/03 - Clientes/arq3 - v6 - Marta/Clinica_2026-10-24_16 - Cliente Marta.mp4",
+      "origem_inicio": 30.56,
+      "origem_fim": 39.12,
+      "saida_inicio_nominal": 24.62,
+      "saida_fim_nominal": 33.18,
+      "velocidade": 1
+    },
+    {
+      "id": 4,
+      "pessoa": "Cris",
+      "descricao": "Preservar a essência",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 216,
+      "origem_fim": 228.48,
+      "saida_inicio_nominal": 33.18,
+      "saida_fim_nominal": 45.66,
+      "velocidade": 1
+    },
+    {
+      "id": 5,
+      "pessoa": "Cris",
+      "descricao": "Crescer sem perder o carinho",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 246.98,
+      "origem_fim": 260.72,
+      "saida_inicio_nominal": 45.66,
+      "saida_fim_nominal": 59.4,
+      "velocidade": 1
+    },
+    {
+      "id": 6,
+      "pessoa": "Goretti cliente",
+      "descricao": "As filhas queriam ir à consulta",
+      "fonte": "../../../Raw/03 - Clientes/Corte - Dra Goretti/Corte - Dra Goretti - cliente.mp4",
+      "origem_inicio": 121.82,
+      "origem_fim": 128.62,
+      "saida_inicio_nominal": 59.4,
+      "saida_fim_nominal": 66.2,
+      "velocidade": 1
+    },
+    {
+      "id": 7,
+      "pessoa": "Cris",
+      "descricao": "O início da clínica",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 360.039,
+      "origem_fim": 379.78,
+      "saida_inicio_nominal": 66.2,
+      "saida_fim_nominal": 85.941,
+      "velocidade": 1
+    },
+    {
+      "id": 8,
+      "pessoa": "Cris",
+      "descricao": "As ideias precisavam de espaço",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 423.6,
+      "origem_fim": 427.68,
+      "saida_inicio_nominal": 85.941,
+      "saida_fim_nominal": 90.021,
+      "velocidade": 1
+    },
+    {
+      "id": 9,
+      "pessoa": "Cris",
+      "descricao": "Continuar cuidando das famílias",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 635.02,
+      "origem_fim": 679.76,
+      "saida_inicio_nominal": 90.021,
+      "saida_fim_nominal": 134.761,
+      "velocidade": 1
+    },
+    {
+      "id": 10,
+      "pessoa": "Cris",
+      "descricao": "As obras foram desafiadoras",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 692.16,
+      "origem_fim": 702.82,
+      "saida_inicio_nominal": 134.761,
+      "saida_fim_nominal": 145.421,
+      "velocidade": 1
+    },
+    {
+      "id": 11,
+      "pessoa": "Cris",
+      "descricao": "O lado emocional da mudança",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 722.04,
+      "origem_fim": 729.841,
+      "saida_inicio_nominal": 145.421,
+      "saida_fim_nominal": 153.222,
+      "velocidade": 1
+    },
+    {
+      "id": 12,
+      "pessoa": "Isabel",
+      "descricao": "Acompanhou o sonho e o espaço",
+      "fonte": "../../../Raw/02 - Colaboradores/arq3 - v4 - Isabel/Clinica_2026-10-24_14 - Colaboradora Isabel.mp4",
+      "origem_inicio": 196.42,
+      "origem_fim": 214.959,
+      "saida_inicio_nominal": 153.222,
+      "saida_fim_nominal": 171.761,
+      "velocidade": 1
+    },
+    {
+      "id": 13,
+      "pessoa": "Cris",
+      "descricao": "Reconhecimento à equipa",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 771.78,
+      "origem_fim": 779.512,
+      "saida_inicio_nominal": 171.761,
+      "saida_fim_nominal": 179.493,
+      "velocidade": 1
+    },
+    {
+      "id": 14,
+      "pessoa": "Jaína",
+      "descricao": "O cuidado e o acolhimento",
+      "fonte": "../../../Raw/02 - Colaboradores/Corte - Jaina/Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+      "origem_inicio": 192.7,
+      "origem_fim": 207.44,
+      "saida_inicio_nominal": 179.493,
+      "saida_fim_nominal": 194.233,
+      "velocidade": 1
+    },
+    {
+      "id": 15,
+      "pessoa": "Cliente 6",
+      "descricao": "O tempo e o cuidado com a filha",
+      "fonte": "../../../Raw/03 - Clientes/arq2 - v2 - Cliente/Clinica_2026-10-24_6 - Cliente.mp4",
+      "origem_inicio": 170.7,
+      "origem_fim": 186.62,
+      "saida_inicio_nominal": 194.233,
+      "saida_fim_nominal": 210.153,
+      "velocidade": 1
+    },
+    {
+      "id": 16,
+      "pessoa": "Cris",
+      "descricao": "Pais e filhos na sala de espera",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 875.2,
+      "origem_fim": 889.519,
+      "saida_inicio_nominal": 210.153,
+      "saida_fim_nominal": 224.472,
+      "velocidade": 1
+    },
+    {
+      "id": 17,
+      "pessoa": "Cris",
+      "descricao": "Do primeiro dentinho ao sorriso de adulto",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 976.98,
+      "origem_fim": 992.839,
+      "saida_inicio_nominal": 224.472,
+      "saida_fim_nominal": 240.331,
+      "velocidade": 1
+    },
+    {
+      "id": 18,
+      "pessoa": "Cris",
+      "descricao": "Uma família conhecida e acolhida",
+      "fonte": "../../../Raw/01 - Cris/Corte - Cris/Clinica_2026-10-24_4 - Cris.mp4",
+      "origem_inicio": 1102.32,
+      "origem_fim": 1113.76,
+      "saida_inicio_nominal": 240.331,
+      "saida_fim_nominal": 251.771,
+      "velocidade": 1
+    }
+  ]
+}

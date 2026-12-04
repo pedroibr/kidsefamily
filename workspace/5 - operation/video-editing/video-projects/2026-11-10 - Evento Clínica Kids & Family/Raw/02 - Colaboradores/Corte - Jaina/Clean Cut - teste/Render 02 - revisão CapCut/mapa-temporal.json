@@ -1,0 +1,77 @@
+{
+  "fonte": "Raw/02 - Colaboradores/Corte - Jaina/Clinica_2026-10-24_4 -  Jaina.mp4",
+  "projeto_capcut": "/Users/pedroivoborgesraimundo/Movies/CapCut/User Data/Projects/com.lveditor.draft/Clinica_2026-10-24_4 -  Jaina/draft_info.json",
+  "draft_sha256": "ceb995a406bf8e19182543870558f36b85aa0526339e9e65e8f038aaf2288564",
+  "fps": 30,
+  "audio_adiantado_segundos": 0.2,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "observacao": "Faixas de texto do CapCut interpretadas como seleção; transcrição automática pode conter erros e palavras nas bordas podem estar cortadas.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 168.13333333333333,
+      "origem_fim": 178.8,
+      "saida_inicio": 0,
+      "saida_fim": 10.666666666666686,
+      "quadros": [
+        5044,
+        5364
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 192.7,
+      "origem_fim": 215.33333333333334,
+      "saida_inicio": 10.666666666666666,
+      "saida_fim": 33.30000000000001,
+      "quadros": [
+        5781,
+        6460
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 224.13333333333333,
+      "origem_fim": 229.76666666666668,
+      "saida_inicio": 33.3,
+      "saida_fim": 38.93333333333334,
+      "quadros": [
+        6724,
+        6893
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 295.43333333333334,
+      "origem_fim": 301.6333333333333,
+      "saida_inicio": 38.93333333333333,
+      "saida_fim": 45.133333333333326,
+      "quadros": [
+        8863,
+        9049
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 319.6666666666667,
+      "origem_fim": 330.8,
+      "saida_inicio": 45.13333333333333,
+      "saida_fim": 56.26666666666665,
+      "quadros": [
+        9590,
+        9924
+      ]
+    },
+    {
+      "id": 6,
+      "origem_inicio": 341.8,
+      "origem_fim": 374.8666666666667,
+      "saida_inicio": 56.266666666666666,
+      "saida_fim": 89.33333333333331,
+      "quadros": [
+        10254,
+        11246
+      ]
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "versao_formato": 1,
+  "status": "proposta_pendente_escuta_e_aprovacao",
+  "srt": "selecao-marcacoes-capcut.srt",
+  "srt_sha256": "d238400e4d9582eaaa3dc62393cc1a7c6ad152cec218530cced66d60013f71cd",
+  "relogio": "fonte_original_video",
+  "camera_referencia": "video-combinado",
+  "fontes": [
+    {
+      "camera": "video-combinado",
+      "arquivo": "../../Clinica_2026-10-24_4 -  Jaina.mp4",
+      "sincronizacao": "referência temporal de imagem"
+    },
+    {
+      "camera": "camera-1",
+      "arquivo": "../../Camera 1 - Jaina.mp4",
+      "offset_segundos": 0,
+      "sincronizacao": "Correlação de áudio por trechos de 4 s a 4 kHz; pontos 169, 195, 299 e 350 s; melhor alinhamento observado dentro de 0,00025 s. Pontos amostrais; conferir quadro/lábios antes de renderizar. Ver mapa-temporal-cameras.json. Correlação normalizada mínima 0.9522 nesses pontos."
+    },
+    {
+      "camera": "camera-2",
+      "arquivo": "../../Camera 2 - Jaina.mp4",
+      "offset_segundos": 0,
+      "sincronizacao": "Correlação de áudio por trechos de 4 s a 4 kHz; pontos 169, 195, 299 e 350 s; melhor alinhamento observado dentro de 0,00025 s. Pontos amostrais; conferir quadro/lábios antes de renderizar. Ver mapa-temporal-cameras.json. Correlação normalizada mínima 0.9522 nesses pontos."
+    }
+  ],
+  "audio": {
+    "arquivo": "clean-cut-jaina.mp4",
+    "modo": "copiar fluxo do corte revisado; não mudar volume ou sincronia",
+    "nota": "O corte da Jaina já contém áudio adiantado 0,2s; preservar exatamente."
+  },
+  "padrao": {
+    "camera": "camera-1",
+    "escala_percentual": 100
+  },
+  "segmentos": [
+    {
+      "numero_srt": 1,
+      "texto_literal": "Meu nome é Jaína Almeida, eu sou assistente da doutora Cristiane Martins desde o início que nós começamos aqui nessa nova sede, na nova clínica.",
+      "inicio_srt": "00:02:48.133",
+      "fim_srt": "00:02:58.800",
+      "enquadramentos": [
+        {
+          "inicio": "00:02:48.133",
+          "fim": "00:02:58.800",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 4,
+      "texto_literal": "the fact that everyone is inesperated, and the equipe is an equipe unite, an equipe that ajudes and dedicates in what we",
+      "inicio_srt": "00:03:51.500",
+      "fim_srt": "00:04:03.467",
+      "enquadramentos": [
+        {
+          "inicio": "00:03:51.500",
+          "fim": "00:04:03.467",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 6,
+      "texto_literal": "É algo muito acolhedor, as famílias se sentem acolhidas, e com isso elas indicam para outras famílias que também. São muito bem cuidadas aqui na clínica. Gente",
+      "inicio_srt": "00:05:19.667",
+      "fim_srt": "00:05:30.800",
+      "enquadramentos": [
+        {
+          "inicio": "00:05:19.667",
+          "fim": "00:05:30.800",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    },
+    {
+      "numero_srt": 7,
+      "texto_literal": "Eu acho que a clínica é uma família que gosta de cuidar de outras famílias. É essa visão que eu tenho. E começando pela mãe dessa família, a doutora Cristiane. Muito obrigada, muito obrigada, doutora Cristiane. Novamente por ter esse olhar, não só com a nossa equipa, não só com todos que estão aqui, mas com todas as nossas famílias e as nossas crianças, é claro.",
+      "inicio_srt": "00:05:41.800",
+      "fim_srt": "00:06:14.867",
+      "enquadramentos": [
+        {
+          "inicio": "00:05:50.533",
+          "fim": "00:05:59.800",
+          "camera": "camera-2",
+          "escala_percentual": 100,
+          "motivo": "Destaque em junções ou pausas candidatas para uma cadência aproximada de 30–40 s; pendente de escuta e revisão editorial."
+        }
+      ]
+    }
+  ],
+  "observacoes": [
+    "Nenhuma imagem ou áudio foi renderizado. Verificar sequência visual e legibilidade das falas nas bordas; os pontos internos são propostas, com câmera padrão cobrindo o restante.",
+    "Trechos selecionados e intervalos vêm do mapa da versão ajustada; não interpretar as barras ocultas como seleção.",
+    "SRT foi agrupado por trechos de seleção com texto automático, sujeito a erros; mapear tempos para saída usando mapa-temporal.json."
+  ],
+  "mapa_sha256": "5620a282f582a9132d324a978d58cf8b9412a64084504b9f235da24f2309961f",
+  "referencia_audio": {
+    "arquivo": "clean-cut-jaina.mp4",
+    "sha256_arquivo": "8acdff5c32fa85ec8ced273fe3beb87d19f704c28a584da25aa0cd51cf6b188d",
+    "observacao": "Manter integralmente o áudio deste corte ajustado; não substituir pelas câmeras."
+  },
+  "revisao_acustica": {
+    "metodo": "RMS mono 8 kHz em janelas de 10 ms; candidato de baixo nível abaixo de -38 dBFS durante pelo menos 80 ms, cruzado com transcrição automática por palavra.",
+    "limites": "Não houve escuta; baixo nível não comprova ausência de voz e tempos/transcrição automática podem errar. Pontos internos são candidatos pendentes de revisão auditiva e de continuidade visual.",
+    "analise_audio_completo_s": 119.16,
+    "transcricao": "../../words.json",
+    "trechos": [
+      {
+        "inicio_saida_s": 0,
+        "fim_saida_s": 10.667,
+        "duracao_s": 10.667,
+        "ocorrencia": 1,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 0,
+            "origem_s": 168.133,
+            "rms_medio_dbfs_40ms": -61.5,
+            "pausa_detectada_saida_s": [
+              0.0,
+              0.35
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [],
+            "palavras_depois": [
+              "Meu",
+              "nome",
+              "é",
+              "Jaína",
+              "Almeida,",
+              "eu",
+              "sou",
+              "assistente"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 10.667,
+            "origem_s": 178.8,
+            "rms_medio_dbfs_40ms": -56.3,
+            "pausa_detectada_saida_s": [
+              9.55,
+              11.03
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "começamos",
+              "aqui",
+              "nessa",
+              "nova",
+              "sede,",
+              "na",
+              "nova",
+              "clínica."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 38.767,
+        "fim_saida_s": 50.733,
+        "duracao_s": 11.967,
+        "ocorrencia": 4,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 38.767,
+            "origem_s": 231.5,
+            "rms_medio_dbfs_40ms": -50.9,
+            "pausa_detectada_saida_s": [
+              38.71,
+              38.8
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [],
+            "palavras_depois": [
+              ",",
+              "the",
+              "fact",
+              "that",
+              "everyone",
+              "is",
+              "inesperated,",
+              "and"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 50.733,
+            "origem_s": 243.467,
+            "rms_medio_dbfs_40ms": -44.8,
+            "pausa_detectada_saida_s": [
+              50.73,
+              50.86
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "equipe",
+              "that",
+              "ajudes",
+              "and",
+              "dedicates",
+              "in",
+              "what",
+              "we"
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 74.967,
+        "fim_saida_s": 86.1,
+        "duracao_s": 11.133,
+        "ocorrencia": 6,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 74.967,
+            "origem_s": 319.667,
+            "rms_medio_dbfs_40ms": -68.7,
+            "pausa_detectada_saida_s": [
+              74.51,
+              75.05
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [],
+            "palavras_depois": [
+              "É",
+              "algo",
+              "muito",
+              "acolhedor,",
+              "as",
+              "famílias",
+              "se",
+              "sentem"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 86.1,
+            "origem_s": 330.8,
+            "rms_medio_dbfs_40ms": -69.7,
+            "pausa_detectada_saida_s": [
+              84.77,
+              86.32
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "também.",
+              "São",
+              "muito",
+              "bem",
+              "cuidadas",
+              "aqui",
+              "na",
+              "clínica."
+            ],
+            "palavras_depois": [],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "junção",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      },
+      {
+        "inicio_saida_s": 94.833,
+        "fim_saida_s": 104.1,
+        "duracao_s": 9.267,
+        "ocorrencia": 7,
+        "camera": "camera-2",
+        "escala_percentual": 100,
+        "bordas": [
+          {
+            "saida_s": 94.833,
+            "origem_s": 350.533,
+            "rms_medio_dbfs_40ms": -43.9,
+            "pausa_detectada_saida_s": [
+              94.76,
+              94.93
+            ],
+            "fim_frase_estimado": false,
+            "palavras_antes": [
+              "que",
+              "gosta",
+              "de",
+              "cuidar",
+              "de",
+              "outras",
+              "famílias.",
+              "É"
+            ],
+            "palavras_depois": [
+              "essa",
+              "visão",
+              "que",
+              "eu",
+              "tenho.",
+              "E",
+              "começando",
+              "pela"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          },
+          {
+            "saida_s": 104.1,
+            "origem_s": 359.8,
+            "rms_medio_dbfs_40ms": -68.2,
+            "pausa_detectada_saida_s": [
+              103.93,
+              104.28
+            ],
+            "fim_frase_estimado": true,
+            "palavras_antes": [
+              "começando",
+              "pela",
+              "mãe",
+              "dessa",
+              "família,",
+              "a",
+              "doutora",
+              "Cristiane."
+            ],
+            "palavras_depois": [
+              "Muito",
+              "obrigada,",
+              "muito",
+              "obrigada,",
+              "doutora",
+              "Cristiane.",
+              "Novamente",
+              "por"
+            ],
+            "possivel_sobreposicao_palavra": [],
+            "tipo": "interna",
+            "status": "candidato; não conferido por escuta"
+          }
+        ]
+      }
+    ]
+  },
+  "notas_revisao": [
+    "Novo plano de imagens; não altera seleção ou áudio. Valores orientativos de ritmo, não regras rígidas.",
+    "Planos e ângulos foram herdados das fontes e evidências anteriores; sincronismo labial ainda deve ser conferido em movimento.",
+    "Aprovados previamente: preservar o padrão de João e Médica dentista quando aplicável.",
+    "Densidade revista a pedido: procurar aproximadamente um destaque a cada 30–40 s, com flexibilidade e sem trocar no meio de fala por obrigação de ritmo."
+  ]
+}

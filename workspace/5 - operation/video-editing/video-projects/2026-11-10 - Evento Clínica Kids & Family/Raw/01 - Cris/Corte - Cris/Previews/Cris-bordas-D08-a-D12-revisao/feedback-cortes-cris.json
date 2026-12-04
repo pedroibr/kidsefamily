@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "project": "Evento Clínica — Cris",
+  "source": "Clinica_2026-10-24_4 - Cris.mp4",
+  "segments": {
+    "D08": {
+      "segmento": "D08",
+      "tipo": "fim",
+      "arquivo_preview": "D08-fim-contexto.mp4",
+      "inicio_preview_na_fonte_segundos": 698.82,
+      "fim_atual_segundos": 702.82,
+      "novo_fim_segundos": null,
+      "tempo_digitado": "",
+      "decisao": "pendente",
+      "comentario": ""
+    },
+    "D09": {
+      "segmento": "D09",
+      "tipo": "fim",
+      "arquivo_preview": "D09-fim-contexto.mp4",
+      "inicio_preview_na_fonte_segundos": 710.58,
+      "fim_atual_segundos": 714.58,
+      "novo_fim_segundos": 713.956,
+      "tempo_digitado": "",
+      "decisao": "ajustar",
+      "comentario": ""
+    },
+    "D10": {
+      "segmento": "D10",
+      "tipo": "fim",
+      "arquivo_preview": "D10-fim-contexto.mp4",
+      "inicio_preview_na_fonte_segundos": 726.72,
+      "fim_atual_segundos": 730.72,
+      "novo_fim_segundos": 729.841,
+      "tempo_digitado": "",
+      "decisao": "ajustar",
+      "comentario": ""
+    },
+    "D11": {
+      "segmento": "D11",
+      "tipo": "fim",
+      "arquivo_preview": "D11-fim-contexto.mp4",
+      "inicio_preview_na_fonte_segundos": 775.9,
+      "fim_atual_segundos": 779.9,
+      "novo_fim_segundos": 779.512,
+      "tempo_digitado": "",
+      "decisao": "ajustar",
+      "comentario": ""
+    }
+  },
+  "updated_at": "2026-11-10T21:16:31.285Z"
+}

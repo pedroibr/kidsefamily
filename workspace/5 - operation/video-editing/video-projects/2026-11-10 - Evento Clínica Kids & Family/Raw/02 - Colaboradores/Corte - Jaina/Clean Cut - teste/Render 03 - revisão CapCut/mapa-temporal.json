@@ -1,0 +1,88 @@
+{
+  "fonte": "Raw/02 - Colaboradores/Corte - Jaina/Clinica_2026-10-24_4 -  Jaina.mp4",
+  "projeto_capcut": "/Users/pedroivoborgesraimundo/Movies/CapCut/User Data/Projects/com.lveditor.draft/Clinica_2026-10-24_4 -  Jaina/draft_info.json",
+  "draft_sha256": "0a2f84e9435f0cc8f8dd1d3c189e98c629403c0f1ce8cb0217ac4607be93e51e",
+  "fps": 30,
+  "audio_adiantado_segundos": 0.2,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "observacao": "Faixas de texto do CapCut interpretadas como seleção; transcrição automática pode conter erros e palavras nas bordas podem estar cortadas.",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "origem_inicio": 168.13333333333333,
+      "origem_fim": 178.8,
+      "saida_inicio": 0,
+      "saida_fim": 10.666666666666686,
+      "quadros": [
+        5044,
+        5364
+      ]
+    },
+    {
+      "id": 2,
+      "origem_inicio": 192.7,
+      "origem_fim": 215.16666666666666,
+      "saida_inicio": 10.666666666666666,
+      "saida_fim": 33.133333333333326,
+      "quadros": [
+        5781,
+        6455
+      ]
+    },
+    {
+      "id": 3,
+      "origem_inicio": 224.13333333333333,
+      "origem_fim": 229.76666666666668,
+      "saida_inicio": 33.13333333333333,
+      "saida_fim": 38.76666666666671,
+      "quadros": [
+        6724,
+        6893
+      ]
+    },
+    {
+      "id": 4,
+      "origem_inicio": 231.5,
+      "origem_fim": 243.46666666666667,
+      "saida_inicio": 38.766666666666666,
+      "saida_fim": 50.73333333333335,
+      "quadros": [
+        6945,
+        7304
+      ]
+    },
+    {
+      "id": 5,
+      "origem_inicio": 295.43333333333334,
+      "origem_fim": 319.6666666666667,
+      "saida_inicio": 50.733333333333334,
+      "saida_fim": 74.9666666666667,
+      "quadros": [
+        8863,
+        9590
+      ]
+    },
+    {
+      "id": 6,
+      "origem_inicio": 319.6666666666667,
+      "origem_fim": 330.8,
+      "saida_inicio": 74.96666666666667,
+      "saida_fim": 86.09999999999997,
+      "quadros": [
+        9590,
+        9924
+      ]
+    },
+    {
+      "id": 7,
+      "origem_inicio": 341.8,
+      "origem_fim": 374.8666666666667,
+      "saida_inicio": 86.1,
+      "saida_fim": 119.16666666666669,
+      "quadros": [
+        10254,
+        11246
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+---
+type: Document
+title: "Revisão multicâmera — Jaina"
+description: Plano provisório de enquadramentos com análise acústica.
+status: draft
+owner: workspace
+tags: [video, multicamera, audio]
+created: 2026-11-16
+updated: 2026-11-16
+---
+
+# Jaina — proposta multicâmera
+
+**Aguardando escuta e aprovação.** Referência: câmera 2 de destaque. O tempo abaixo é contado no vídeo ajustado; o JSON usa os tempos originais.
+
+- Duração: 01:59.17; segmentos: 7; trechos de destaque: 2.
+- Áudio analisado: [clean-cut-jaina.mp4](clean-cut-jaina.mp4); preservar essa faixa integralmente.
+- [Plano JSON](plano-de-enquadramentos-revisao-audio.json), [mapa temporal](mapa-temporal.json) e [SRT](selecao-marcacoes-capcut.srt).
+- Trocas internas foram propostas usando RMS abaixo de -38 dBFS por pelo menos 80 ms e transcrição automática por palavra; junções não exigem silêncio. Esses dados não comprovam que a fala terminou, e as palavras podem estar erradas ou fora de sincronia.
+- A escuta dos pontos e a verificação da sincronia labial e dos enquadramentos em movimento continuam pendentes. Nenhum vídeo foi renderizado com este plano.
+
+| Destaque no vídeo | Duração | Ocorrência | Entrada | Retorno |
+|---|---:|---:|---|---|
+| 00:38.77–00:50.73 | 12.0 s | 4 | junção | junção |
+| 01:14.97–01:26.10 | 11.1 s | 6 | junção | junção |
+
+## Contexto dos pontos
+
+Texto automático aproximado; a barra indica o ponto proposto e não uma confirmação de que a frase terminou.
+
+### 00:38.77–00:50.73
+- **Entrada — 00:38.77:** junção do clean cut.
+- **Retorno — 00:50.73:** junção do clean cut.
+
+### 01:14.97–01:26.10
+- **Entrada — 01:14.97:** junção do clean cut.
+- **Retorno — 01:26.10:** junção do clean cut.
+

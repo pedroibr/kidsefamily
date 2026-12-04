@@ -1,0 +1,100 @@
+{
+  "versao_formato": 1,
+  "unidade": "segundos",
+  "intervalos": "inicio_inclusivo_fim_exclusivo",
+  "resultado": "clean-cut-jaina.mp4",
+  "fonte": "../../Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+  "srt_fonte_tempo": "../clean-cut.srt",
+  "video": {
+    "codec": "h264",
+    "preset": "veryfast",
+    "crf": 19,
+    "resolucao": "1280x720",
+    "fps_modo": "passthrough",
+    "fps_nominal_fonte": "30/1",
+    "pixel_format": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709"
+  },
+  "audio": {
+    "codec": "aac",
+    "bitrate": "192k",
+    "sample_rate_hz": 48000,
+    "channels": 2
+  },
+  "legendas": "nao_incluidas",
+  "ocorrencias": [
+    {
+      "id": 1,
+      "fonte": "../../Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+      "origem_inicio": 168.12,
+      "origem_fim": 178.25,
+      "saida_inicio": 0.0,
+      "saida_fim": 10.13,
+      "velocidade": 1.0
+    },
+    {
+      "id": 2,
+      "fonte": "../../Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+      "origem_inicio": 192.7,
+      "origem_fim": 215.119,
+      "saida_inicio": 10.13,
+      "saida_fim": 32.549,
+      "velocidade": 1.0
+    },
+    {
+      "id": 3,
+      "fonte": "../../Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+      "origem_inicio": 224.12,
+      "origem_fim": 229.56,
+      "saida_inicio": 32.549,
+      "saida_fim": 37.989,
+      "velocidade": 1.0
+    },
+    {
+      "id": 4,
+      "fonte": "../../Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+      "origem_inicio": 295.42,
+      "origem_fim": 301.42,
+      "saida_inicio": 37.989,
+      "saida_fim": 43.989,
+      "velocidade": 1.0
+    },
+    {
+      "id": 5,
+      "fonte": "../../Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+      "origem_inicio": 319.64,
+      "origem_fim": 329.95,
+      "saida_inicio": 43.989,
+      "saida_fim": 54.299,
+      "velocidade": 1.0
+    },
+    {
+      "id": 6,
+      "fonte": "../../Clinica_2026-10-24_4 -  Jaina - sincronizado.mp4",
+      "origem_inicio": 341.8,
+      "origem_fim": 374.84,
+      "saida_inicio": 54.299,
+      "saida_fim": 87.339,
+      "velocidade": 1.0
+    }
+  ],
+  "duracao_planejada_s": 87.339,
+  "duracao_render_s": 87.367,
+  "tolerancia_validacao_s": 0.25,
+  "validacoes": {
+    "h264": true,
+    "dimensions": true,
+    "pix_fmt": true,
+    "fps_nominal": true,
+    "audio_aac_192k": true,
+    "no_subtitles": true,
+    "color_color_range": true,
+    "color_color_space": true,
+    "color_color_primaries": true,
+    "color_color_transfer": true,
+    "duration_close": true
+  }
+}

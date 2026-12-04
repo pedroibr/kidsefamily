@@ -1,0 +1,429 @@
+{
+  "tipo": "execucao_multicamera",
+  "versao": 1,
+  "criado_utc": "2026-11-16T12:36:58.847267+00:00",
+  "slug": "jaina",
+  "plano": {
+    "arquivo": "Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/plano-de-enquadramentos.json",
+    "sha256": "9dc269af5d0bb5ebc090f750682c85bf7da25a8c710daf0631b6d8fb0409ae5f"
+  },
+  "mapa_temporal": {
+    "arquivo": "Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/mapa-temporal.json",
+    "sha256": "5620a282f582a9132d324a978d58cf8b9412a64084504b9f235da24f2309961f"
+  },
+  "mapa_de_cameras": null,
+  "relogio": "fonte_original_video",
+  "fps": 30,
+  "intervalos": "inicio inclusivo, fim exclusivo",
+  "audio": {
+    "entrada": "Raw/02 - Colaboradores/Corte - Jaina/Clean Cut - teste/Render 03 - revisão CapCut/clean-cut-jaina.mp4",
+    "sha256_arquivo": "8acdff5c32fa85ec8ced273fe3beb87d19f704c28a584da25aa0cd51cf6b188d",
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "metodo": "AAC copiado sem recodificação",
+    "hash_adts_entrada": "466447b75f578e22375e4fd1499d9daa63d23fcb830b7d1aafb5983a4576d948",
+    "hash_adts_saida": "466447b75f578e22375e4fd1499d9daa63d23fcb830b7d1aafb5983a4576d948",
+    "adts_identico": true,
+    "adiantado_segundos": 0.2
+  },
+  "saida": {
+    "arquivo": "jaina-multicamera-01.mp4",
+    "sha256_arquivo": "abff3979f4383642e076f7b18f76e5923938def47ba1d8ce29e6a1931e616c1d",
+    "duracao_input_segundos": 119.166667,
+    "duracao_output_segundos": 119.166667,
+    "diferenca_duracao_segundos": 0.0,
+    "quadros_input": 3575,
+    "quadros_output": 3575,
+    "quadros_mapa": 3575,
+    "fps": 30,
+    "video_codec": "h264",
+    "resolucao": [
+      1280,
+      720
+    ]
+  },
+  "fontes_camera": {
+    "camera-1": {
+      "arquivo": "Raw/02 - Colaboradores/Corte - Jaina/Camera 1 - Jaina.mp4",
+      "sha256_arquivo": "0be50fadff6ef3b3bea405630173985cd433faaeb58205a36579274d36408332",
+      "offset_segundos": 0.0,
+      "offset_quadros_arredondado": 0
+    },
+    "camera-2": {
+      "arquivo": "Raw/02 - Colaboradores/Corte - Jaina/Camera 2 - Jaina.mp4",
+      "sha256_arquivo": "412061222dd9206bc9a97ea0d6c5d760a4a4bc9cc8b3c81bf6b9b0c02dfea239",
+      "offset_segundos": 0.0,
+      "offset_quadros_arredondado": 0
+    }
+  },
+  "ocorrencias": [
+    {
+      "id": 1,
+      "source_start": 5044,
+      "source_end": 5364,
+      "output_start": 0,
+      "output_end": 320,
+      "origin_start": 168.13333333333333,
+      "origin_end": 178.8
+    },
+    {
+      "id": 2,
+      "source_start": 5781,
+      "source_end": 6455,
+      "output_start": 320,
+      "output_end": 994,
+      "origin_start": 192.7,
+      "origin_end": 215.16666666666666
+    },
+    {
+      "id": 3,
+      "source_start": 6724,
+      "source_end": 6893,
+      "output_start": 994,
+      "output_end": 1163,
+      "origin_start": 224.13333333333333,
+      "origin_end": 229.76666666666668
+    },
+    {
+      "id": 4,
+      "source_start": 6945,
+      "source_end": 7304,
+      "output_start": 1163,
+      "output_end": 1522,
+      "origin_start": 231.5,
+      "origin_end": 243.46666666666667
+    },
+    {
+      "id": 5,
+      "source_start": 8863,
+      "source_end": 9590,
+      "output_start": 1522,
+      "output_end": 2249,
+      "origin_start": 295.43333333333334,
+      "origin_end": 319.6666666666667
+    },
+    {
+      "id": 6,
+      "source_start": 9590,
+      "source_end": 9924,
+      "output_start": 2249,
+      "output_end": 2583,
+      "origin_start": 319.6666666666667,
+      "origin_end": 330.8
+    },
+    {
+      "id": 7,
+      "source_start": 10254,
+      "source_end": 11246,
+      "output_start": 2583,
+      "output_end": 3575,
+      "origin_start": 341.8,
+      "origin_end": 374.8666666666667
+    }
+  ],
+  "cobertura_enquadramentos": [
+    {
+      "output_frames": [
+        0,
+        320
+      ],
+      "reference_source_frames": [
+        5044,
+        5364
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        5044,
+        5364
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 1
+    },
+    {
+      "output_frames": [
+        320,
+        593
+      ],
+      "reference_source_frames": [
+        5781,
+        6054
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        5781,
+        6054
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 2
+    },
+    {
+      "output_frames": [
+        593,
+        824
+      ],
+      "reference_source_frames": [
+        6054,
+        6285
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        6054,
+        6285
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "SRT 2 00:03:21.800–00:03:29.500",
+      "occurrence_id": 2
+    },
+    {
+      "output_frames": [
+        824,
+        994
+      ],
+      "reference_source_frames": [
+        6285,
+        6455
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        6285,
+        6455
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 2
+    },
+    {
+      "output_frames": [
+        994,
+        1163
+      ],
+      "reference_source_frames": [
+        6724,
+        6893
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        6724,
+        6893
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "SRT 3 00:03:44.133–00:03:49.767",
+      "occurrence_id": 3
+    },
+    {
+      "output_frames": [
+        1163,
+        1522
+      ],
+      "reference_source_frames": [
+        6945,
+        7304
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        6945,
+        7304
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "SRT 4 00:03:51.500–00:04:03.467",
+      "occurrence_id": 4
+    },
+    {
+      "output_frames": [
+        1522,
+        1869
+      ],
+      "reference_source_frames": [
+        8863,
+        9210
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        8863,
+        9210
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 5
+    },
+    {
+      "output_frames": [
+        1869,
+        2139
+      ],
+      "reference_source_frames": [
+        9210,
+        9480
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        9210,
+        9480
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "SRT 5 00:05:07.000–00:05:16.000",
+      "occurrence_id": 5
+    },
+    {
+      "output_frames": [
+        2139,
+        2249
+      ],
+      "reference_source_frames": [
+        9480,
+        9590
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        9480,
+        9590
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 5
+    },
+    {
+      "output_frames": [
+        2249,
+        2250
+      ],
+      "reference_source_frames": [
+        9590,
+        9591
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        9590,
+        9591
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 6
+    },
+    {
+      "output_frames": [
+        2250,
+        2583
+      ],
+      "reference_source_frames": [
+        9591,
+        9924
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        9591,
+        9924
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "SRT 6 00:05:19.667–00:05:30.800",
+      "occurrence_id": 6
+    },
+    {
+      "output_frames": [
+        2583,
+        2889
+      ],
+      "reference_source_frames": [
+        10254,
+        10560
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        10254,
+        10560
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 7
+    },
+    {
+      "output_frames": [
+        2889,
+        3189
+      ],
+      "reference_source_frames": [
+        10560,
+        10860
+      ],
+      "camera": "camera-2",
+      "camera_source_frames": [
+        10560,
+        10860
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "SRT 7 00:05:52.000–00:06:02.000",
+      "occurrence_id": 7
+    },
+    {
+      "output_frames": [
+        3189,
+        3575
+      ],
+      "reference_source_frames": [
+        10860,
+        11246
+      ],
+      "camera": "camera-1",
+      "camera_source_frames": [
+        10860,
+        11246
+      ],
+      "camera_offset_seconds": 0.0,
+      "motivo": "padrão",
+      "occurrence_id": 7
+    }
+  ],
+  "codificacao_video": {
+    "codec": "libx264",
+    "preset": "veryfast",
+    "crf": 19,
+    "pix_fmt": "yuv420p",
+    "somente_imagem_alterada": true
+  },
+  "validacao": {
+    "duracao_ate_um_quadro": true,
+    "contagem_quadros_exata": true,
+    "hash_fluxo_aac_adts_identico": true
+  },
+  "inspecao_visual": {
+    "quadros_saida_inspecionados": [
+      0,
+      319,
+      320,
+      592,
+      593,
+      823,
+      824,
+      993,
+      994,
+      1162,
+      1163,
+      1521,
+      1522,
+      1868,
+      1869,
+      2138,
+      2139,
+      2248,
+      2249,
+      2250,
+      2582,
+      2583,
+      2888,
+      2889,
+      3188,
+      3189,
+      3574
+    ],
+    "fontes_comparadas": [
+      "camera-1",
+      "camera-2",
+      "saida renderizada"
+    ],
+    "resultado": "Transições, continuidade e correspondência do enquadramento renderizado com a câmera selecionada conferidas nas bordas de todos os blocos e nos extremos.",
+    "nota_relogio": "Imagem segue o relógio do mapa e das câmeras já cortadas; a faixa AAC do clean cut, adiantada em 0,2 s, foi copiada sem deslocamento adicional."
+  }
+}

@@ -1,0 +1,2112 @@
+[
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Marta,",
+    "timestamp" : "00:03.040-00:04.240"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "como",
+    "timestamp" : "00:04.240-00:04.560"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "você",
+    "timestamp" : "00:04.560-00:04.800"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "chegou",
+    "timestamp" : "00:04.800-00:05.200"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "na",
+    "timestamp" : "00:05.200-00:05.440"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "clínica?",
+    "timestamp" : "00:05.440-00:06.560"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Na",
+    "timestamp" : "00:07.600-00:07.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "verdade,",
+    "timestamp" : "00:07.840-00:08.160"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "00:08.160-00:08.320"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "conheci",
+    "timestamp" : "00:08.320-00:08.880"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "00:08.880-00:08.960"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "clínica",
+    "timestamp" : "00:08.960-00:09.520"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "por",
+    "timestamp" : "00:09.520-00:09.600"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "causa",
+    "timestamp" : "00:09.600-00:09.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "da",
+    "timestamp" : "00:09.840-00:10.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "minha",
+    "timestamp" : "00:10.000-00:10.240"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mãe,",
+    "timestamp" : "00:10.240-00:10.560"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "00:10.560-00:10.720"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Paula,",
+    "timestamp" : "00:10.720-00:11.200"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "00:11.200-00:11.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "trabalha",
+    "timestamp" : "00:11.360-00:12.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "aqui.",
+    "timestamp" : "00:12.000-00:12.640"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "E",
+    "timestamp" : "00:12.719-00:13.040"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "foi",
+    "timestamp" : "00:13.599-00:13.920"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "neste",
+    "timestamp" : "00:13.920-00:14.320"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "contexto",
+    "timestamp" : "00:14.320-00:14.799"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "00:14.799-00:14.959"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "00:14.959-00:15.120"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "conheci",
+    "timestamp" : "00:15.120-00:15.759"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "o",
+    "timestamp" : "00:15.759-00:15.920"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "espaço,",
+    "timestamp" : "00:16.080-00:16.960"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "os",
+    "timestamp" : "00:16.960-00:17.200"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "serviços",
+    "timestamp" : "00:17.200-00:18.160"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "e",
+    "timestamp" : "00:18.400-00:18.720"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "houve",
+    "timestamp" : "00:18.720-00:19.039"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "00:19.039-00:19.119"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "oportunidade",
+    "timestamp" : "00:19.119-00:19.520"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "de",
+    "timestamp" : "00:19.520-00:19.680"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "me",
+    "timestamp" : "00:19.680-00:19.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tornar",
+    "timestamp" : "00:19.840-00:20.240"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "paciente.",
+    "timestamp" : "00:20.240-00:21.200"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Ok.",
+    "timestamp" : "00:21.380-00:22.820"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Conta",
+    "timestamp" : "00:23.699-00:24.500"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "um",
+    "timestamp" : "00:24.500-00:24.660"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "pouquinho",
+    "timestamp" : "00:24.660-00:25.140"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "pra",
+    "timestamp" : "00:25.140-00:25.300"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "gente",
+    "timestamp" : "00:25.300-00:25.779"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "como",
+    "timestamp" : "00:25.779-00:26.020"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "foi",
+    "timestamp" : "00:26.020-00:26.260"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "a",
+    "timestamp" : "00:26.260-00:26.500"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "sua",
+    "timestamp" : "00:26.500-00:26.740"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "primeira",
+    "timestamp" : "00:26.740-00:27.140"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "vez",
+    "timestamp" : "00:27.140-00:27.380"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "aqui",
+    "timestamp" : "00:27.380-00:27.619"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "na",
+    "timestamp" : "00:27.619-00:27.779"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "clínica",
+    "timestamp" : "00:27.779-00:28.420"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "como",
+    "timestamp" : "00:28.420-00:28.740"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "paciente.",
+    "timestamp" : "00:28.900-00:30.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Eu",
+    "timestamp" : "00:30.560-00:30.880"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "não",
+    "timestamp" : "00:30.880-00:31.120"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "me",
+    "timestamp" : "00:31.120-00:31.280"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "lembro",
+    "timestamp" : "00:31.280-00:31.760"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "muito",
+    "timestamp" : "00:31.760-00:32.080"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "bem,",
+    "timestamp" : "00:32.080-00:32.480"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "porque",
+    "timestamp" : "00:32.480-00:32.720"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "00:32.720-00:33.040"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "era",
+    "timestamp" : "00:33.040-00:33.280"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "criança,",
+    "timestamp" : "00:33.280-00:34.880"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mas",
+    "timestamp" : "00:34.880-00:35.200"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "00:35.440-00:35.680"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "continuo",
+    "timestamp" : "00:35.680-00:36.239"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "00:36.239-00:36.400"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ser",
+    "timestamp" : "00:36.400-00:36.640"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "paciente",
+    "timestamp" : "00:36.640-00:37.280"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ao",
+    "timestamp" : "00:37.440-00:37.600"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "longo",
+    "timestamp" : "00:37.600-00:37.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "destes",
+    "timestamp" : "00:37.840-00:38.239"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "anos",
+    "timestamp" : "00:38.239-00:38.560"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "todos.",
+    "timestamp" : "00:38.560-00:39.120"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Então",
+    "timestamp" : "00:39.120-00:39.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "posso",
+    "timestamp" : "00:39.520-00:39.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "falar",
+    "timestamp" : "00:39.840-00:40.239"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "da",
+    "timestamp" : "00:40.239-00:40.400"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "minha",
+    "timestamp" : "00:40.400-00:40.640"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "experiência",
+    "timestamp" : "00:40.640-00:41.120"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ao",
+    "timestamp" : "00:41.120-00:41.200"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "longo",
+    "timestamp" : "00:41.200-00:41.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "destes",
+    "timestamp" : "00:41.360-00:41.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "anos.",
+    "timestamp" : "00:41.840-00:42.800"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Sempre",
+    "timestamp" : "00:42.620-00:43.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "houve",
+    "timestamp" : "00:43.340-00:44.140"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "muita",
+    "timestamp" : "00:44.140-00:44.700"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "empatia,",
+    "timestamp" : "00:44.700-00:46.059"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "muita",
+    "timestamp" : "00:46.059-00:46.700"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "profissionalidade",
+    "timestamp" : "00:47.020-00:48.620"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "da",
+    "timestamp" : "00:49.180-00:49.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "equipa",
+    "timestamp" : "00:49.500-00:50.220"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "e",
+    "timestamp" : "00:50.460-00:50.699"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "há",
+    "timestamp" : "00:50.699-00:50.860"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "uma",
+    "timestamp" : "00:50.860-00:51.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "coisa",
+    "timestamp" : "00:51.020-00:51.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "00:51.180-00:51.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "00:51.340-00:51.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tenho",
+    "timestamp" : "00:51.500-00:51.739"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "de",
+    "timestamp" : "00:51.739-00:51.900"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "destacar",
+    "timestamp" : "00:51.900-00:52.699"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "00:52.699-00:53.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "é.",
+    "timestamp" : "00:53.020-00:54.220"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "à",
+    "timestamp" : "00:56.260-00:56.420"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "atenção",
+    "timestamp" : "00:56.660-00:57.380"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "com",
+    "timestamp" : "00:57.380-00:57.620"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "00:57.620-00:57.860"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "cuidam",
+    "timestamp" : "00:57.860-00:58.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "do",
+    "timestamp" : "00:58.340-00:58.580"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "paciente",
+    "timestamp" : "00:58.580-00:59.220"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "e",
+    "timestamp" : "00:59.860-01:00.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "também",
+    "timestamp" : "01:00.180-01:00.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "01:01.700-01:02.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "paciência",
+    "timestamp" : "01:02.020-01:02.660"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "01:02.740-01:02.980"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "têm",
+    "timestamp" : "01:02.980-01:03.300"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "para",
+    "timestamp" : "01:03.300-01:03.540"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "explicar",
+    "timestamp" : "01:03.540-01:04.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Todos",
+    "timestamp" : "01:04.620-01:05.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "os",
+    "timestamp" : "01:05.180-01:05.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "processos",
+    "timestamp" : "01:05.500-01:06.380"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "durante",
+    "timestamp" : "01:06.380-01:06.700"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "01:06.860-01:07.100"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "consulta",
+    "timestamp" : "01:07.100-01:07.740"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "de",
+    "timestamp" : "01:08.060-01:08.300"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "uma",
+    "timestamp" : "01:08.300-01:08.540"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "forma",
+    "timestamp" : "01:08.540-01:08.860"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "clara",
+    "timestamp" : "01:08.860-01:09.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "e",
+    "timestamp" : "01:09.340-01:09.580"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "acessível,",
+    "timestamp" : "01:09.580-01:10.700"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mesmo",
+    "timestamp" : "01:10.700-01:11.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "para",
+    "timestamp" : "01:11.020-01:11.260"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "quem",
+    "timestamp" : "01:11.260-01:11.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "não",
+    "timestamp" : "01:11.500-01:11.740"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "está",
+    "timestamp" : "01:11.740-01:12.060"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "familiarizado",
+    "timestamp" : "01:12.220-01:13.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "com",
+    "timestamp" : "01:13.020-01:13.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "01:13.180-01:13.260"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "área.",
+    "timestamp" : "01:13.260-01:13.900"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Tem",
+    "timestamp" : "01:14.540-01:14.860"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "algum",
+    "timestamp" : "01:14.860-01:15.260"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "momento",
+    "timestamp" : "01:15.260-01:15.500"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "que",
+    "timestamp" : "01:15.500-01:15.660"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "te",
+    "timestamp" : "01:15.660-01:15.820"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "marcou",
+    "timestamp" : "01:15.820-01:16.140"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "aqui",
+    "timestamp" : "01:16.220-01:16.460"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "na",
+    "timestamp" : "01:16.460-01:16.620"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "clínica?",
+    "timestamp" : "01:16.620-01:17.660"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Tem",
+    "timestamp" : "01:17.620-01:18.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "muitos",
+    "timestamp" : "01:18.180-01:18.740"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "momentos,",
+    "timestamp" : "01:18.740-01:19.380"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "há",
+    "timestamp" : "01:19.380-01:19.540"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "muitos",
+    "timestamp" : "01:19.540-01:19.780"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "momentos",
+    "timestamp" : "01:19.780-01:20.100"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "01:20.100-01:20.260"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "01:20.260-01:20.420"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "levo",
+    "timestamp" : "01:20.420-01:20.740"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "com",
+    "timestamp" : "01:20.740-01:20.980"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "carinho,",
+    "timestamp" : "01:20.980-01:22.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mas",
+    "timestamp" : "01:22.020-01:22.260"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "o",
+    "timestamp" : "01:22.260-01:22.420"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "primeiro",
+    "timestamp" : "01:22.420-01:22.660"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "01:22.660-01:22.820"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "me",
+    "timestamp" : "01:22.820-01:22.980"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "vem",
+    "timestamp" : "01:22.980-01:23.220"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "à",
+    "timestamp" : "01:23.220-01:23.380"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "cabeça",
+    "timestamp" : "01:23.380-01:23.860"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "foi",
+    "timestamp" : "01:23.860-01:24.100"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "quando",
+    "timestamp" : "01:24.100-01:24.260"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "01:24.260-01:24.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "era",
+    "timestamp" : "01:24.500-01:24.740"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "criança.",
+    "timestamp" : "01:24.740-01:26.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Estava",
+    "timestamp" : "01:26.120-01:26.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "sempre",
+    "timestamp" : "01:26.520-01:26.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "muito",
+    "timestamp" : "01:26.840-01:27.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "entusiasmada",
+    "timestamp" : "01:27.000-01:27.800"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "em",
+    "timestamp" : "01:27.800-01:27.960"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "vir",
+    "timestamp" : "01:27.960-01:28.200"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ao",
+    "timestamp" : "01:28.200-01:28.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "dentista,",
+    "timestamp" : "01:28.360-01:29.160"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "não",
+    "timestamp" : "01:29.160-01:29.320"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "só",
+    "timestamp" : "01:29.320-01:29.640"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "pela",
+    "timestamp" : "01:29.640-01:29.880"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "consulta",
+    "timestamp" : "01:29.880-01:30.440"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "em",
+    "timestamp" : "01:30.440-01:30.680"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "si,",
+    "timestamp" : "01:30.680-01:31.240"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mas",
+    "timestamp" : "01:31.240-01:31.560"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "pela",
+    "timestamp" : "01:31.560-01:31.800"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "gaveta",
+    "timestamp" : "01:31.800-01:32.440"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mágica",
+    "timestamp" : "01:32.440-01:32.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "dos",
+    "timestamp" : "01:32.840-01:33.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "brinquedos,",
+    "timestamp" : "01:33.000-01:33.960"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "em",
+    "timestamp" : "01:33.960-01:34.120"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "01:34.280-01:34.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "01:34.360-01:34.520"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tinha",
+    "timestamp" : "01:34.520-01:34.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "sempre",
+    "timestamp" : "01:34.840-01:35.160"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "01:35.160-01:35.240"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "oportunidade",
+    "timestamp" : "01:35.240-01:35.800"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "de",
+    "timestamp" : "01:35.800-01:35.960"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "escolher",
+    "timestamp" : "01:35.960-01:36.520"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "um",
+    "timestamp" : "01:36.520-01:36.680"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "brinquedo,",
+    "timestamp" : "01:36.680-01:38.600"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "and",
+    "timestamp" : "01:38.600-01:38.760"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "01:38.760-01:38.920"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "clínica",
+    "timestamp" : "01:38.920-01:39.480"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ainda",
+    "timestamp" : "01:39.480-01:39.720"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "faz",
+    "timestamp" : "01:39.720-01:40.040"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "isso.",
+    "timestamp" : "01:40.040-01:40.600"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Portanto",
+    "timestamp" : "01:40.439-01:41.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : ",",
+    "timestamp" : "01:41.000-01:41.159"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "adoro",
+    "timestamp" : "01:41.320-01:41.719"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "isso.",
+    "timestamp" : "01:41.960-01:44.280"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "O",
+    "timestamp" : "01:44.600-01:44.840"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "que",
+    "timestamp" : "01:44.840-01:45.159"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "diria",
+    "timestamp" : "01:45.159-01:45.560"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "algum",
+    "timestamp" : "01:45.719-01:46.039"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "conhecido,",
+    "timestamp" : "01:46.039-01:46.840"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "algum",
+    "timestamp" : "01:46.840-01:47.240"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "amigo",
+    "timestamp" : "01:47.240-01:47.799"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "que",
+    "timestamp" : "01:47.799-01:48.119"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "tem",
+    "timestamp" : "01:48.119-01:48.439"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "receio",
+    "timestamp" : "01:48.439-01:49.000"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "de",
+    "timestamp" : "01:49.000-01:49.079"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "ir",
+    "timestamp" : "01:49.079-01:49.320"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "ao",
+    "timestamp" : "01:49.320-01:49.560"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "dentista?",
+    "timestamp" : "01:49.560-01:50.679"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Não",
+    "timestamp" : "01:50.860-01:51.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "é",
+    "timestamp" : "01:51.180-01:51.420"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "preciso",
+    "timestamp" : "01:51.420-01:51.820"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ter",
+    "timestamp" : "01:51.820-01:52.060"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "medo.",
+    "timestamp" : "01:52.060-01:52.780"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Não",
+    "timestamp" : "01:52.780-01:52.940"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "é",
+    "timestamp" : "01:52.940-01:53.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "preciso",
+    "timestamp" : "01:53.180-01:53.580"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ter",
+    "timestamp" : "01:53.580-01:53.740"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "medo,",
+    "timestamp" : "01:53.740-01:54.140"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "não",
+    "timestamp" : "01:54.140-01:54.220"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "é",
+    "timestamp" : "01:54.220-01:54.380"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "preciso",
+    "timestamp" : "01:54.380-01:54.700"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ter",
+    "timestamp" : "01:54.700-01:55.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "receio.",
+    "timestamp" : "01:55.020-01:56.220"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "A",
+    "timestamp" : "01:56.220-01:56.540"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "coisa",
+    "timestamp" : "01:56.540-01:57.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mais",
+    "timestamp" : "01:57.020-01:57.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "importante",
+    "timestamp" : "01:57.340-01:57.660"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "é",
+    "timestamp" : "01:57.900-01:58.140"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "escolher",
+    "timestamp" : "01:58.140-01:58.700"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "uma",
+    "timestamp" : "01:58.700-01:58.860"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "equipa",
+    "timestamp" : "01:58.860-01:59.580"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "profissional.",
+    "timestamp" : "01:59.580-02:01.260"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "02:01.020-02:01.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "consiga",
+    "timestamp" : "02:01.500-02:02.140"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tratar",
+    "timestamp" : "02:02.460-02:03.100"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "o",
+    "timestamp" : "02:03.100-02:03.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "paciente",
+    "timestamp" : "02:03.340-02:03.899"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "de",
+    "timestamp" : "02:03.899-02:04.060"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "acordo",
+    "timestamp" : "02:04.060-02:04.539"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "com",
+    "timestamp" : "02:04.539-02:04.700"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "as",
+    "timestamp" : "02:04.700-02:04.939"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "necessidades,",
+    "timestamp" : "02:04.939-02:05.979"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "com",
+    "timestamp" : "02:05.979-02:06.140"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "o",
+    "timestamp" : "02:06.140-02:06.219"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "vosso",
+    "timestamp" : "02:06.219-02:06.780"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tempo",
+    "timestamp" : "02:06.780-02:07.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "e",
+    "timestamp" : "02:07.020-02:07.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "com",
+    "timestamp" : "02:07.180-02:07.340"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "as",
+    "timestamp" : "02:07.340-02:07.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "vossas",
+    "timestamp" : "02:07.500-02:07.899"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "necessidades",
+    "timestamp" : "02:07.899-02:08.539"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "também.",
+    "timestamp" : "02:08.539-02:09.500"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Eu",
+    "timestamp" : "02:12.599-02:12.920"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "vou",
+    "timestamp" : "02:12.920-02:13.160"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "fazer",
+    "timestamp" : "02:13.160-02:13.319"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "uma",
+    "timestamp" : "02:13.319-02:13.480"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "brincadeira",
+    "timestamp" : "02:13.480-02:14.200"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "com",
+    "timestamp" : "02:14.200-02:14.440"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "você.",
+    "timestamp" : "02:14.440-02:14.920"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Eu",
+    "timestamp" : "02:14.920-02:15.160"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "vou",
+    "timestamp" : "02:15.160-02:15.480"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "fazer",
+    "timestamp" : "02:15.480-02:15.800"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "uma",
+    "timestamp" : "02:16.280-02:16.599"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "pergunta",
+    "timestamp" : "02:16.599-02:17.239"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "e",
+    "timestamp" : "02:17.239-02:17.480"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "você",
+    "timestamp" : "02:17.480-02:17.720"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "termina",
+    "timestamp" : "02:17.720-02:18.280"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "ela.",
+    "timestamp" : "02:18.280-02:18.599"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Eu",
+    "timestamp" : "02:19.080-02:19.160"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "vou",
+    "timestamp" : "02:19.160-02:19.319"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "fazer",
+    "timestamp" : "02:19.319-02:19.560"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "uma",
+    "timestamp" : "02:19.560-02:19.720"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "frase",
+    "timestamp" : "02:19.720-02:20.040"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "e",
+    "timestamp" : "02:20.040-02:20.200"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "você",
+    "timestamp" : "02:20.200-02:20.360"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "termina",
+    "timestamp" : "02:20.360-02:20.760"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "a",
+    "timestamp" : "02:20.760-02:20.840"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "frase,",
+    "timestamp" : "02:20.840-02:21.239"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "tá",
+    "timestamp" : "02:21.239-02:21.400"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "bem?",
+    "timestamp" : "02:21.400-02:21.880"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Aqui",
+    "timestamp" : "02:22.760-02:23.239"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "sinto",
+    "timestamp" : "02:23.480-02:24.120"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "que.",
+    "timestamp" : "02:24.120-02:24.519"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Estou",
+    "timestamp" : "02:26.300-02:26.940"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "em",
+    "timestamp" : "02:26.940-02:27.099"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "boas",
+    "timestamp" : "02:27.099-02:27.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mãos.",
+    "timestamp" : "02:27.500-02:28.620"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Muito",
+    "timestamp" : "02:28.620-02:29.180"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "bem.",
+    "timestamp" : "02:29.180-02:29.819"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "O",
+    "timestamp" : "02:30.300-02:30.540"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "que",
+    "timestamp" : "02:30.540-02:30.780"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "nunca",
+    "timestamp" : "02:30.780-02:31.099"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "esperei",
+    "timestamp" : "02:31.099-02:31.580"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "encontrar",
+    "timestamp" : "02:31.580-02:32.060"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "numa",
+    "timestamp" : "02:32.060-02:32.379"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "clínica",
+    "timestamp" : "02:32.379-02:33.099"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "foi.",
+    "timestamp" : "02:33.099-02:33.739"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Aqui",
+    "timestamp" : "02:39.280-02:39.760"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nada",
+    "timestamp" : "02:39.920-02:40.240"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "me",
+    "timestamp" : "02:40.240-02:40.400"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "surpreende.",
+    "timestamp" : "02:40.400-02:41.440"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Eu",
+    "timestamp" : "02:41.440-02:41.680"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "conheço",
+    "timestamp" : "02:41.680-02:42.080"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "02:42.240-02:42.320"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "equipa",
+    "timestamp" : "02:42.320-02:42.800"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "02:42.800-02:43.040"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "está",
+    "timestamp" : "02:43.040-02:43.200"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "a",
+    "timestamp" : "02:43.200-02:43.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "trabalhar",
+    "timestamp" : "02:43.360-02:44.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "aqui",
+    "timestamp" : "02:44.000-02:44.320"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "e",
+    "timestamp" : "02:45.200-02:45.520"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Não",
+    "timestamp" : "02:46.560-02:46.879"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "há",
+    "timestamp" : "02:46.879-02:47.040"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nada",
+    "timestamp" : "02:47.040-02:47.280"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "02:47.280-02:47.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "02:47.360-02:47.519"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "não",
+    "timestamp" : "02:47.519-02:47.680"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "esperasse.",
+    "timestamp" : "02:47.680-02:48.319"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Não",
+    "timestamp" : "02:48.319-02:48.480"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "há",
+    "timestamp" : "02:48.480-02:48.560"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nada",
+    "timestamp" : "02:48.560-02:48.720"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "02:48.720-02:48.799"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "02:48.799-02:48.879"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "não",
+    "timestamp" : "02:48.879-02:48.959"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "esperasse",
+    "timestamp" : "02:48.959-02:49.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "daqui.",
+    "timestamp" : "02:49.519-02:50.079"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Muito",
+    "timestamp" : "02:50.079-02:50.720"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "bem.",
+    "timestamp" : "02:50.720-02:51.360"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Matinha,",
+    "timestamp" : "02:51.360-02:52.159"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "deixa",
+    "timestamp" : "02:52.159-02:52.480"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "uma",
+    "timestamp" : "02:52.480-02:52.640"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "mensagem",
+    "timestamp" : "02:52.640-02:53.040"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "para",
+    "timestamp" : "02:53.040-02:53.200"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "a",
+    "timestamp" : "02:53.200-02:53.280"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "doutora",
+    "timestamp" : "02:53.280-02:53.760"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Cristiane",
+    "timestamp" : "02:53.760-02:54.239"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "pra",
+    "timestamp" : "02:54.400-02:54.480"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "gente",
+    "timestamp" : "02:54.480-02:54.720"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "finalizar.",
+    "timestamp" : "02:54.799-02:56.000"
+  },
+  {
+    "speaker" : "Speaker 1",
+    "text" : "Eu",
+    "timestamp" : "02:57.580-02:57.900"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "não",
+    "timestamp" : "02:58.060-02:58.300"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "sei",
+    "timestamp" : "02:58.300-02:58.620"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "o",
+    "timestamp" : "02:58.620-02:58.780"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "02:58.780-02:59.020"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "dizer.",
+    "timestamp" : "02:59.020-02:59.980"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Doutora",
+    "timestamp" : "03:03.500-03:04.140"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Cristiane,",
+    "timestamp" : "03:04.140-03:05.180"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "eu",
+    "timestamp" : "03:05.180-03:05.500"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Não",
+    "timestamp" : "03:06.400-03:06.720"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tenho",
+    "timestamp" : "03:06.720-03:07.200"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "palavras",
+    "timestamp" : "03:07.200-03:07.920"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "para",
+    "timestamp" : "03:07.920-03:08.240"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "lhe",
+    "timestamp" : "03:09.040-03:09.280"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "agradecer",
+    "timestamp" : "03:09.360-03:10.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "por",
+    "timestamp" : "03:10.000-03:10.240"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tudo",
+    "timestamp" : "03:10.240-03:10.400"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "o",
+    "timestamp" : "03:10.400-03:10.480"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "03:10.480-03:10.640"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "sempre",
+    "timestamp" : "03:10.720-03:11.040"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "fez",
+    "timestamp" : "03:11.040-03:11.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "por",
+    "timestamp" : "03:11.360-03:11.440"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mim,",
+    "timestamp" : "03:11.440-03:11.760"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "pela",
+    "timestamp" : "03:11.760-03:12.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "minha",
+    "timestamp" : "03:12.000-03:12.160"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mãe,",
+    "timestamp" : "03:12.160-03:12.560"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "pela",
+    "timestamp" : "03:12.560-03:12.800"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "minha",
+    "timestamp" : "03:12.800-03:13.120"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "família",
+    "timestamp" : "03:13.120-03:13.920"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "da",
+    "timestamp" : "03:14.040-03:14.280"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "maneira",
+    "timestamp" : "03:14.280-03:14.600"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "03:14.600-03:14.760"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nos",
+    "timestamp" : "03:14.760-03:15.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "ajuda,",
+    "timestamp" : "03:15.000-03:15.560"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "da",
+    "timestamp" : "03:15.560-03:15.720"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "maneira",
+    "timestamp" : "03:15.720-03:15.960"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "03:15.960-03:16.120"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nos",
+    "timestamp" : "03:16.120-03:16.280"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "recebe,",
+    "timestamp" : "03:16.280-03:16.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "que",
+    "timestamp" : "03:16.840-03:17.080"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "sempre",
+    "timestamp" : "03:17.080-03:17.320"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nos",
+    "timestamp" : "03:17.320-03:17.480"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "inclui",
+    "timestamp" : "03:17.480-03:17.880"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "em",
+    "timestamp" : "03:18.200-03:18.520"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tudo",
+    "timestamp" : "03:18.520-03:18.840"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "e",
+    "timestamp" : "03:19.160-03:19.480"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nos",
+    "timestamp" : "03:19.480-03:19.720"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "apoia",
+    "timestamp" : "03:19.720-03:20.440"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mesmo",
+    "timestamp" : "03:20.440-03:20.760"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nos",
+    "timestamp" : "03:20.760-03:21.080"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "momentos",
+    "timestamp" : "03:21.080-03:21.560"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "mais",
+    "timestamp" : "03:21.560-03:21.880"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "tristes",
+    "timestamp" : "03:21.880-03:22.360"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "e",
+    "timestamp" : "03:22.360-03:22.520"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "negros",
+    "timestamp" : "03:22.520-03:23.000"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "da",
+    "timestamp" : "03:23.000-03:23.160"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "nossa",
+    "timestamp" : "03:23.160-03:23.480"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "vida.",
+    "timestamp" : "03:23.480-03:23.800"
+  },
+  {
+    "speaker" : "Speaker 2",
+    "text" : "Obrigada.",
+    "timestamp" : "03:23.800-03:24.840"
+  }
+]

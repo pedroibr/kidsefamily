@@ -1,0 +1,22 @@
+{
+  "descricao": "Cortes de câmera alinhados ao corte de referência; tempos em segundos; intervalos contínuos.",
+  "referencia": "Corte - Dra Goretti - cliente.mp4",
+  "metodo": "Correlação de áudio em três pontos contra vídeo combinado; comparação das câmeras com a fonte combinada.",
+  "observacoes": "Limites aproximados à precisão do quadro (30 fps), codificação nova; conferir sincronia audiovisual antes de montagem multicâmera. A seleção da Jaina existente usa o vídeo com áudio adiantado em 0,2 s, ajuste que não foi aplicado a estas câmeras.",
+  "cortes": [
+    {
+      "arquivo": "Camera 1 - Goretti - cliente.mp4",
+      "origem": "../../02 - Colaboradores/Original - Dra Goretti com cameras/1_CAMERA 1.mp4",
+      "inicio_origem_segundos": 121.701,
+      "duracao_solicitada_segundos": 220.632,
+      "inicio_saida_segundos": 0
+    },
+    {
+      "arquivo": "Camera 2 - Goretti - cliente.mp4",
+      "origem": "../../02 - Colaboradores/Original - Dra Goretti com cameras/2_CAMERA 2.mp4",
+      "inicio_origem_segundos": 121.701,
+      "duracao_solicitada_segundos": 220.632,
+      "inicio_saida_segundos": 0
+    }
+  ]
+}

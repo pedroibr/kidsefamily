@@ -18,3 +18,9 @@ updated: 2026-09-26
 - Recorded the form content direction and flagged the address, privacy notice, and follow-up process for confirmation before activation.
 - User explicitly approved the revised campaign brief; recorded approval by `user` on 2026-09-26.
 - Created V01 video and IM01 carousel briefings using the approved Meta Instant Form destination; both are `in_review`, with content and platform setup blocked pending approval.
+
+- 2026-11-23: Recebidos dois vídeos de primeira consulta da Cristiane; cópias verificadas, inventário, transcrições automáticas e análise inicial guardados em V01. Briefings e publicação continuam sujeitos às aprovações existentes.
+
+- 2026-11-23: Acrescentado o vídeo 3 de primeira consulta, com cópia verificada, inventário atualizado, transcrição automática e análise inicial.
+
+- 2026-11-23: Três vídeos movidos para Raw/A-roll do projeto de edição a pedido do usuário; integridade verificada e referências atualizadas.

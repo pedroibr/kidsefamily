@@ -1,6 +1,7 @@
 # Projects Memory
 
 ## Active Projects and Work
+- 2026-11-11: O board [CMA projects](https://rpoffice.monday.com/boards/18428743516) reúne projetos e operações da clínica e da marca pessoal, diferenciados pelo PR portfolio, com marcos e pendências em subitens; responsáveis, prioridades e estados atuais aguardam revisão com Jaina.
 - 2026-10-07: [Evento Outubro 2026](Evento%20Outubro%202026/INDEX.md) reúne o documentário da clínica, a referência do mapa de filmagem, perguntas para entrevistas e plano de gravação; data, agenda e produção continuam por validar.
 - 2026-09-29: [Newsletter Kids and Family](Newsletter%20Kids%20and%20Family/INDEX.md) reúne a visão da newsletter, o plano de cinco edições e o rascunho da primeira edição de apresentação da clínica.
 - 2026-09-29: [Website Update](Website%20Update/INDEX.md) é o novo projeto separado para rever o conteúdo do site Kids & Family segundo a narrativa de expansão para adultos e famílias; o inventário inicial foi feito na conexão WordPress escolhida pelo utilizador.

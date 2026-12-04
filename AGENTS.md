@@ -121,3 +121,13 @@
 - `MEMORY.md`, `LOG.md`, and `INDEX.md` may be updated with minimal scoped edits when needed.
 - `AGENTS.md` and `ENV.md` require explicit user approval before every edit because they control durable behavior and configuration.
 - At the end of a meaningful session, use `$session-wrap-up-v2` to validate protocol fit and update `AGENTS.md`, `MEMORY.md`, `ENV.md`, `INDEX.md`, `LOG.md`, and archives as needed.
+
+## Media Inventory and R2
+- When working with media in a folder, read its `MEDIA.md` if present and refresh it when useful or requested. Keep entries for locally absent media.
+- Read non-secret credential names from inherited `ENV.md` files; check `~/.knowledge-protocol/credentials` only when an explicitly requested operation needs a credential, or when asked to configure or diagnose credentials. If missing, provide a complete copyable command for the user’s system, explain the consent and hidden-input prompts, and never place secrets in the command or request them in chat. Media scans need no credentials. For transfers, use root `scripts/media_transfer.py` and `scripts/MEDIA-SETUP.md`.
+- Do not remove originals based on an inventory; verify uploads and backups. Transfer only when requested.
+
+- Storage MCP uses its own client credentials and can provide its media widget when supported. Generate signed links only when requested; do not store them in `MEDIA.md`.
+
+When a user requests a media link on a computer or runtime, use `python3 scripts/media_transfer.py link <folder> <filename>` from the workspace root. Read the local `MEDIA.md`, inherited `ENV.md`, and this environment’s R2 credentials; do not use AI Studio for workspace media. Links expire after seven days and must not be saved in `MEDIA.md`. When sharing in ChatGPT, use Storage MCP `get_media_link` if available: tracking parameters can break direct R2 links.
+On the Pedro runtime, use `/workspace/.runtime/knowledge-protocol-venv/bin/python` for media operations; on another machine use Python with boto3 and PyYAML installed.

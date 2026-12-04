@@ -6,10 +6,15 @@ status: active
 owner: Clínica Kids e Family
 tags: [project, newsletter, log]
 created: 2026-09-29
-updated: 2026-11-07
+updated: 2026-11-23
 ---
 
 # Newsletter Kids and Family Log
+
+## 2026-11-23
+
+- Agendada a campanha ID 6 da edição 04 para 24/11 às 08:00 no horário do site, com lista `leads` e estimativa anterior de 2.091 subscritos; após agendar, a API indicou `pending-scheduled` e zero destinatários contabilizados, a verificar.
+- Redigida a proposta da edição 04 sobre três perguntas para a consulta da criança e ligada ao plano e índice; pauta e data aguardam confirmação.
 
 ## 2026-11-07
 

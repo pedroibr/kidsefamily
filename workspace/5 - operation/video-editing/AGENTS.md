@@ -8,9 +8,9 @@
 
 ## Rules
 - Preserve mídias originais e trabalhe com cópias; não registre credenciais ou URLs assinadas no Git.
-- Mantenha um índice de mídia por projeto e siga [Sincronização de mídia](cloud-sync.md) para recuperação, transferência e verificação.
+- Para inventário e transferência de mídia, siga as instruções herdadas da raiz do workspace.
 
 ## Routing
 - Organize cada projeto em sua própria pasta dentro de `video-projects/`.
 - Para preparar um projeto individual, use a skill `setup-video-project` quando disponível.
-- Use [Sincronização de mídia](cloud-sync.md) para orientações de armazenamento e retomada.
+- Siga as instruções da raiz para armazenamento e retomada de mídia.

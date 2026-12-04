@@ -6,7 +6,7 @@ status: active
 owner: Clínica Kids e Family
 tags: [newsletter, editions, index]
 created: 2026-09-29
-updated: 2026-11-07
+updated: 2026-11-23
 ---
 
 # Edições
@@ -16,4 +16,6 @@ updated: 2026-11-07
 
 - Edição 03 — Uma nova fase, celebrada em conjunto: [versão 1](especial-evento-livro-v1.md) · [briefing](briefing-especial-evento-livro.md) · rascunho; data por definir
 
-As pautas seguintes permanecem no [plano editorial](../newsletter_plan.md), com ordem e datas por definir.
+- [Edição 04 — Três perguntas para a próxima consulta da criança](04-perguntas-consulta-crianca.md) · proposta para revisão da Cris; pauta e data por confirmar
+
+As restantes pautas permanecem no [plano editorial](../newsletter_plan.md), com ordem e datas por definir.

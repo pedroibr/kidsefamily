@@ -18,3 +18,7 @@ updated: 2026-11-10
 - [Instruções locais](AGENTS.md)
 - [Operações](../INDEX.md)
 - [Ativos de mídia compartilhados](../../6%20-%20media_assets/INDEX.md)
+
+- [Campanha primeira consulta — Odontopediatria](video-projects/2026-11-23%20-%20Campanha%20primeira%20consulta%20Odontopediatria/INDEX.md)
+
+- [Respira e Cresce — vídeos 06 e 07](video-projects/2026-11-23%20-%20Respira%20e%20Cresce%20videos%2006%20e%2007/INDEX.md)

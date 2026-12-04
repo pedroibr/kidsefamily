@@ -1,6 +1,7 @@
 # Client Hub Memory: Clínica Kids e Family
 
 ## Active Projects and Work
+- 2026-12-01: Kids & Family usa DNS e MX da Hostinger e A `92.113.28.100`; somente `rececao@clinicakidsefamily.pt` aparece no destino, enquanto quatro caixas antigas do cPanel aguardam migração. Os três CNAMEs Amazon SES, o CNAME `app` e o TXT do Google foram restaurados na zona Hostinger; SSL está instalando e envio/recebimento externos ainda requerem teste.
 - 2026-10-03: Na planilha [lista clínica k&F](https://docs.google.com/spreadsheets/d/1_hS6cHtHbat2uBV_mLLERfoKRLFz7Z6GTuZ2N3aD65k/edit#gid=1178573147), aba `Folha1`, 8.648 telefones nacionais de nove dígitos da coluna C (`telfc1`) foram padronizados com `+351` como texto; valores ambíguos foram preservados para revisão. A exportação CSV e a importação no FluentCRM ainda não foram executadas.
 - 2026-10-03: O usuário criou a caixa `cristiane@clinicakidsefamily.pt` no cPanel, confirmada como irrestrita e com cota de 1 GB; o MX público aponta para o próprio domínio e o roteamento está configurado como servidor de mensagens local. O recebimento de uma mensagem externa ainda não foi testado.
 - 2026-10-03: O tópico SNS Standard `kidsefamily-email-feedback` em `us-east-1` recebeu a política de publicação restrita ao SES da conta e à identidade `clinicakidsefamily.pt`; a assinatura HTTPS do bounce handler do FluentCRM está `Confirmed`, com raw delivery ativado. Bounce e Complaint foram vinculados ao tópico na identidade SES do domínio; o envio por FluentSMTP e um teste real de evento continuam pendentes.

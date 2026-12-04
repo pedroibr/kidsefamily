@@ -1,0 +1,37 @@
+// Knowledge Protocol video filter: begin
+(?i)*.mp4
+(?i)*.mov
+(?i)*.m4v
+(?i)*.mkv
+(?i)*.webm
+(?i)*.avi
+(?i)*.mpeg
+(?i)*.mpg
+(?i)*.wmv
+(?i)*.flv
+(?i)*.3gp
+(?i)*.3g2
+(?i)*.m2ts
+(?i)*.ogv
+(?i)*.vob
+(?i)*.mxf
+(?i)*.mp3
+(?i)*.wav
+(?i)*.m4a
+(?i)*.aac
+(?i)*.flac
+(?i)*.ogg
+(?i)*.opus
+(?i)*.aif
+(?i)*.aiff
+(?i)*.aifc
+(?i)*.wma
+(?i)*.alac
+(?i)*.ape
+(?i)*.amr
+(?i)*.m4b
+(?i)*.mp2
+(?i)*.caf
+(?i)*.oga
+(?i)*.3ga
+// Knowledge Protocol video filter: end

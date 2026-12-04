@@ -19,3 +19,5 @@ updated: 2026-09-26
 - [Campaign rules](AGENTS.md)
 - [Memory](MEMORY.md)
 - [Log](LOG.md)
+
+- [Vídeos recebidos e análise inicial](ads/V01%20-%20primeira-consulta/videos/analise-dos-videos.md)

@@ -9,6 +9,7 @@
 - 2026-08-04: Business Architect documents for Clínica Kids e Family now live here: business info, journeys, profiles, offers, pillars, and lead magnets; documented lead magnets are “Avaliação Respiração Oral Infantil” and the approved concept “Mapa de Sinais de Dor e Função Mandibular”.
 
 ## Decisions
+- 2026-11-11: A orientação atual prioriza odontopediatria e cuidado familiar, com referência aproximada de 80% do foco de trabalho/resultados; ATM/dor, implantologia e reabilitação são secundárias e podem ter campanhas próprias. Esta prioridade substitui o destaque anterior de ATM como porta de entrada principal.
 - 2026-08-24: “Medicina Dentária Integrada” is the canonical positioning term, with dentistry as the core and the three website journeys as the organizing structure; it supersedes the former working term.
 - 2026-08-11: Separate pediatric breathing, pediatric orthodontics/development, functional orthodontics, and adult orthodontics/alignment as distinct offer and page-entry concepts when audience, problem, journey, and value proposition differ; aligners remain a treatment modality unless validated as an independent acquisition offer.
 - 2026-08-24: Context treats integrated dental medicine as a cross-cutting approach, dentistry as the core, pediatric dentistry and TMJ/orofacial pain as priority entry routes, and family continuity as the longitudinal benefit.

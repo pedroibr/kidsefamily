@@ -6,10 +6,14 @@ status: active
 owner: workspace
 tags: [context, log]
 created: 2026-07-26
-updated: 2026-10-28
+updated: 2026-11-11
 ---
 
 # Context Log
+
+## 2026-11-11
+
+- Atualizada a descrição do negócio para priorizar odontopediatria e continuidade familiar; orientação comercial registrada na memória e contexto do Monday alinhado.
 
 ## 2026-07-26
 

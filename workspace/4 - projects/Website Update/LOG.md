@@ -6,7 +6,7 @@ status: active
 owner: Clínica Kids e Family
 tags: [project, website, log]
 created: 2026-09-29
-updated: 2026-09-30
+updated: 2026-11-25
 ---
 
 # Website Update — Log
@@ -39,3 +39,9 @@ updated: 2026-09-30
 - Padronizadas as outras oito páginas de especialidades (IDs 120–127) pela referência Odontopediatria: CTA/hero com imagem destacada própria, fundo branco e centragem das secções explicativa e de cartões, imagem de benefícios responsiva sem wrapper redundante e títulos sem margem superior; conteúdo, CTAs, FAQs e media próprios preservados. Todas passaram validação GenerateBlocks, preview/apply CAS e readback byte idêntico; inspeções visuais desktop/móvel em DTM (120) e alinhadores (127), sem overflow móvel visível.
 - Ajustado o rodapé global `twentytwentyfive//cm-footer` (ID 44): margens laterais com `box-sizing:border-box` no tablet e mobile, alinhamento central no mobile e menu legal sem toggle/hambúrguer. Links preservados; conferidos 390 px, 812 px e 1280 px, sem overflow horizontal.
 - Alinhado para `#ffffff` o fundo da secção FAQ das páginas IDs 118, 120, 121, 122, 124, 125, 126 e 127 com a referência 123 (inalterada); preview/apply guarded, readback byte a byte e regra CSS nas oito URLs públicas confirmados.
+
+## 2026-11-25
+
+- Criada a tag FluentCRM `odon-optin` (ID 3) e publicado o Formulário Fluent Forms 5, duplicado do formulário de implantes; feed 39 confirmado exclusivamente com a nova tag e sem a tag herdada de implantes. Os formulários 3 e 4 continuam redirecionando para 351916209737, diferente do 351912369148 do formulário 5; nenhum deles foi alterado.
+- Publicado o overlay GenerateBlocks 1036 e ligados a ele os três CTAs da página Odontopediatria (ID 118). O teste visual confirmou abertura pelos três CTAs e fecho pelo X.
+- Submissão sintética de `Teste Codex Odontopediatria` (email `teste.odontopediatria.20261125@example.invalid`) criou a submissão ID 3 e contacto CRM ID 4833 com `odon-optin`; redirecionou para o WhatsApp aprovado sem enviar mensagem. Após a verificação, foram removidos apenas a submissão e o contacto do teste; readback confirmou que ambos já não existem.

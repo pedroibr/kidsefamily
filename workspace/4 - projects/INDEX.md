@@ -6,7 +6,7 @@ status: active
 owner: workspace
 tags: [projects, index]
 created: 2026-07-26
-updated: 2026-10-07
+updated: 2026-11-23
 ---
 
 # Projects
@@ -16,6 +16,10 @@ updated: 2026-10-07
 Use this workspace for temporary initiatives with a defined scope, outcome, ownership, or timeline.
 
 ## Child Folders
+
+- [Tracking System](Tracking%20System/INDEX.md)
+
+- [Campanhas Google Ads](Campanhas%20Google%20Ads/INDEX.md)
 
 - [Evento Outubro 2026](Evento%20Outubro%202026/INDEX.md)
 - [Automation Project](INDEX.md)
